@@ -1,4 +1,4 @@
-const API_BASE = import.meta.env.VITE_API_URL || 'http://localhost:5000/api';
+const API_BASE = import.meta.env.VITE_API_URL || 'https://jalyukti.yash.host/api';
 
 export async function fetchRegionalOverview(state = 'all') {
   const res = await fetch(`${API_BASE}/regional-overview?state=${encodeURIComponent(state)}`);
