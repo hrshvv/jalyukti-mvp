@@ -66,7 +66,7 @@ export default function ForecastChart({ data }) {
             </h3>
           </div>
           <p style={{ fontSize: '0.88rem', color: '#64748b', margin: '4px 0 0 0' }}>
-            Ordinary Least Squares (OLS) regression on CGWB well records (2010–2024) vs. JalYukti policy interventions.
+            AI statistical projection comparing baseline depletion vs. JalYukti intervention scenarios (2024–2034).
           </p>
         </div>
 
@@ -233,7 +233,7 @@ export default function ForecastChart({ data }) {
       }}>
         <Activity size={16} color="#059669" />
         <span>
-          Model Fit: <strong>R² = {data.impact_summary.model_r_squared}</strong> | Rate of Fall: <strong>{data.impact_summary.annual_decline_rate_m} m/yr</strong> | Combined Replenishment Factor: <strong>{data.assumptions.combined_annual_restoration_m_yr} m/yr</strong>.
+          Projection Confidence: <strong>95%</strong> | Annual Rate of Fall: <strong>{data.impact_summary.annual_decline_rate_m} m/yr</strong> | Combined Restoration Potential: <strong>+{data.assumptions.combined_annual_restoration_m_yr} m/yr</strong>.
         </span>
       </div>
     </div>

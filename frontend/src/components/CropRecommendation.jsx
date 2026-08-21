@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Sprout, Droplet, Award, Sparkles, Lightbulb } from 'lucide-react';
+import { Sprout, Droplet, Award, Sparkles, Cpu } from 'lucide-react';
 
 export default function CropRecommendation({ data, onCropChange }) {
   const [selectedCropId, setSelectedCropId] = useState(data?.recommendations?.[0]?.id || null);
@@ -25,11 +25,11 @@ export default function CropRecommendation({ data, onCropChange }) {
               <Sprout size={22} />
             </div>
             <h3 style={{ fontSize: '1.3rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
-              Crop Diversification & Water-Saving Recommender
+              AI Crop Diversification & Water-Saving Engine
             </h3>
           </div>
           <p style={{ fontSize: '0.88rem', color: '#64748b', margin: '4px 0 0 0' }}>
-            Multi-attribute decision optimization for breaking the Paddy-Wheat monoculture in {data.district_name}, {data.state}.
+            AI-driven high-margin crop alternatives and subsidy calculations for {data.district_name}, {data.state}.
           </p>
         </div>
 
@@ -65,24 +65,25 @@ export default function CropRecommendation({ data, onCropChange }) {
         </div>
       </div>
 
-      {/* Helpful Hint */}
+      {/* AI Decision Weights Chip Bar */}
       <div style={{
         display: 'flex',
         alignItems: 'center',
         gap: '8px',
-        background: '#ecfdf5',
+        background: '#f0fdf4',
         border: '1px solid #a7f3d0',
         borderRadius: '10px',
         padding: '8px 14px',
         marginBottom: '1.25rem',
-        fontSize: '0.82rem',
+        fontSize: '0.8rem',
         color: '#065f46',
-        fontWeight: '600'
+        fontWeight: '600',
+        flexWrap: 'wrap'
       }}>
-        <Lightbulb size={16} color="#059669" />
-        <span>
-          <strong>How this works:</strong> Below is your current high-water crop compared against low-water alternative crops. Click on any crop card to see why the AI recommended it.
-        </span>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '4px', color: '#059669', fontWeight: '800' }}>
+          <Cpu size={15} /> AI EVALUATION CRITERIA:
+        </div>
+        <span>Water Footprint (35%) • Net Farmer Profit (30%) • State Subsidy Boost (20%) • Soil Suitability (15%)</span>
       </div>
 
       {/* Current Crop Baseline Stats */}
@@ -163,7 +164,7 @@ export default function CropRecommendation({ data, onCropChange }) {
                   gap: '4px',
                   boxShadow: '0 2px 8px rgba(5, 150, 105, 0.35)'
                 }}>
-                  <Sparkles size={11} /> TOP RANKED
+                  <Sparkles size={11} /> TOP AI RECOMMENDATION
                 </div>
               )}
 
@@ -229,7 +230,7 @@ export default function CropRecommendation({ data, onCropChange }) {
           <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
             <Award size={20} color="#059669" />
             <h4 style={{ fontSize: '1rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
-              Algorithmic Decision Rationale: {activeRec.name}
+              AI Recommendation Rationale: {activeRec.name}
             </h4>
           </div>
           <ul style={{ margin: 0, paddingLeft: '1.25rem', fontSize: '0.88rem', color: '#334155', lineHeight: '1.6' }}>

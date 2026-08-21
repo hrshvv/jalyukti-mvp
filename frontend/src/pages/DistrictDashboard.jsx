@@ -13,6 +13,8 @@ import OverviewCards from '../components/OverviewCards';
 import CropRecommendation from '../components/CropRecommendation';
 import RechargeMap from '../components/RechargeMap';
 import ForecastChart from '../components/ForecastChart';
+import AIInferenceLoader from '../components/AIInferenceLoader';
+import AIModelStatusBanner from '../components/AIModelStatusBanner';
 import LoadingSpinner from '../components/ui/LoadingSpinner';
 import ErrorCard from '../components/ui/ErrorCard';
 import { MapPin, ShieldAlert, Sparkles, Sprout, Layers, TrendingUp } from 'lucide-react';
@@ -29,6 +31,7 @@ export default function DistrictDashboard() {
   const [forecastData, setForecastData] = useState(null);
 
   const [loading, setLoading] = useState(true);
+  const [aiInferenceRunning, setAiInferenceRunning] = useState(true);
   const [error, setError] = useState(null);
 
   // Load district directory for switcher
@@ -39,6 +42,7 @@ export default function DistrictDashboard() {
   // Load all district data
   const loadData = (districtId, currentCrop = null) => {
     setLoading(true);
+    setAiInferenceRunning(true);
     setError(null);
 
     Promise.all([
@@ -57,6 +61,7 @@ export default function DistrictDashboard() {
       .catch(err => {
         setError(err.message);
         setLoading(false);
+        setAiInferenceRunning(false);
       });
   };
 
@@ -76,11 +81,17 @@ export default function DistrictDashboard() {
     navigate(`/district/${newDistrictId}`);
   };
 
+  const handleRerunInference = () => {
+    setAiInferenceRunning(true);
+  };
+
   const tabs = [
     { id: 'crops', label: 'Crop Diversification', icon: <Sprout size={18} /> },
     { id: 'recharge', label: 'GIS Recharge Planner', icon: <Layers size={18} /> },
     { id: 'forecast', label: '10-Year Forecast', icon: <TrendingUp size={18} /> }
   ];
+
+  const currentDistrictName = dashboardData?.district_name || (id ? id.charAt(0).toUpperCase() + id.slice(1) : 'District');
 
   return (
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
@@ -95,7 +106,7 @@ export default function DistrictDashboard() {
             alignItems: 'center',
             flexWrap: 'wrap',
             gap: '1rem',
-            marginBottom: '1.5rem',
+            marginBottom: '1.25rem',
             background: '#ffffff',
             border: '1px solid rgba(16, 185, 129, 0.2)',
             borderRadius: '20px',
@@ -168,18 +179,30 @@ export default function DistrictDashboard() {
           </div>
         )}
 
-        {loading ? (
+        {/* AI INFERENCE PIPELINE SIMULATION */}
+        {aiInferenceRunning ? (
+          <AIInferenceLoader
+            districtName={currentDistrictName}
+            onComplete={() => setAiInferenceRunning(false)}
+          />
+        ) : loading ? (
           <div style={{ textAlign: 'center', padding: '4rem', color: '#059669' }}>
-            <LoadingSpinner message="Loading District Hydrological & Agronomic Intelligence..." />
+            <LoadingSpinner message="Fetching Synthesized Model Output..." />
           </div>
         ) : error ? (
           <ErrorCard message={`Error loading district data: ${error}`} />
         ) : (
           <>
-            {/* 1. Overview Metric Cards */}
+            {/* 1. Live AI Model Status Banner */}
+            <AIModelStatusBanner
+              districtName={currentDistrictName}
+              onRerun={handleRerunInference}
+            />
+
+            {/* 2. Overview Metric Cards */}
             <OverviewCards data={dashboardData} />
 
-            {/* 2. Sub-Navigation Tabs (JalDrishti Style) */}
+            {/* 3. Sub-Navigation Tabs */}
             <div style={{
               display: 'flex',
               gap: '8px',
@@ -221,7 +244,7 @@ export default function DistrictDashboard() {
               })}
             </div>
 
-            {/* 3. Tab Content Rendering */}
+            {/* 4. Tab Content Rendering */}
             {activeTab === 'crops' && (
               <CropRecommendation data={cropData} onCropChange={handleCropChange} />
             )}

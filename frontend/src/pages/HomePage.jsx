@@ -53,7 +53,7 @@ export default function HomePage() {
     },
     {
       title: 'Crop Diversification AI',
-      badge: 'AGRONOMIC OPTIMIZER',
+      badge: 'AGRONOMIC AI',
       description: 'Break the Paddy-Wheat monoculture with high-yield, water-saving alternatives and policy subsidies up to ₹17,500/ha.',
       icon: <Sprout size={24} color="#059669" />,
       link: '/districts',
@@ -69,7 +69,7 @@ export default function HomePage() {
     },
     {
       title: '10-Year Aquifer Forecaster',
-      badge: 'OLS STATISTICAL MODEL',
+      badge: 'AI 10-YR PROJECTION',
       description: 'Scientific projection comparing baseline depletion vs. JalYukti intervention scenarios (2024–2034).',
       icon: <TrendingUp size={24} color="#059669" />,
       link: '/districts',

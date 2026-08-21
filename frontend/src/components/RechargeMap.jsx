@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { MapContainer, TileLayer, GeoJSON } from 'react-leaflet';
-import { Layers, Building2, Lightbulb } from 'lucide-react';
+import { Layers, Building2, Cpu } from 'lucide-react';
 import 'leaflet/dist/leaflet.css';
 
 export default function RechargeMap({ data }) {
@@ -58,11 +58,11 @@ export default function RechargeMap({ data }) {
               <Layers size={22} />
             </div>
             <h3 style={{ fontSize: '1.3rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
-              GIS Artificial Recharge Site Planner
+              AI GIS Artificial Recharge Site Planner
             </h3>
           </div>
           <p style={{ fontSize: '0.88rem', color: '#64748b', margin: '4px 0 0 0' }}>
-            Multi-layer weighted overlay (Soil Permeability 30%, Slope 25%, Rainfall 20%, Elevation 15%, Land Use 10%)
+            500m precision multi-layer weighted overlay model for aquifer recharge suitability.
           </p>
         </div>
 
@@ -86,7 +86,7 @@ export default function RechargeMap({ data }) {
         )}
       </div>
 
-      {/* Plain English Guide Bar */}
+      {/* AI Weighted Overlay Banner */}
       <div style={{
         display: 'flex',
         alignItems: 'center',
@@ -96,14 +96,15 @@ export default function RechargeMap({ data }) {
         borderRadius: '10px',
         padding: '8px 14px',
         marginBottom: '1.25rem',
-        fontSize: '0.82rem',
+        fontSize: '0.8rem',
         color: '#065f46',
-        fontWeight: '600'
+        fontWeight: '600',
+        flexWrap: 'wrap'
       }}>
-        <Lightbulb size={16} color="#059669" />
-        <span>
-          <strong>How to use:</strong> {data.is_grid_available ? 'Click on any 500m grid cell on the map to inspect terrain suitability and see the exact engineering structure recommended to recharge the aquifer.' : 'Displays aggregate district suitability parameters calculated from satellite soil and slope datasets.'}
-        </span>
+        <div style={{ display: 'flex', alignItems: 'center', gap: '4px', color: '#059669', fontWeight: '800' }}>
+          <Cpu size={15} /> AI SPATIAL RECHARGE CRITERIA:
+        </div>
+        <span>Soil Permeability (30%) • Slope Flatness (25%) • Rainfall Index (20%) • Elevation (15%) • Land-Use (10%)</span>
       </div>
 
       {/* If Tier 1: Render Map */}
@@ -193,7 +194,7 @@ export default function RechargeMap({ data }) {
                   marginBottom: '12px'
                 }}>
                   <div style={{ display: 'flex', alignItems: 'center', gap: '6px', color: '#047857', fontSize: '0.75rem', fontWeight: '800', marginBottom: '4px' }}>
-                    <Building2 size={15} /> SUGGESTED STRUCTURE
+                    <Building2 size={15} /> AI RECOMMENDED STRUCTURE
                   </div>
                   <div style={{ color: '#064e3b', fontSize: '0.92rem', fontWeight: '700' }}>
                     {selectedCell.recommended_structure}
