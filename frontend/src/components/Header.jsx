@@ -1,6 +1,6 @@
 import React from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { Droplets, Compass, ShieldAlert, ArrowLeft } from 'lucide-react';
+import { Droplets, ShieldAlert, ArrowLeft } from 'lucide-react';
 
 export default function Header({ selectedState, onStateChange, currentDistrict }) {
   const location = useLocation();
@@ -9,13 +9,14 @@ export default function Header({ selectedState, onStateChange, currentDistrict }
 
   return (
     <header style={{
-      borderBottom: '1px solid rgba(255, 255, 255, 0.08)',
-      backgroundColor: 'rgba(9, 13, 22, 0.85)',
+      borderBottom: '1px solid rgba(16, 185, 129, 0.15)',
+      backgroundColor: 'rgba(255, 255, 255, 0.9)',
       backdropFilter: 'blur(16px)',
       position: 'sticky',
       top: 0,
       zIndex: 1000,
-      padding: '0.85rem 2rem'
+      padding: '0.85rem 2rem',
+      boxShadow: '0 4px 20px rgba(6, 78, 59, 0.04)'
     }}>
       <div style={{
         maxWidth: '1440px',
@@ -35,23 +36,23 @@ export default function Header({ selectedState, onStateChange, currentDistrict }
                 display: 'flex',
                 alignItems: 'center',
                 gap: '6px',
-                background: 'rgba(255, 255, 255, 0.06)',
-                border: '1px solid rgba(255, 255, 255, 0.12)',
-                color: '#94a3b8',
+                background: '#f0fdf4',
+                border: '1px solid #a7f3d0',
+                color: '#065f46',
                 padding: '6px 14px',
-                borderRadius: '8px',
+                borderRadius: '10px',
                 cursor: 'pointer',
                 fontSize: '0.85rem',
-                fontWeight: '500',
+                fontWeight: '600',
                 transition: 'all 0.2s'
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.color = '#fff';
-                e.currentTarget.style.borderColor = 'rgba(6, 182, 212, 0.4)';
+                e.currentTarget.style.background = '#dcfce7';
+                e.currentTarget.style.borderColor = '#059669';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.color = '#94a3b8';
-                e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.12)';
+                e.currentTarget.style.background = '#f0fdf4';
+                e.currentTarget.style.borderColor = '#a7f3d0';
               }}
             >
               <ArrowLeft size={16} /> Regional Map
@@ -63,24 +64,24 @@ export default function Header({ selectedState, onStateChange, currentDistrict }
               width: '38px',
               height: '38px',
               borderRadius: '10px',
-              background: 'linear-gradient(135deg, #06b6d4 0%, #3b82f6 100%)',
+              background: 'linear-gradient(135deg, #059669 0%, #10b981 100%)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
-              boxShadow: '0 0 15px rgba(6, 182, 212, 0.4)'
+              boxShadow: '0 4px 12px rgba(16, 185, 129, 0.35)'
             }}>
               <Droplets size={22} color="#ffffff" />
             </div>
             <div>
               <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <span style={{ fontSize: '1.4rem', fontWeight: '800', letterSpacing: '-0.03em', color: '#ffffff' }}>
-                  Jal<span style={{ color: '#38bdf8' }}>Yukti</span>
+                <span style={{ fontSize: '1.4rem', fontWeight: '800', letterSpacing: '-0.03em', color: '#064e3b' }}>
+                  Jal<span style={{ color: '#059669' }}>Yukti</span>
                 </span>
                 <span style={{
                   fontSize: '0.65rem',
-                  background: 'rgba(6, 182, 212, 0.15)',
-                  color: '#38bdf8',
-                  border: '1px solid rgba(6, 182, 212, 0.3)',
+                  background: '#ecfdf5',
+                  color: '#047857',
+                  border: '1px solid #a7f3d0',
                   padding: '2px 6px',
                   borderRadius: '4px',
                   fontWeight: '700',
@@ -89,7 +90,7 @@ export default function Header({ selectedState, onStateChange, currentDistrict }
                   PUNJAB & HARYANA
                 </span>
               </div>
-              <p style={{ fontSize: '0.75rem', color: '#94a3b8', margin: 0 }}>
+              <p style={{ fontSize: '0.75rem', color: '#64748b', margin: 0 }}>
                 Subsurface Groundwater & Crop Diversification Intelligence
               </p>
             </div>
@@ -101,8 +102,8 @@ export default function Header({ selectedState, onStateChange, currentDistrict }
           {!isDistrictPage && onStateChange && (
             <div style={{
               display: 'flex',
-              backgroundColor: 'rgba(15, 23, 42, 0.8)',
-              border: '1px solid rgba(255, 255, 255, 0.08)',
+              backgroundColor: '#f1f5f9',
+              border: '1px solid #e2e8f0',
               borderRadius: '10px',
               padding: '3px'
             }}>
@@ -115,15 +116,16 @@ export default function Header({ selectedState, onStateChange, currentDistrict }
                   key={tab.id}
                   onClick={() => onStateChange(tab.id)}
                   style={{
-                    background: selectedState === tab.id ? 'linear-gradient(135deg, #0284c7, #2563eb)' : 'transparent',
-                    color: selectedState === tab.id ? '#ffffff' : '#94a3b8',
+                    background: selectedState === tab.id ? 'linear-gradient(135deg, #059669, #047857)' : 'transparent',
+                    color: selectedState === tab.id ? '#ffffff' : '#64748b',
                     border: 'none',
                     padding: '6px 14px',
                     borderRadius: '7px',
                     fontSize: '0.8rem',
                     fontWeight: '600',
                     cursor: 'pointer',
-                    transition: 'all 0.2s'
+                    transition: 'all 0.2s',
+                    boxShadow: selectedState === tab.id ? '0 2px 8px rgba(5, 150, 105, 0.25)' : 'none'
                   }}
                 >
                   {tab.label}
@@ -137,7 +139,7 @@ export default function Header({ selectedState, onStateChange, currentDistrict }
               <span className={`badge badge-${currentDistrict.stress.toLowerCase().replace(/\s+/g, '-')}`}>
                 <ShieldAlert size={12} /> {currentDistrict.stress}
               </span>
-              <span style={{ fontSize: '0.85rem', color: '#cbd5e1', fontWeight: '500' }}>
+              <span style={{ fontSize: '0.85rem', color: '#334155', fontWeight: '600' }}>
                 {currentDistrict.name}, {currentDistrict.state}
               </span>
             </div>

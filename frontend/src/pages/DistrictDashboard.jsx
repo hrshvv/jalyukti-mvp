@@ -13,7 +13,9 @@ import CropRecommendation from '../components/CropRecommendation';
 import RechargeMap from '../components/RechargeMap';
 import ForecastChart from '../components/ForecastChart';
 import ExplainabilityPanel from '../components/ExplainabilityPanel';
-import { ChevronDown, MapPin, Building, ShieldAlert } from 'lucide-react';
+import LoadingSpinner from '../components/ui/LoadingSpinner';
+import ErrorCard from '../components/ui/ErrorCard';
+import { MapPin, ShieldAlert, Sparkles } from 'lucide-react';
 
 export default function DistrictDashboard() {
   const { id } = useParams();
@@ -77,7 +79,7 @@ export default function DistrictDashboard() {
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
       <Header currentDistrict={dashboardData ? { name: dashboardData.district_name, state: dashboardData.state, stress: dashboardData.groundwater_stress } : null} />
 
-      <main style={{ maxWidth: '1440px', margin: '0 auto', padding: '1.5rem 2rem', flex: 1, width: '100%' }}>
+      <main style={{ maxWidth: '1440px', margin: '0 auto', padding: '2rem', flex: 1, width: '100%' }}>
         {/* District Title Bar & Switcher */}
         {dashboardData && (
           <div style={{
@@ -86,11 +88,16 @@ export default function DistrictDashboard() {
             alignItems: 'center',
             flexWrap: 'wrap',
             gap: '1rem',
-            marginBottom: '1.5rem'
+            marginBottom: '1.75rem',
+            background: '#ffffff',
+            border: '1px solid rgba(16, 185, 129, 0.2)',
+            borderRadius: '20px',
+            padding: '1.5rem 1.75rem',
+            boxShadow: '0 4px 16px rgba(6, 78, 59, 0.04)'
           }}>
             <div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <h1 style={{ fontSize: '1.85rem', fontWeight: '800', color: '#ffffff', margin: 0 }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
+                <h1 style={{ fontSize: '1.85rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
                   {dashboardData.district_name} District
                 </h1>
                 <span className={`badge badge-${dashboardData.groundwater_stress.toLowerCase().replace(/\s+/g, '-')}`}>
@@ -98,19 +105,22 @@ export default function DistrictDashboard() {
                 </span>
                 {dashboardData.tier === 1 && (
                   <span style={{
-                    fontSize: '0.7rem',
-                    background: 'rgba(6, 182, 212, 0.2)',
-                    color: '#38bdf8',
-                    border: '1px solid rgba(6, 182, 212, 0.35)',
-                    padding: '2px 8px',
-                    borderRadius: '6px',
-                    fontWeight: '700'
+                    fontSize: '0.72rem',
+                    background: '#ecfdf5',
+                    color: '#047857',
+                    border: '1px solid #a7f3d0',
+                    padding: '3px 9px',
+                    borderRadius: '8px',
+                    fontWeight: '700',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    gap: '4px'
                   }}>
-                    TIER 1 HIGH-RES MAP
+                    <Sparkles size={12} /> TIER 1 HIGH-RES MAP
                   </span>
                 )}
               </div>
-              <p style={{ fontSize: '0.85rem', color: '#94a3b8', margin: '4px 0 0 0' }}>
+              <p style={{ fontSize: '0.88rem', color: '#64748b', margin: '6px 0 0 0' }}>
                 {dashboardData.state} State • {dashboardData.region} Region • Coordinates: {dashboardData.coordinates.lat}°N, {dashboardData.coordinates.lon}°E
               </p>
             </div>
@@ -119,14 +129,15 @@ export default function DistrictDashboard() {
             <div style={{
               display: 'flex',
               alignItems: 'center',
-              background: 'rgba(15, 23, 42, 0.8)',
-              border: '1px solid rgba(255, 255, 255, 0.12)',
-              borderRadius: '10px',
-              padding: '6px 14px',
-              gap: '8px'
+              background: '#f8fafc',
+              border: '1px solid #cbd5e1',
+              borderRadius: '12px',
+              padding: '8px 14px',
+              gap: '8px',
+              boxShadow: '0 1px 3px rgba(0, 0, 0, 0.04)'
             }}>
-              <MapPin size={16} color="#38bdf8" />
-              <span style={{ fontSize: '0.8rem', color: '#94a3b8' }}>Switch District:</span>
+              <MapPin size={16} color="#059669" />
+              <span style={{ fontSize: '0.82rem', color: '#64748b', fontWeight: '600' }}>Switch District:</span>
               <select
                 value={id}
                 onChange={(e) => handleDistrictChange(e.target.value)}
@@ -134,14 +145,14 @@ export default function DistrictDashboard() {
                   background: 'transparent',
                   border: 'none',
                   outline: 'none',
-                  color: '#ffffff',
-                  fontWeight: '600',
-                  fontSize: '0.85rem',
+                  color: '#0f172a',
+                  fontWeight: '700',
+                  fontSize: '0.88rem',
                   cursor: 'pointer'
                 }}
               >
                 {allDistricts.map(d => (
-                  <option key={d.id} value={d.id} style={{ background: '#0f172a' }}>
+                  <option key={d.id} value={d.id} style={{ background: '#ffffff', color: '#0f172a' }}>
                     {d.name} ({d.state}) - {d.stress}
                   </option>
                 ))}
@@ -151,16 +162,14 @@ export default function DistrictDashboard() {
         )}
 
         {loading ? (
-          <div style={{ textAlign: 'center', padding: '4rem', color: '#38bdf8' }}>
-            <div style={{ fontSize: '1.1rem', fontWeight: '600' }}>Loading District Hydrological Intelligence...</div>
+          <div style={{ textAlign: 'center', padding: '4rem', color: '#059669' }}>
+            <LoadingSpinner message="Loading District Hydrological & Agronomic Intelligence..." />
           </div>
         ) : error ? (
-          <div style={{ background: 'rgba(244, 63, 94, 0.15)', border: '1px solid #f43f5e', color: '#fca5a5', padding: '1rem', borderRadius: '12px' }}>
-            Error loading district data: {error}
-          </div>
+          <ErrorCard message={`Error loading district data: ${error}`} />
         ) : (
           <>
-            {/* 1. Hero Overview Cards */}
+            {/* 1. Overview Cards */}
             <OverviewCards data={dashboardData} />
 
             {/* 2. Crop Diversification Engine */}

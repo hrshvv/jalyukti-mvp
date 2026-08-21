@@ -9,11 +9,11 @@ export default function LoadingSpinner({ message = "Loading hydrogeological data
       alignItems: 'center',
       justifyContent: 'center',
       padding: '3rem 1.5rem',
-      color: '#38bdf8',
+      color: '#059669',
       gap: '12px'
     }}>
-      <Loader2 size={32} className="animate-spin" style={{ animation: 'spin 1s linear infinite' }} />
-      <span style={{ fontSize: '0.95rem', fontWeight: '500', color: '#94a3b8' }}>
+      <Loader2 size={36} style={{ animation: 'spin 1s linear infinite' }} />
+      <span style={{ fontSize: '0.95rem', fontWeight: '600', color: '#475569' }}>
         {message}
       </span>
       <style>{`

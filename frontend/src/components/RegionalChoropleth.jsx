@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { MapContainer, TileLayer, GeoJSON, Tooltip } from 'react-leaflet';
-import { MapPin, Info, ArrowRight, ShieldAlert } from 'lucide-react';
+import { MapContainer, TileLayer, GeoJSON } from 'react-leaflet';
+import { MapPin } from 'lucide-react';
 import 'leaflet/dist/leaflet.css';
 
 export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
@@ -14,7 +14,7 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
       case 'Critical': return '#f59e0b';
       case 'Semi-critical': return '#0ea5e9';
       case 'Safe': return '#10b981';
-      default: return '#64748b';
+      default: return '#94a3b8';
     }
   };
 
@@ -22,11 +22,11 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
     const isHovered = hoveredDistrict && hoveredDistrict.id === feature.properties.id;
     return {
       fillColor: getFillColor(feature.properties.stress),
-      weight: isHovered ? 3 : 1.5,
+      weight: isHovered ? 3.5 : 1.8,
       opacity: 1,
-      color: isHovered ? '#ffffff' : 'rgba(255, 255, 255, 0.3)',
+      color: isHovered ? '#064e3b' : '#ffffff',
       dashArray: '',
-      fillOpacity: isHovered ? 0.85 : 0.62
+      fillOpacity: isHovered ? 0.88 : 0.68
     };
   };
 
@@ -49,7 +49,7 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
   };
 
   return (
-    <div className="glass-panel" style={{ padding: '1.25rem', position: 'relative', overflow: 'hidden' }}>
+    <div className="glass-panel" style={{ padding: '1.5rem', position: 'relative', overflow: 'hidden', background: '#ffffff' }}>
       {/* Header & Legend */}
       <div style={{
         display: 'flex',
@@ -57,13 +57,13 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
         justifyContent: 'space-between',
         flexWrap: 'wrap',
         gap: '1rem',
-        marginBottom: '1rem'
+        marginBottom: '1.25rem'
       }}>
         <div>
-          <h2 style={{ fontSize: '1.25rem', fontWeight: '700', color: '#ffffff', display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <MapPin size={20} color="#38bdf8" /> Punjab & Haryana Subsurface Stress Map
+          <h2 style={{ fontSize: '1.3rem', fontWeight: '800', color: '#064e3b', display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <MapPin size={22} color="#059669" /> Punjab & Haryana Subsurface Stress Map
           </h2>
-          <p style={{ fontSize: '0.8rem', color: '#94a3b8', margin: '2px 0 0 0' }}>
+          <p style={{ fontSize: '0.85rem', color: '#64748b', margin: '3px 0 0 0' }}>
             Click any district polygon to inspect crop diversification and recharge analytics.
           </p>
         </div>
@@ -73,12 +73,13 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
           display: 'flex',
           alignItems: 'center',
           gap: '12px',
-          background: 'rgba(15, 23, 42, 0.8)',
-          padding: '6px 14px',
-          borderRadius: '8px',
-          border: '1px solid rgba(255, 255, 255, 0.08)',
-          fontSize: '0.75rem',
-          flexWrap: 'wrap'
+          background: '#f8fafc',
+          padding: '8px 16px',
+          borderRadius: '12px',
+          border: '1px solid #e2e8f0',
+          fontSize: '0.78rem',
+          flexWrap: 'wrap',
+          boxShadow: '0 1px 3px rgba(0, 0, 0, 0.03)'
         }}>
           {[
             { label: 'Over-exploited (32)', color: '#f43f5e' },
@@ -88,14 +89,14 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
           ].map(item => (
             <div key={item.label} style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
               <span style={{ width: '10px', height: '10px', borderRadius: '50%', backgroundColor: item.color, display: 'inline-block' }} />
-              <span style={{ color: '#cbd5e1', fontWeight: '500' }}>{item.label}</span>
+              <span style={{ color: '#334155', fontWeight: '700' }}>{item.label}</span>
             </div>
           ))}
         </div>
       </div>
 
       {/* Map Canvas */}
-      <div style={{ height: '480px', width: '100%', borderRadius: '12px', overflow: 'hidden', position: 'relative' }}>
+      <div style={{ height: '500px', width: '100%', borderRadius: '16px', overflow: 'hidden', position: 'relative', border: '1px solid #e2e8f0' }}>
         <MapContainer
           center={[30.15, 75.85]}
           zoom={7.2}
@@ -104,7 +105,7 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
         >
           <TileLayer
             attribution='&copy; <a href="https://carto.com/">CARTO</a>'
-            url="https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png"
+            url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
           />
           {geojson && (
             <GeoJSON
@@ -120,41 +121,41 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
         {hoveredDistrict && (
           <div style={{
             position: 'absolute',
-            bottom: '16px',
-            right: '16px',
-            background: 'rgba(15, 23, 42, 0.95)',
+            bottom: '18px',
+            right: '18px',
+            background: 'rgba(255, 255, 255, 0.96)',
             backdropFilter: 'blur(12px)',
-            border: '1px solid rgba(56, 189, 248, 0.4)',
-            borderRadius: '12px',
-            padding: '1rem',
-            maxWidth: '300px',
-            boxShadow: '0 10px 25px rgba(0,0,0,0.6)',
+            border: '1px solid rgba(16, 185, 129, 0.4)',
+            borderRadius: '14px',
+            padding: '1.2rem',
+            maxWidth: '320px',
+            boxShadow: '0 12px 30px rgba(6, 78, 59, 0.15)',
             zIndex: 1000,
             pointerEvents: 'none'
           }}>
             <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
-              <h4 style={{ fontSize: '1rem', fontWeight: '700', color: '#ffffff', margin: 0 }}>
+              <h4 style={{ fontSize: '1.1rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
                 {hoveredDistrict.name}
               </h4>
               <span className={`badge badge-${hoveredDistrict.stress.toLowerCase().replace(/\s+/g, '-')}`}>
                 {hoveredDistrict.stress}
               </span>
             </div>
-            <p style={{ fontSize: '0.75rem', color: '#94a3b8', margin: '0 0 8px 0' }}>
+            <p style={{ fontSize: '0.8rem', color: '#64748b', margin: '0 0 10px 0' }}>
               {hoveredDistrict.state} • {hoveredDistrict.region}
             </p>
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px', fontSize: '0.8rem' }}>
-              <div style={{ background: 'rgba(255,255,255,0.04)', padding: '6px', borderRadius: '6px' }}>
-                <span style={{ color: '#94a3b8', fontSize: '0.7rem', display: 'block' }}>GW Depth</span>
-                <strong style={{ color: '#38bdf8' }}>{hoveredDistrict.gw_level_mbgl} m</strong>
+            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px', fontSize: '0.82rem' }}>
+              <div style={{ background: '#f0fdf4', padding: '8px', borderRadius: '8px', border: '1px solid #dcfce7' }}>
+                <span style={{ color: '#64748b', fontSize: '0.72rem', display: 'block', fontWeight: '600' }}>GW Depth</span>
+                <strong style={{ color: '#047857', fontSize: '0.95rem' }}>{hoveredDistrict.gw_level_mbgl} m</strong>
               </div>
-              <div style={{ background: 'rgba(255,255,255,0.04)', padding: '6px', borderRadius: '6px' }}>
-                <span style={{ color: '#94a3b8', fontSize: '0.7rem', display: 'block' }}>Rate of Fall</span>
-                <strong style={{ color: '#f43f5e' }}>{hoveredDistrict.annual_decline_m} m/yr</strong>
+              <div style={{ background: '#fff1f2', padding: '8px', borderRadius: '8px', border: '1px solid #ffe4e6' }}>
+                <span style={{ color: '#64748b', fontSize: '0.72rem', display: 'block', fontWeight: '600' }}>Rate of Fall</span>
+                <strong style={{ color: '#be123c', fontSize: '0.95rem' }}>{hoveredDistrict.annual_decline_m} m/yr</strong>
               </div>
             </div>
-            <div style={{ marginTop: '8px', fontSize: '0.75rem', color: '#cbd5e1', display: 'flex', alignItems: 'center', gap: '4px' }}>
-              <span>Primary Crop: <strong>{hoveredDistrict.dominant_kharif}</strong></span>
+            <div style={{ marginTop: '10px', fontSize: '0.8rem', color: '#334155', display: 'flex', alignItems: 'center', gap: '4px' }}>
+              <span>Primary Kharif: <strong style={{ color: '#064e3b' }}>{hoveredDistrict.dominant_kharif}</strong></span>
             </div>
           </div>
         )}
