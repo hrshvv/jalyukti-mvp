@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
 import { MapContainer, TileLayer, GeoJSON } from 'react-leaflet';
-import { MapPin } from 'lucide-react';
+import { MapPin, Lightbulb } from 'lucide-react';
 import 'leaflet/dist/leaflet.css';
 
 export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
@@ -49,7 +49,7 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
   };
 
   return (
-    <div className="glass-panel" style={{ padding: '1.5rem', position: 'relative', overflow: 'hidden', background: '#ffffff' }}>
+    <div className="glass-panel" style={{ padding: '1.75rem', position: 'relative', overflow: 'hidden', background: '#ffffff' }}>
       {/* Header & Legend */}
       <div style={{
         display: 'flex',
@@ -57,14 +57,14 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
         justifyContent: 'space-between',
         flexWrap: 'wrap',
         gap: '1rem',
-        marginBottom: '1.25rem'
+        marginBottom: '1rem'
       }}>
         <div>
           <h2 style={{ fontSize: '1.3rem', fontWeight: '800', color: '#064e3b', display: 'flex', alignItems: 'center', gap: '8px' }}>
             <MapPin size={22} color="#059669" /> Punjab & Haryana Subsurface Stress Map
           </h2>
           <p style={{ fontSize: '0.85rem', color: '#64748b', margin: '3px 0 0 0' }}>
-            Click any district polygon to inspect crop diversification and recharge analytics.
+            Categorized by Central Ground Water Board (CGWB) aquifer exploitation levels.
           </p>
         </div>
 
@@ -93,6 +93,26 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
             </div>
           ))}
         </div>
+      </div>
+
+      {/* Helpful Hint Bar */}
+      <div style={{
+        display: 'flex',
+        alignItems: 'center',
+        gap: '8px',
+        background: '#ecfdf5',
+        border: '1px solid #a7f3d0',
+        borderRadius: '10px',
+        padding: '8px 14px',
+        marginBottom: '1rem',
+        fontSize: '0.82rem',
+        color: '#065f46',
+        fontWeight: '600'
+      }}>
+        <Lightbulb size={16} color="#059669" />
+        <span>
+          <strong>How to use:</strong> Click on any district polygon on the map (or choose from the table below) to open its AI Crop Diversification & Recharge Site planner.
+        </span>
       </div>
 
       {/* Map Canvas */}

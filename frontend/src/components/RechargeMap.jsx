@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { MapContainer, TileLayer, GeoJSON } from 'react-leaflet';
-import { Layers, Building2 } from 'lucide-react';
+import { Layers, Building2, Lightbulb } from 'lucide-react';
 import 'leaflet/dist/leaflet.css';
 
 export default function RechargeMap({ data }) {
@@ -50,7 +50,7 @@ export default function RechargeMap({ data }) {
         alignItems: 'flex-start',
         flexWrap: 'wrap',
         gap: '1rem',
-        marginBottom: '1.5rem'
+        marginBottom: '1rem'
       }}>
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
@@ -84,6 +84,26 @@ export default function RechargeMap({ data }) {
             <span style={{ color: '#e11d48', fontWeight: '800' }}>🔴 {data.summary.low_suitability_pct}% Low</span>
           </div>
         )}
+      </div>
+
+      {/* Plain English Guide Bar */}
+      <div style={{
+        display: 'flex',
+        alignItems: 'center',
+        gap: '8px',
+        background: '#ecfdf5',
+        border: '1px solid #a7f3d0',
+        borderRadius: '10px',
+        padding: '8px 14px',
+        marginBottom: '1.25rem',
+        fontSize: '0.82rem',
+        color: '#065f46',
+        fontWeight: '600'
+      }}>
+        <Lightbulb size={16} color="#059669" />
+        <span>
+          <strong>How to use:</strong> {data.is_grid_available ? 'Click on any 500m grid cell on the map to inspect terrain suitability and see the exact engineering structure recommended to recharge the aquifer.' : 'Displays aggregate district suitability parameters calculated from satellite soil and slope datasets.'}
+        </span>
       </div>
 
       {/* If Tier 1: Render Map */}

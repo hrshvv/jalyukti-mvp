@@ -2,6 +2,8 @@ import React, { useState, useEffect } from 'react';
 import { fetchRegionalOverview } from '../utils/api';
 import Header from '../components/Header';
 import HeroSection from '../components/HeroSection';
+import HowItWorks from '../components/HowItWorks';
+import QuickStartDistricts from '../components/QuickStartDistricts';
 import RegionalChoropleth from '../components/RegionalChoropleth';
 import DistrictTable from '../components/DistrictTable';
 import ExplainabilityPanel from '../components/ExplainabilityPanel';
@@ -47,6 +49,12 @@ export default function RegionalOverview() {
           onExploreMap={handleExploreMap}
         />
 
+        {/* 2. How It Works (3-Step Visual Guide) */}
+        <HowItWorks />
+
+        {/* 3. Quick Start Featured Districts */}
+        <QuickStartDistricts />
+
         {loading ? (
           <div style={{ textAlign: 'center', padding: '4rem', color: '#059669' }}>
             <LoadingSpinner message="Loading Regional Hydrogeological Datasets & Spatial Boundaries..." />
@@ -55,17 +63,17 @@ export default function RegionalOverview() {
           <ErrorCard message={`Error loading regional data: ${error}`} />
         ) : (
           <>
-            {/* 2. Interactive Choropleth Map */}
+            {/* 4. Interactive Choropleth Map */}
             <div id="regional-map-section" style={{ marginBottom: '2rem' }}>
               <RegionalChoropleth geojson={data.geojson} />
             </div>
 
-            {/* 3. Searchable District Table */}
+            {/* 5. Searchable District Table */}
             <div style={{ marginBottom: '2rem' }}>
               <DistrictTable districts={data.districts} />
             </div>
 
-            {/* 4. Explainability & Data Sources */}
+            {/* 6. Explainability & Data Sources */}
             <ExplainabilityPanel />
           </>
         )}

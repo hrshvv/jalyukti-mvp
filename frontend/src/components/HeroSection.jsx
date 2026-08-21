@@ -38,7 +38,7 @@ export default function HeroSection({ selectedState, onStateChange, summaryData,
       marginBottom: '2rem',
       overflow: 'hidden'
     }}>
-      {/* Background Decorative Mesh & Glows */}
+      {/* Background Glows */}
       <div style={{
         position: 'absolute',
         top: '-80px',
@@ -68,7 +68,7 @@ export default function HeroSection({ selectedState, onStateChange, summaryData,
         gap: '2rem'
       }}>
         {/* Top Tag & Header Row */}
-        <div style={{ maxWidth: '900px' }}>
+        <div style={{ maxWidth: '920px' }}>
           {/* Top Pill Badges */}
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap', marginBottom: '1rem' }}>
             <span style={{
@@ -85,7 +85,7 @@ export default function HeroSection({ selectedState, onStateChange, summaryData,
               letterSpacing: '0.03em'
             }}>
               <Sprout size={15} color="#059669" />
-              AI-POWERED HYDROGEOLOGY & CROP RESILIENCE
+              AI GROUNDWATER & CROP RESILIENCE PLATFORM
             </span>
 
             <span style={{
@@ -101,7 +101,7 @@ export default function HeroSection({ selectedState, onStateChange, summaryData,
               fontWeight: '700'
             }}>
               <ShieldAlert size={14} color="#e11d48" />
-              CRITICAL AQUIFER EMERGENCY
+              32 CRITICAL DISTRICTS
             </span>
 
             <span style={{ fontSize: '0.8rem', color: '#64748b', fontWeight: '500' }}>
@@ -124,19 +124,19 @@ export default function HeroSection({ selectedState, onStateChange, summaryData,
               WebkitBackgroundClip: 'text',
               WebkitTextFillColor: 'transparent'
             }}>
-              Breaking the Paddy-Wheat Trap.
+              Breaking the Paddy-Wheat Monoculture.
             </span>
           </h1>
 
-          {/* Subtitle */}
+          {/* Conversational Explanation */}
           <p style={{
             fontSize: '1.05rem',
             lineHeight: 1.6,
             color: '#334155',
-            margin: '0 0 1.5rem 0',
-            maxWidth: '820px'
+            margin: '0 0 1.25rem 0',
+            maxWidth: '840px'
           }}>
-            JalYukti is a scientific decision-support engine across <strong>45 districts of Punjab & Haryana</strong>. We fuse high-resolution hydrogeological records, multi-layer GIS terrain overlays, and state subsidy optimization (up to <strong>₹17,500/ha</strong>) to safeguard water tables while maximizing farm income.
+            <strong>What is JalYukti?</strong> Groundwater in Punjab and Haryana is dropping by up to 1 meter per year due to water-intensive flood-irrigated Paddy. <strong>JalYukti is an AI platform</strong> that helps policymakers and farmers switch to high-profit alternative crops (Maize, Cotton, Pulses) with state subsidies up to <strong>₹17,500/ha</strong> and locate optimal <strong>artificial recharge structures</strong>.
           </p>
 
           {/* State Switcher & Action Buttons */}
@@ -186,27 +186,27 @@ export default function HeroSection({ selectedState, onStateChange, summaryData,
                 display: 'inline-flex',
                 alignItems: 'center',
                 gap: '8px',
-                background: '#ffffff',
-                border: '1px solid #a7f3d0',
-                color: '#065f46',
+                background: '#059669',
+                border: '1px solid #047857',
+                color: '#ffffff',
                 padding: '9px 18px',
                 borderRadius: '12px',
                 fontSize: '0.88rem',
                 fontWeight: '700',
                 cursor: 'pointer',
-                boxShadow: '0 2px 6px rgba(0,0,0,0.03)',
+                boxShadow: '0 4px 14px rgba(5, 150, 105, 0.25)',
                 transition: 'all 0.2s'
               }}
               onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = '#059669';
+                e.currentTarget.style.background = '#047857';
                 e.currentTarget.style.transform = 'translateY(-1px)';
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.borderColor = '#a7f3d0';
+                e.currentTarget.style.background = '#059669';
                 e.currentTarget.style.transform = 'translateY(0)';
               }}
             >
-              <MapPin size={16} color="#059669" />
+              <MapPin size={16} color="#ffffff" />
               Explore Interactive Map <ArrowRight size={15} />
             </button>
           </div>

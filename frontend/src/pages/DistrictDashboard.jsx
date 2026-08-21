@@ -8,19 +8,20 @@ import {
   fetchDistricts
 } from '../utils/api';
 import Header from '../components/Header';
+import Footer from '../components/Footer';
 import OverviewCards from '../components/OverviewCards';
 import CropRecommendation from '../components/CropRecommendation';
 import RechargeMap from '../components/RechargeMap';
 import ForecastChart from '../components/ForecastChart';
-import ExplainabilityPanel from '../components/ExplainabilityPanel';
 import LoadingSpinner from '../components/ui/LoadingSpinner';
 import ErrorCard from '../components/ui/ErrorCard';
-import { MapPin, ShieldAlert, Sparkles } from 'lucide-react';
+import { MapPin, ShieldAlert, Sparkles, Sprout, Layers, TrendingUp } from 'lucide-react';
 
 export default function DistrictDashboard() {
   const { id } = useParams();
   const navigate = useNavigate();
 
+  const [activeTab, setActiveTab] = useState('crops');
   const [allDistricts, setAllDistricts] = useState([]);
   const [dashboardData, setDashboardData] = useState(null);
   const [cropData, setCropData] = useState(null);
@@ -75,6 +76,12 @@ export default function DistrictDashboard() {
     navigate(`/district/${newDistrictId}`);
   };
 
+  const tabs = [
+    { id: 'crops', label: 'Crop Diversification', icon: <Sprout size={18} /> },
+    { id: 'recharge', label: 'GIS Recharge Planner', icon: <Layers size={18} /> },
+    { id: 'forecast', label: '10-Year Forecast', icon: <TrendingUp size={18} /> }
+  ];
+
   return (
     <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
       <Header currentDistrict={dashboardData ? { name: dashboardData.district_name, state: dashboardData.state, stress: dashboardData.groundwater_stress } : null} />
@@ -88,7 +95,7 @@ export default function DistrictDashboard() {
             alignItems: 'center',
             flexWrap: 'wrap',
             gap: '1rem',
-            marginBottom: '1.75rem',
+            marginBottom: '1.5rem',
             background: '#ffffff',
             border: '1px solid rgba(16, 185, 129, 0.2)',
             borderRadius: '20px',
@@ -169,23 +176,68 @@ export default function DistrictDashboard() {
           <ErrorCard message={`Error loading district data: ${error}`} />
         ) : (
           <>
-            {/* 1. Overview Cards */}
+            {/* 1. Overview Metric Cards */}
             <OverviewCards data={dashboardData} />
 
-            {/* 2. Crop Diversification Engine */}
-            <CropRecommendation data={cropData} onCropChange={handleCropChange} />
+            {/* 2. Sub-Navigation Tabs (JalDrishti Style) */}
+            <div style={{
+              display: 'flex',
+              gap: '8px',
+              background: '#f1f5f9',
+              padding: '6px',
+              borderRadius: '14px',
+              marginBottom: '1.5rem',
+              border: '1px solid #e2e8f0',
+              flexWrap: 'wrap'
+            }}>
+              {tabs.map(tab => {
+                const isActive = activeTab === tab.id;
+                return (
+                  <button
+                    key={tab.id}
+                    onClick={() => setActiveTab(tab.id)}
+                    style={{
+                      flex: '1 1 200px',
+                      display: 'flex',
+                      alignItems: 'center',
+                      justifyContent: 'center',
+                      gap: '8px',
+                      padding: '10px 18px',
+                      borderRadius: '10px',
+                      border: 'none',
+                      fontSize: '0.9rem',
+                      fontWeight: isActive ? '800' : '600',
+                      color: isActive ? '#ffffff' : '#475569',
+                      background: isActive ? 'linear-gradient(135deg, #059669, #047857)' : 'transparent',
+                      cursor: 'pointer',
+                      transition: 'all 0.2s',
+                      boxShadow: isActive ? '0 4px 12px rgba(5, 150, 105, 0.25)' : 'none'
+                    }}
+                  >
+                    {tab.icon}
+                    {tab.label}
+                  </button>
+                );
+              })}
+            </div>
 
-            {/* 3. GIS Artificial Recharge Map */}
-            <RechargeMap data={rechargeData} />
+            {/* 3. Tab Content Rendering */}
+            {activeTab === 'crops' && (
+              <CropRecommendation data={cropData} onCropChange={handleCropChange} />
+            )}
 
-            {/* 4. 10-Year Forecast Chart */}
-            <ForecastChart data={forecastData} />
+            {activeTab === 'recharge' && (
+              <RechargeMap data={rechargeData} />
+            )}
 
-            {/* 5. Explainability Footer */}
-            <ExplainabilityPanel />
+            {activeTab === 'forecast' && (
+              <ForecastChart data={forecastData} />
+            )}
           </>
         )}
       </main>
+
+      <Footer />
     </div>
   );
 }

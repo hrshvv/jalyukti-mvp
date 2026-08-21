@@ -10,7 +10,7 @@ import {
   Legend,
   CartesianGrid
 } from 'recharts';
-import { TrendingUp, Activity } from 'lucide-react';
+import { TrendingUp, Activity, Lightbulb } from 'lucide-react';
 
 function CustomTooltip({ active, payload, label }) {
   if (active && payload && payload.length) {
@@ -54,7 +54,7 @@ export default function ForecastChart({ data }) {
         alignItems: 'flex-start',
         flexWrap: 'wrap',
         gap: '1rem',
-        marginBottom: '1.5rem'
+        marginBottom: '1rem'
       }}>
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
@@ -87,6 +87,26 @@ export default function ForecastChart({ data }) {
         >
           {showConfidence ? '✓ 95% Confidence Band Visible' : 'Show 95% Confidence Band'}
         </button>
+      </div>
+
+      {/* Plain English Guide Bar */}
+      <div style={{
+        display: 'flex',
+        alignItems: 'center',
+        gap: '8px',
+        background: '#f0fdf4',
+        border: '1px solid #a7f3d0',
+        borderRadius: '10px',
+        padding: '8px 14px',
+        marginBottom: '1.25rem',
+        fontSize: '0.82rem',
+        color: '#065f46',
+        fontWeight: '600'
+      }}>
+        <Lightbulb size={16} color="#059669" />
+        <span>
+          <strong>How to read this chart:</strong> The <strong>Red Dashed Line</strong> shows rapid water table collapse if no action is taken. The <strong>Green Solid Line</strong> shows how water levels stabilize when farmers diversify crops and build recharge structures.
+        </span>
       </div>
 
       {/* Impact Metric Banner */}

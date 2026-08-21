@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Sprout, Droplet, Award, Sparkles } from 'lucide-react';
+import { Sprout, Droplet, Award, Sparkles, Lightbulb } from 'lucide-react';
 
 export default function CropRecommendation({ data, onCropChange }) {
   const [selectedCropId, setSelectedCropId] = useState(data?.recommendations?.[0]?.id || null);
@@ -17,7 +17,7 @@ export default function CropRecommendation({ data, onCropChange }) {
         alignItems: 'flex-start',
         flexWrap: 'wrap',
         gap: '1rem',
-        marginBottom: '1.5rem'
+        marginBottom: '1rem'
       }}>
         <div>
           <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
@@ -63,6 +63,26 @@ export default function CropRecommendation({ data, onCropChange }) {
             <option value="paddy_basmati" style={{ background: '#ffffff', color: '#0f172a' }}>Paddy (Basmati)</option>
           </select>
         </div>
+      </div>
+
+      {/* Helpful Hint */}
+      <div style={{
+        display: 'flex',
+        alignItems: 'center',
+        gap: '8px',
+        background: '#ecfdf5',
+        border: '1px solid #a7f3d0',
+        borderRadius: '10px',
+        padding: '8px 14px',
+        marginBottom: '1.25rem',
+        fontSize: '0.82rem',
+        color: '#065f46',
+        fontWeight: '600'
+      }}>
+        <Lightbulb size={16} color="#059669" />
+        <span>
+          <strong>How this works:</strong> Below is your current high-water crop compared against low-water alternative crops. Click on any crop card to see why the AI recommended it.
+        </span>
       </div>
 
       {/* Current Crop Baseline Stats */}
