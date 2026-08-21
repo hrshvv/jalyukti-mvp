@@ -1,0 +1,221 @@
+import React, { useState } from 'react';
+import { Sprout, Droplet, DollarSign, Award, Check, Sparkles, ChevronRight } from 'lucide-react';
+
+export default function CropRecommendation({ data, onCropChange }) {
+  if (!data) return null;
+
+  const [selectedCropId, setSelectedCropId] = useState(data.recommendations[0]?.id || null);
+
+  const activeRec = data.recommendations.find(r => r.id === selectedCropId) || data.recommendations[0];
+
+  return (
+    <div className="glass-panel" style={{ padding: '1.5rem', marginBottom: '1.5rem' }}>
+      {/* Header */}
+      <div style={{
+        display: 'flex',
+        justifyContent: 'space-between',
+        alignItems: 'flex-start',
+        flexWrap: 'wrap',
+        gap: '1rem',
+        marginBottom: '1.25rem'
+      }}>
+        <div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <div style={{ background: 'rgba(16, 185, 129, 0.15)', padding: '6px', borderRadius: '8px', color: '#10b981' }}>
+              <Sprout size={20} />
+            </div>
+            <h3 style={{ fontSize: '1.25rem', fontWeight: '700', color: '#ffffff', margin: 0 }}>
+              Crop Diversification & Water-Saving Recommender
+            </h3>
+          </div>
+          <p style={{ fontSize: '0.85rem', color: '#94a3b8', margin: '4px 0 0 0' }}>
+            Multi-attribute decision optimization for breaking the Paddy-Wheat monoculture in {data.district_name}, {data.state}.
+          </p>
+        </div>
+
+        {/* Current Crop Switcher */}
+        <div style={{
+          display: 'flex',
+          alignItems: 'center',
+          gap: '8px',
+          background: 'rgba(15, 23, 42, 0.8)',
+          padding: '6px 12px',
+          borderRadius: '10px',
+          border: '1px solid rgba(255, 255, 255, 0.1)'
+        }}>
+          <span style={{ fontSize: '0.75rem', color: '#94a3b8', textTransform: 'uppercase', fontWeight: '600' }}>
+            Current Crop:
+          </span>
+          <select
+            value={data.current_crop.id}
+            onChange={(e) => onCropChange && onCropChange(e.target.value)}
+            style={{
+              background: 'transparent',
+              border: 'none',
+              color: '#38bdf8',
+              fontWeight: '700',
+              fontSize: '0.85rem',
+              outline: 'none',
+              cursor: 'pointer'
+            }}
+          >
+            <option value="paddy_non_basmati" style={{ background: '#0f172a' }}>Paddy (Non-Basmati / PR)</option>
+            <option value="paddy_basmati" style={{ background: '#0f172a' }}>Paddy (Basmati)</option>
+          </select>
+        </div>
+      </div>
+
+      {/* Current Crop Baseline Stats */}
+      <div style={{
+        background: 'rgba(244, 63, 94, 0.08)',
+        border: '1px solid rgba(244, 63, 94, 0.2)',
+        borderRadius: '12px',
+        padding: '1rem',
+        display: 'flex',
+        justifyContent: 'space-between',
+        alignItems: 'center',
+        flexWrap: 'wrap',
+        gap: '1rem',
+        marginBottom: '1.25rem'
+      }}>
+        <div>
+          <span style={{ fontSize: '0.75rem', color: '#fda4af', fontWeight: '600', textTransform: 'uppercase' }}>
+            Baseline Benchmark
+          </span>
+          <h4 style={{ fontSize: '1.1rem', fontWeight: '700', color: '#ffffff', margin: '2px 0 0 0' }}>
+            {data.current_crop.name}
+          </h4>
+        </div>
+        <div style={{ display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>
+          <div>
+            <span style={{ fontSize: '0.7rem', color: '#94a3b8', display: 'block' }}>Water Requirement</span>
+            <strong style={{ color: '#fda4af', fontSize: '1rem' }}>{data.current_crop.water_req_mm} mm</strong>
+          </div>
+          <div>
+            <span style={{ fontSize: '0.7rem', color: '#94a3b8', display: 'block' }}>Net Farmer Return</span>
+            <strong style={{ color: '#ffffff', fontSize: '1rem' }}>₹{data.current_crop.profit_per_ha.toLocaleString()} / ha</strong>
+          </div>
+          <div>
+            <span style={{ fontSize: '0.7rem', color: '#94a3b8', display: 'block' }}>Govt MSP</span>
+            <strong style={{ color: '#ffffff', fontSize: '1rem' }}>₹{data.current_crop.msp_per_quintal} / qtl</strong>
+          </div>
+        </div>
+      </div>
+
+      {/* Candidate Alternatives Grid */}
+      <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(280px, 1fr))', gap: '1rem', marginBottom: '1.25rem' }}>
+        {data.recommendations.map((rec, idx) => {
+          const isSelected = rec.id === (activeRec ? activeRec.id : null);
+          return (
+            <div
+              key={rec.id}
+              onClick={() => setSelectedCropId(rec.id)}
+              style={{
+                background: isSelected ? 'rgba(56, 189, 248, 0.12)' : 'rgba(15, 23, 42, 0.6)',
+                border: isSelected ? '1px solid rgba(56, 189, 248, 0.5)' : '1px solid rgba(255, 255, 255, 0.08)',
+                borderRadius: '12px',
+                padding: '1rem',
+                cursor: 'pointer',
+                transition: 'all 0.2s',
+                position: 'relative'
+              }}
+              onMouseEnter={(e) => {
+                if (!isSelected) e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.2)';
+              }}
+              onMouseLeave={(e) => {
+                if (!isSelected) e.currentTarget.style.borderColor = 'rgba(255, 255, 255, 0.08)';
+              }}
+            >
+              {idx === 0 && (
+                <div style={{
+                  position: 'absolute',
+                  top: '-10px',
+                  right: '12px',
+                  background: 'linear-gradient(135deg, #10b981, #059669)',
+                  color: '#ffffff',
+                  fontSize: '0.65rem',
+                  fontWeight: '700',
+                  padding: '2px 8px',
+                  borderRadius: '12px',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '4px',
+                  boxShadow: '0 2px 8px rgba(16, 185, 129, 0.4)'
+                }}>
+                  <Sparkles size={10} /> TOP RANKED
+                </div>
+              )}
+
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
+                <h4 style={{ fontSize: '1.05rem', fontWeight: '700', color: '#ffffff', margin: 0 }}>
+                  {rec.name}
+                </h4>
+                <div style={{
+                  background: 'rgba(56, 189, 248, 0.15)',
+                  color: '#38bdf8',
+                  padding: '2px 8px',
+                  borderRadius: '6px',
+                  fontSize: '0.75rem',
+                  fontWeight: '700'
+                }}>
+                  {rec.suitability_score}/100
+                </div>
+              </div>
+
+              {/* Water & Profit Badges */}
+              <div style={{ display: 'flex', gap: '8px', flexWrap: 'wrap', marginBottom: '10px' }}>
+                <span style={{
+                  background: 'rgba(16, 185, 129, 0.15)',
+                  color: '#34d399',
+                  padding: '3px 8px',
+                  borderRadius: '6px',
+                  fontSize: '0.75rem',
+                  fontWeight: '600',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '4px'
+                }}>
+                  <Droplet size={12} /> Save {rec.water_saving_pct}% Water
+                </span>
+
+                {rec.subsidy_applied > 0 && (
+                  <span className="badge badge-subsidy">
+                    <Award size={12} /> +₹{rec.subsidy_applied.toLocaleString()} Subsidy
+                  </span>
+                )}
+              </div>
+
+              {/* Metrics Row */}
+              <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px', fontSize: '0.75rem', color: '#94a3b8' }}>
+                <div>Water: <strong style={{ color: '#38bdf8' }}>{rec.water_req_mm} mm</strong></div>
+                <div>Net Margin: <strong style={{ color: '#ffffff' }}>₹{rec.profit_per_ha.toLocaleString()}</strong></div>
+              </div>
+            </div>
+          );
+        })}
+      </div>
+
+      {/* Selected Crop Explainability Box */}
+      {activeRec && (
+        <div style={{
+          background: 'rgba(15, 23, 42, 0.9)',
+          border: '1px solid rgba(56, 189, 248, 0.25)',
+          borderRadius: '12px',
+          padding: '1.25rem'
+        }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
+            <Award size={18} color="#38bdf8" />
+            <h4 style={{ fontSize: '0.95rem', fontWeight: '700', color: '#ffffff', margin: 0 }}>
+              Algorithmic Decision Rationale: {activeRec.name}
+            </h4>
+          </div>
+          <ul style={{ margin: 0, paddingLeft: '1.25rem', fontSize: '0.85rem', color: '#cbd5e1', lineHeight: '1.6' }}>
+            {activeRec.reasoning.map((item, i) => (
+              <li key={i}>{item}</li>
+            ))}
+          </ul>
+        </div>
+      )}
+    </div>
+  );
+}

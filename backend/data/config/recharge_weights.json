@@ -1,0 +1,36 @@
+{
+  "weights": {
+    "soil_permeability": 0.30,
+    "slope_gradient": 0.25,
+    "rainfall_availability": 0.20,
+    "elevation_depression": 0.15,
+    "land_use_feasibility": 0.10
+  },
+  "zone_thresholds": {
+    "high": 70,
+    "moderate": 45,
+    "low": 0
+  },
+  "structure_rules": [
+    {
+      "type": "Recharge Shaft with Injection Bore",
+      "conditions": "High soil permeability (Sand > 60%), Flat slope (< 2°), Severe aquifer stress (> 25 mbgl)",
+      "ideal_for": "Deep alluvial aquifers of Malwa and GT-Belt canal commands"
+    },
+    {
+      "type": "Percolation Pit & Trench System",
+      "conditions": "Moderate-to-high permeability, Gentle slope (2–4°)",
+      "ideal_for": "Farmland edge collection, community field channels"
+    },
+    {
+      "type": "Village Pond Desiltation & Recharge Well",
+      "conditions": "Natural drainage depressions, community common lands",
+      "ideal_for": "Reclaiming traditional water bodies for monsoon runoff percolation"
+    },
+    {
+      "type": "Check Dam / Gully Plug",
+      "conditions": "Moderate slope (> 3°), Sub-mountainous Kandi/Shivalik foothills (Hoshiarpur, Rupnagar, Panchkula)",
+      "ideal_for": "Stream runoff deceleration and foothill recharge"
+    }
+  ]
+}

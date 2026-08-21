@@ -1,0 +1,3467 @@
+{
+  "sangrur": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 19.61,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 20.02,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 21.28,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 22.85,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 23.4,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 24.2,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 25.89,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 26.84,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 27.31,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 28.78,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 30.18,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 30.62,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 31.65,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 33.32,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 34.04,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "patiala": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 17.61,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 17.85,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 18.88,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 20.32,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 20.74,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 21.32,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 22.82,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 23.66,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 23.94,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 25.19,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 26.47,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 26.76,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 27.56,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 29.07,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 29.68,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "jalandhar": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 18.31,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 18.72,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 19.03,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 20.34,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 21.2,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 21.3,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 22.27,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 23.52,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 23.75,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 24.26,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 25.64,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 26.25,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 26.43,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 27.6,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 28.67,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "ludhiana": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 18.72,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 19.11,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 19.83,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 21.39,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 22.16,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 22.52,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 23.9,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 25.12,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 25.42,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 26.38,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 27.9,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 28.45,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 28.97,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 30.48,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 31.48,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "amritsar": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 15.11,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 15.61,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 15.7,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 16.81,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 17.76,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 17.79,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 18.48,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 19.73,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 20.01,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 20.26,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 21.5,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 22.23,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 22.25,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 23.17,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 24.3,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "barnala": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 19.56,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 19.94,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 21.09,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 22.67,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 23.26,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 23.95,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 25.59,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 26.59,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 27,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 28.37,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 29.81,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 30.25,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 31.17,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 32.83,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 33.6,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "bathinda": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 10.6,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 10.51,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 11.29,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 12.35,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 12.39,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 12.71,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 13.9,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 14.33,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 14.31,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 15.29,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 16.17,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 16.1,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 16.66,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 17.83,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 18.03,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "faridkot": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 12.81,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 12.83,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 13.39,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 14.64,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 14.97,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 15.12,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 16.29,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 17.08,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 17.06,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 17.86,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 19.02,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 19.16,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 19.5,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 20.75,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 21.31,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "fatehgarh_sahib": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 16.44,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 16.65,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 17.42,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 18.85,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 19.36,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 19.71,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 21.08,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 22.04,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 22.21,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 23.22,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 24.56,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 24.88,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 25.43,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 26.87,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 27.6,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "fazilka": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 9.32,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 9.07,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 9.56,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 10.51,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 10.46,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 10.51,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 11.5,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 11.88,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 11.65,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 12.36,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 13.17,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 12.98,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 13.25,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 14.26,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 14.4,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "firozpur": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 12.88,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 12.94,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 13.31,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 14.52,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 14.97,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 14.98,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 16.01,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 16.91,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 16.87,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 17.47,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 18.66,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 18.88,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 19.05,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 20.21,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 20.88,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "gurdaspur": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 10.5,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 11.03,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 10.82,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 11.48,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 12.4,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 12.3,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 12.51,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 13.56,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 13.85,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 13.7,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 14.57,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 15.31,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 15.11,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 15.55,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 16.58,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "hoshiarpur": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 11.63,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 11.87,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 11.8,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 12.75,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 13.44,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 13.26,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 13.82,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 14.84,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 14.87,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 14.98,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 16.04,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 16.49,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 16.33,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 17.11,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 17.99,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "kapurthala": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 15.72,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 16.18,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 16.48,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 17.8,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 18.71,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 18.83,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 19.79,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 21.08,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 21.35,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 21.85,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 23.24,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 23.91,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 24.09,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 25.26,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 26.38,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "malerkotla": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 18.97,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 19.29,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 20.28,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 21.83,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 22.41,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 22.96,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 24.5,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 25.53,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 25.85,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 27.07,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 28.5,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 28.91,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 29.68,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 31.26,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 32.05,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "mansa": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 12.91,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 12.98,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 14.02,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 15.11,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 15.21,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 15.8,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 17.11,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 17.53,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 17.72,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 18.93,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 19.81,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 19.85,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 20.68,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 21.92,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 22.14,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "moga": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 18.64,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 18.97,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 19.71,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 21.24,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 21.93,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 22.29,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 23.67,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 24.82,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 25.08,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 26.06,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 27.53,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 28.01,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 28.54,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 30.04,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 30.95,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "muktsar": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 9.16,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 8.88,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 9.29,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 10.24,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 10.19,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 10.17,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 11.12,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 11.51,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 11.24,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 11.89,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 12.7,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 12.5,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 12.69,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 13.68,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 13.83,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "nawanshahr": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 15.91,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 16.2,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 16.59,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 17.93,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 18.64,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 18.74,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 19.81,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 20.95,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 21.09,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 21.71,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 23.07,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 23.54,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 23.76,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 25,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 25.93,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "pathankot": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 6.62,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 6.99,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 6.47,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 6.69,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 7.39,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 7.09,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 6.86,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 7.6,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 7.73,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 7.23,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 7.68,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 8.23,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 7.78,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 7.78,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 8.54,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "rupnagar": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 9.66,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 9.57,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 9.74,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 10.78,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 11.09,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 10.92,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 11.75,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 12.51,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 12.3,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 12.7,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 13.73,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 13.81,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 13.79,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 14.77,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 15.3,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "sas_nagar": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 15.77,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 15.96,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 16.66,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 18.07,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 18.58,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 18.88,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 20.2,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 21.16,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 21.31,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 22.25,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 23.58,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 23.89,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 24.38,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 25.79,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 26.51,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "tarn_taran": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 16.29,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 16.87,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 17.22,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 18.59,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 19.63,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 19.83,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 20.82,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 22.22,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 22.6,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 23.14,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 24.6,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 25.4,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 25.64,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 26.85,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 28.09,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "karnal": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 11.84,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 12.14,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 13.46,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 14.53,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 14.71,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 15.63,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 17.03,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 17.43,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 17.9,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 19.34,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 20.17,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 20.37,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 21.52,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 22.77,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 23.02,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "kurukshetra": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 21.14,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 21.66,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 23.15,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 24.67,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 25.2,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 26.24,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 27.99,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 28.84,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 29.48,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 31.14,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 32.44,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 32.93,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 34.21,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 35.88,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 36.53,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "kaithal": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 18.76,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 19.25,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 20.75,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 22.12,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 22.55,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 23.62,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 25.28,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 25.97,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 26.61,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 28.25,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 29.38,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 29.8,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 31.11,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 32.65,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 33.17,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "sirsa": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 14.46,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 14.75,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 16.06,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 16.96,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 17.07,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 18.02,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 19.3,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 19.56,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 20.05,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 21.43,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 22.1,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 22.26,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 23.42,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 24.53,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 24.67,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "ambala": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 12.98,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 12.98,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 13.75,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 14.95,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 15.15,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 15.47,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 16.73,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 17.35,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 17.38,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 18.38,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 19.43,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 19.49,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 20.03,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 21.31,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 21.69,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "bhiwani": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 11.86,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 12.4,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 13.61,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 13.88,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 14,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 15.14,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 15.87,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 15.81,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 16.6,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 17.7,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 17.78,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 18.11,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 19.33,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 19.81,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 19.81,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "charkhi_dadri": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 12.04,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 12.65,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 13.75,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 13.86,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 14.02,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 15.15,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 15.69,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 15.59,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 16.43,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 17.4,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 17.35,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 17.74,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 18.89,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 19.2,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 19.2,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "faridabad": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 18.35,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 19.43,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 20.84,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 21.23,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 21.85,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 23.36,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 24.15,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 24.45,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 25.74,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 26.98,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 27.25,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 28.11,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 29.61,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 30.17,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 30.61,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "fatehabad": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 16.51,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 16.92,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 18.34,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 19.35,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 19.57,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 20.64,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 22.02,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 22.38,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 22.99,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 24.49,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 25.25,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 25.53,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 26.81,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 28.02,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 28.27,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "gurugram": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 21.28,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 22.6,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 24.3,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 24.98,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 25.84,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 27.62,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 28.71,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 29.26,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 30.8,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 32.33,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 32.89,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 33.98,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 35.76,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 36.62,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 37.3,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "hisar": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 11.05,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 11.23,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 12.3,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 12.65,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 12.51,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 13.36,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 14.16,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 13.99,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 14.41,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 15.47,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 15.59,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 15.58,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 16.59,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 17.16,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 16.97,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "jhajjar": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 11.28,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 11.87,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 12.97,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 13.08,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 13.22,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 14.33,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 14.88,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 14.76,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 15.58,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 16.55,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 16.5,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 16.86,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 18.01,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 18.31,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 18.3,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "jind": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 15.64,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 16.09,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 17.51,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 18.34,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 18.53,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 19.66,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 20.91,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 21.16,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 21.84,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 23.29,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 23.88,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 24.17,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 25.48,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 26.53,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 26.71,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "mahendragarh": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 26.42,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 28.05,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 29.69,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 30.34,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 31.53,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 33.41,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 34.37,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 35.15,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 36.95,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 38.37,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 38.98,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 40.41,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 42.2,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 42.97,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 43.94,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "nuh": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 10.26,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 11.02,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 11.81,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 11.61,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 11.92,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 12.94,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 13.06,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 12.97,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 13.9,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 14.47,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 14.23,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 14.78,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 15.72,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 15.64,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 15.74,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "palwal": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 12.18,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 13.1,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 14.07,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 14.05,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 14.52,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 15.71,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 16.01,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 16.08,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 17.17,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 17.93,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 17.85,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 18.56,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 19.68,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 19.78,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 20.04,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "panchkula": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 7.19,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 6.75,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 6.82,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 7.6,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 7.48,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 7.15,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 7.84,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 8.17,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 7.68,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 8,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 8.7,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 8.38,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 8.24,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 9.02,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 9.11,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "panipat": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 15.65,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 16.04,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 17.43,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 18.28,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 18.44,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 19.51,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 20.78,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 21.03,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 21.64,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 23.07,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 23.68,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 23.93,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 25.2,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 26.27,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 26.43,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "rewari": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 21.11,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 22.62,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 24.23,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 24.84,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 25.9,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 27.72,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 28.67,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 29.34,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 31.03,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 32.44,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 32.98,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 34.29,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 36.03,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 36.78,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 37.63,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "rohtak": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 11.25,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 11.64,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 12.76,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 13.01,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 13,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 14.01,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 14.71,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 14.57,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 15.19,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 16.25,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 16.29,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 16.46,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 17.57,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 18.04,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 17.92,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "sonipat": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 14.69,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 15.26,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 16.64,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 17.2,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 17.4,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 18.62,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 19.63,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 19.74,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 20.56,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 21.89,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 22.23,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 22.6,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 23.94,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 24.72,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 24.84,
+      "monsoon_recharge_m": 0.81
+    }
+  ],
+  "yamunanagar": [
+    {
+      "year": 2010,
+      "avg_depth_mbgl": 9.79,
+      "monsoon_recharge_m": 0.84
+    },
+    {
+      "year": 2011,
+      "avg_depth_mbgl": 9.58,
+      "monsoon_recharge_m": 0.88
+    },
+    {
+      "year": 2012,
+      "avg_depth_mbgl": 10.28,
+      "monsoon_recharge_m": 0.66
+    },
+    {
+      "year": 2013,
+      "avg_depth_mbgl": 11.18,
+      "monsoon_recharge_m": 0.38
+    },
+    {
+      "year": 2014,
+      "avg_depth_mbgl": 11.06,
+      "monsoon_recharge_m": 0.31
+    },
+    {
+      "year": 2015,
+      "avg_depth_mbgl": 11.3,
+      "monsoon_recharge_m": 0.5
+    },
+    {
+      "year": 2016,
+      "avg_depth_mbgl": 12.36,
+      "monsoon_recharge_m": 0.79
+    },
+    {
+      "year": 2017,
+      "avg_depth_mbgl": 12.6,
+      "monsoon_recharge_m": 0.9
+    },
+    {
+      "year": 2018,
+      "avg_depth_mbgl": 12.48,
+      "monsoon_recharge_m": 0.74
+    },
+    {
+      "year": 2019,
+      "avg_depth_mbgl": 13.37,
+      "monsoon_recharge_m": 0.45
+    },
+    {
+      "year": 2020,
+      "avg_depth_mbgl": 14.08,
+      "monsoon_recharge_m": 0.3
+    },
+    {
+      "year": 2021,
+      "avg_depth_mbgl": 13.87,
+      "monsoon_recharge_m": 0.43
+    },
+    {
+      "year": 2022,
+      "avg_depth_mbgl": 14.35,
+      "monsoon_recharge_m": 0.71
+    },
+    {
+      "year": 2023,
+      "avg_depth_mbgl": 15.37,
+      "monsoon_recharge_m": 0.89
+    },
+    {
+      "year": 2024,
+      "avg_depth_mbgl": 15.4,
+      "monsoon_recharge_m": 0.81
+    }
+  ]
+}

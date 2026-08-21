@@ -1,0 +1,8 @@
+{
+  "recharge_benefit_m_per_year": 0.45,
+  "crop_switch_benefit_m_per_year": 0.38,
+  "intervention_start_year": 2025,
+  "default_horizon_years": 10,
+  "model_type": "Ordinary Least Squares (OLS) with Intervention Scenario Branching",
+  "disclaimer": "Scenario projections are computational decision-support estimates based on CGWB historical trends and policy intervention parameters. Real-world groundwater fluctuations are subject to monsoonal recharge variability, local tube-well extraction intensity, and state policy enforcement."
+}
