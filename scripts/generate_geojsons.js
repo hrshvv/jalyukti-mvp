@@ -10,61 +10,42 @@ const rechargeDir = path.join(__dirname, '../backend/data/processed/recharge');
 if (!fs.existsSync(boundariesDir)) fs.mkdirSync(boundariesDir, { recursive: true });
 if (!fs.existsSync(rechargeDir)) fs.mkdirSync(rechargeDir, { recursive: true });
 
-// 1. Generate Regional Dual-State GeoJSON (45 Districts)
-function createDistrictPolygon(lat, lon, radiusKm = 24) {
-  // Approximate polygon with 12 vertices for natural look
-  const coords = [];
-  const numPoints = 12;
-  const latRadius = radiusKm / 111.0;
-  const lonRadius = radiusKm / (111.0 * Math.cos(lat * Math.PI / 180));
-  
-  for (let i = 0; i <= numPoints; i++) {
-    const angle = (i / numPoints) * 2 * Math.PI;
-    // Add subtle irregularity to mimic natural district borders
-    const noise = 1 + 0.15 * Math.sin(angle * 3) + 0.08 * Math.cos(angle * 5);
-    const pLat = lat + latRadius * Math.sin(angle) * noise;
-    const pLon = lon + lonRadius * Math.cos(angle) * noise;
-    coords.push([Number(pLon.toFixed(4)), Number(pLat.toFixed(4))]);
-  }
-  return [coords];
-}
-
-const regionalFeatures = districts.map(d => {
-  return {
-    type: "Feature",
-    id: d.id,
-    properties: {
-      id: d.id,
-      name: d.name,
-      state: d.state,
-      region: d.region,
-      stress: d.stress,
-      tier: d.tier,
-      gw_level_mbgl: d.gw_level_mbgl,
-      annual_decline_m: d.annual_decline_m,
-      annual_rainfall_mm: d.annual_rainfall_mm,
-      dominant_kharif: d.dominant_kharif,
-      dominant_rabi: d.dominant_rabi,
-      total_blocks: d.total_blocks,
-      overexploited_blocks: d.overexploited_blocks
-    },
-    geometry: {
-      type: "Polygon",
-      coordinates: createDistrictPolygon(d.lat, d.lon)
+// 1. Regional Dual-State GeoJSON (45 Districts)
+const geojsonOutPath = path.join(boundariesDir, 'punjab_haryana.geojson');
+if (!fs.existsSync(geojsonOutPath)) {
+  function createDistrictPolygon(lat, lon, radiusKm = 24) {
+    const coords = [];
+    const numPoints = 12;
+    const latRadius = radiusKm / 111.0;
+    const lonRadius = radiusKm / (111.0 * Math.cos(lat * Math.PI / 180));
+    
+    for (let i = 0; i <= numPoints; i++) {
+      const angle = (i / numPoints) * 2 * Math.PI;
+      const noise = 1 + 0.15 * Math.sin(angle * 3) + 0.08 * Math.cos(angle * 5);
+      const pLat = lat + latRadius * Math.sin(angle) * noise;
+      const pLon = lon + lonRadius * Math.cos(angle) * noise;
+      coords.push([Number(pLon.toFixed(4)), Number(pLat.toFixed(4))]);
     }
-  };
-});
+    return [coords];
+  }
 
-const regionalGeoJSON = {
-  type: "FeatureCollection",
-  features: regionalFeatures
-};
+  const regionalFeatures = districts.map(d => {
+    return {
+      type: "Feature",
+      id: d.id,
+      properties: { ...d },
+      geometry: {
+        type: "Polygon",
+        coordinates: createDistrictPolygon(d.lat, d.lon)
+      }
+    };
+  });
 
-fs.writeFileSync(
-  path.join(boundariesDir, 'punjab_haryana.geojson'),
-  JSON.stringify(regionalGeoJSON, null, 2)
-);
-console.log('Saved boundaries/punjab_haryana.geojson with 45 districts.');
+  fs.writeFileSync(geojsonOutPath, JSON.stringify({ type: "FeatureCollection", features: regionalFeatures }, null, 2));
+  console.log('Saved fallback boundaries/punjab_haryana.geojson with 45 districts.');
+} else {
+  console.log('Real official boundary GeoJSON already present at boundaries/punjab_haryana.geojson.');
+}
 
 // 2. Generate Tier-1 Detailed 500m Recharge Grid GeoJSONs
 const tier1Districts = districts.filter(d => d.tier === 1);

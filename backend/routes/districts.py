@@ -1,3 +1,4 @@
+# pyrefly: ignore [missing-import]
 from fastapi import APIRouter, Query
 from typing import Optional
 from data_loader import load_json, load_geojson

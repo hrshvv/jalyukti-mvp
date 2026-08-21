@@ -1,8 +1,28 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { MapContainer, TileLayer, GeoJSON } from 'react-leaflet';
+import { MapContainer, TileLayer, GeoJSON, useMap } from 'react-leaflet';
 import { MapPin, Lightbulb } from 'lucide-react';
+import L from 'leaflet';
 import 'leaflet/dist/leaflet.css';
+
+// Component to dynamically fit map view to GeoJSON bounding box
+function MapBoundsUpdater({ geojson }) {
+  const map = useMap();
+  useEffect(() => {
+    if (geojson && geojson.features && geojson.features.length > 0) {
+      try {
+        const layer = L.geoJSON(geojson);
+        const bounds = layer.getBounds();
+        if (bounds.isValid()) {
+          map.fitBounds(bounds, { padding: [25, 25], maxZoom: 8.5 });
+        }
+      } catch (e) {
+        console.error('Error fitting bounds:', e);
+      }
+    }
+  }, [geojson, map]);
+  return null;
+}
 
 export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
   const navigate = useNavigate();
@@ -22,21 +42,48 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
     const isHovered = hoveredDistrict && hoveredDistrict.id === feature.properties.id;
     return {
       fillColor: getFillColor(feature.properties.stress),
-      weight: isHovered ? 3.5 : 1.8,
+      weight: isHovered ? 3 : 1.2,
       opacity: 1,
       color: isHovered ? '#064e3b' : '#ffffff',
       dashArray: '',
-      fillOpacity: isHovered ? 0.88 : 0.68
+      fillOpacity: isHovered ? 0.92 : 0.72
     };
   };
 
   const onEachFeature = (feature, layer) => {
+    if (feature.properties?.name) {
+      layer.bindTooltip(
+        `<div style="font-family: inherit; font-size: 12px; font-weight: 700; color: #064e3b; padding: 2px 4px;">
+          <span>${feature.properties.name}</span>
+          <div style="font-size: 10px; font-weight: 600; color: #64748b; margin-top: 1px;">
+            ${feature.properties.stress} • ${feature.properties.state}
+          </div>
+        </div>`,
+        {
+          sticky: true,
+          direction: 'top',
+          opacity: 0.95
+        }
+      );
+    }
+
     layer.on({
-      mouseover: () => {
+      mouseover: (e) => {
         setHoveredDistrict(feature.properties);
+        const l = e.target;
+        l.setStyle({
+          weight: 3,
+          color: '#064e3b',
+          fillOpacity: 0.92
+        });
+        if (!L.Browser.ie && !L.Browser.opera && !L.Browser.edge) {
+          l.bringToFront();
+        }
       },
-      mouseout: () => {
+      mouseout: (e) => {
         setHoveredDistrict(null);
+        const l = e.target;
+        l.setStyle(styleFeature(feature));
       },
       click: () => {
         if (onDistrictSelect) {
@@ -127,6 +174,7 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
             attribution='&copy; <a href="https://carto.com/">CARTO</a>'
             url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
           />
+          <MapBoundsUpdater geojson={geojson} />
           {geojson && (
             <GeoJSON
               key={JSON.stringify(geojson.features.length)}

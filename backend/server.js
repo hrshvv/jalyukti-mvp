@@ -106,7 +106,12 @@ app.get('/api/districts', (req, res) => {
 app.get('/api/dashboard/:district_id', (req, res) => {
   try {
     const districtId = req.params.district_id;
-    const district = districts.find(d => d.id.toLowerCase() === districtId.toLowerCase());
+    const normalizedId = districtId.toLowerCase().trim().replace(/-/g, '_');
+    const district = districts.find(d => 
+      d.id.toLowerCase() === normalizedId || 
+      d.id.toLowerCase().replace(/-/g, '_') === normalizedId ||
+      d.name.toLowerCase() === districtId.toLowerCase().trim()
+    );
     if (!district) {
       return res.status(404).json({ error: `District '${districtId}' not found.` });
     }
