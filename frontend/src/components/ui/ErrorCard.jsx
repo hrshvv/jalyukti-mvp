@@ -3,41 +3,17 @@ import { AlertTriangle, RefreshCw } from 'lucide-react';
 
 export default function ErrorCard({ message = "Failed to load data.", onRetry }) {
   return (
-    <div style={{
-      background: '#fff1f2',
-      border: '1px solid #fecdd3',
-      borderRadius: '14px',
-      padding: '1.25rem 1.5rem',
-      color: '#be123c',
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'space-between',
-      flexWrap: 'wrap',
-      gap: '1rem',
-      margin: '1.5rem 0'
-    }}>
-      <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-        <AlertTriangle size={22} color="#e11d48" />
-        <span style={{ fontSize: '0.92rem', fontWeight: '600' }}>{message}</span>
+    <div className="bg-rose-50 border border-rose-200 rounded-2xl p-4 sm:p-5 text-rose-700 flex items-center justify-between flex-wrap gap-3 my-6 shadow-sm">
+      <div className="flex items-center gap-2.5">
+        <AlertTriangle size={20} className="text-rose-600 shrink-0" />
+        <span className="text-xs sm:text-sm font-semibold">{message}</span>
       </div>
       {onRetry && (
         <button
           onClick={onRetry}
-          style={{
-            background: '#ffffff',
-            border: '1px solid #fecdd3',
-            color: '#be123c',
-            padding: '6px 14px',
-            borderRadius: '8px',
-            fontSize: '0.82rem',
-            fontWeight: '700',
-            cursor: 'pointer',
-            display: 'flex',
-            alignItems: 'center',
-            gap: '6px'
-          }}
+          className="bg-white hover:bg-rose-100/50 border border-rose-200 text-rose-700 px-3.5 py-1.5 rounded-xl text-xs font-bold cursor-pointer inline-flex items-center gap-1.5 transition-colors"
         >
-          <RefreshCw size={14} /> Retry
+          <RefreshCw size={13} /> Retry
         </button>
       )}
     </div>

@@ -26,50 +26,28 @@ export default function MapPage() {
   }, [selectedState]);
 
   return (
-    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
+    <div className="min-h-screen flex flex-col bg-slate-50/50">
       <Header />
 
-      <main style={{ maxWidth: '1440px', margin: '0 auto', padding: '2rem', flex: 1, width: '100%' }}>
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 w-full flex-1">
         {/* Page Top Header with State Switcher */}
-        <div style={{
-          display: 'flex',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-          flexWrap: 'wrap',
-          gap: '1rem',
-          marginBottom: '1.5rem'
-        }}>
+        <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
           <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{
-                background: '#ecfdf5',
-                color: '#047857',
-                border: '1px solid #a7f3d0',
-                padding: '3px 8px',
-                borderRadius: '6px',
-                fontSize: '0.72rem',
-                fontWeight: '800'
-              }}>
+            <div className="flex items-center gap-2">
+              <span className="bg-emerald-50 text-emerald-800 border border-emerald-200 px-2 py-0.5 rounded-md text-[10px] sm:text-xs font-black uppercase">
                 GIS SPATIAL EXPLORER
               </span>
-              <h1 style={{ fontSize: '1.75rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
+              <h1 className="text-xl sm:text-2xl font-black text-emerald-950">
                 Regional Groundwater Stress Map
               </h1>
             </div>
-            <p style={{ fontSize: '0.88rem', color: '#64748b', margin: '3px 0 0 0' }}>
+            <p className="text-xs sm:text-sm text-slate-500 mt-1">
               Click any district polygon to open its specific crop diversification recommendations and 500m recharge map.
             </p>
           </div>
 
           {/* State Filter Buttons */}
-          <div style={{
-            display: 'flex',
-            backgroundColor: '#ffffff',
-            border: '1px solid rgba(16, 185, 129, 0.25)',
-            borderRadius: '12px',
-            padding: '4px',
-            boxShadow: '0 2px 8px rgba(0, 0, 0, 0.04)'
-          }}>
+          <div className="inline-flex bg-white border border-emerald-500/25 rounded-xl p-1 shadow-sm w-fit">
             {[
               { id: 'all', label: 'All (45)' },
               { id: 'Punjab', label: 'Punjab (23)' },
@@ -80,18 +58,11 @@ export default function MapPage() {
                 <button
                   key={tab.id}
                   onClick={() => setSelectedState(tab.id)}
-                  style={{
-                    background: isActive ? 'linear-gradient(135deg, #059669, #047857)' : 'transparent',
-                    color: isActive ? '#ffffff' : '#475569',
-                    border: 'none',
-                    padding: '7px 16px',
-                    borderRadius: '9px',
-                    fontSize: '0.85rem',
-                    fontWeight: '700',
-                    cursor: 'pointer',
-                    transition: 'all 0.2s',
-                    boxShadow: isActive ? '0 4px 12px rgba(5, 150, 105, 0.3)' : 'none'
-                  }}
+                  className={`px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+                    isActive
+                      ? 'bg-gradient-to-r from-emerald-600 to-emerald-700 text-white shadow-sm shadow-emerald-700/30'
+                      : 'text-slate-600 hover:text-slate-900'
+                  }`}
                 >
                   {tab.label}
                 </button>
@@ -101,7 +72,7 @@ export default function MapPage() {
         </div>
 
         {loading ? (
-          <div style={{ textAlign: 'center', padding: '4rem', color: '#059669' }}>
+          <div className="text-center py-16 text-emerald-600">
             <LoadingSpinner message="Loading Spatial Choropleth Polygons..." />
           </div>
         ) : error ? (

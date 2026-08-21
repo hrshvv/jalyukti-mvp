@@ -3,25 +3,11 @@ import { Loader2 } from 'lucide-react';
 
 export default function LoadingSpinner({ message = "Loading hydrogeological datasets..." }) {
   return (
-    <div style={{
-      display: 'flex',
-      flexDirection: 'column',
-      alignItems: 'center',
-      justifyContent: 'center',
-      padding: '3rem 1.5rem',
-      color: '#059669',
-      gap: '12px'
-    }}>
-      <Loader2 size={36} style={{ animation: 'spin 1s linear infinite' }} />
-      <span style={{ fontSize: '0.95rem', fontWeight: '600', color: '#475569' }}>
+    <div className="flex flex-col items-center justify-center py-12 px-4 text-emerald-600 gap-3">
+      <Loader2 size={32} className="animate-spin text-emerald-600" />
+      <span className="text-xs sm:text-sm font-semibold text-slate-600">
         {message}
       </span>
-      <style>{`
-        @keyframes spin {
-          from { transform: rotate(0deg); }
-          to { transform: rotate(360deg); }
-        }
-      `}</style>
     </div>
   );
 }

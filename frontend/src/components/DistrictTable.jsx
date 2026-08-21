@@ -39,184 +39,106 @@ export default function DistrictTable({ districts = [] }) {
   };
 
   return (
-    <div className="glass-panel" style={{ padding: '1.75rem', background: '#ffffff' }}>
+    <div className="bg-white border border-emerald-500/20 rounded-2xl p-4 sm:p-6 shadow-sm">
       {/* Controls */}
-      <div style={{
-        display: 'flex',
-        justifyContent: 'space-between',
-        alignItems: 'center',
-        flexWrap: 'wrap',
-        gap: '1rem',
-        marginBottom: '1.5rem'
-      }}>
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-5">
         <div>
-          <h3 style={{ fontSize: '1.25rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
+          <h3 className="text-base sm:text-lg font-bold text-emerald-950">
             District Hydrogeological Directory
           </h3>
-          <p style={{ fontSize: '0.85rem', color: '#64748b', margin: '3px 0 0 0' }}>
+          <p className="text-xs text-slate-500 mt-0.5">
             Showing {filteredDistricts.length} of {districts.length} districts in Punjab & Haryana
           </p>
         </div>
 
-        <div style={{ display: 'flex', alignItems: 'center', gap: '0.75rem', flexWrap: 'wrap' }}>
+        <div className="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
           {/* Search Input */}
-          <div style={{
-            display: 'flex',
-            alignItems: 'center',
-            background: '#f8fafc',
-            border: '1px solid #cbd5e1',
-            borderRadius: '10px',
-            padding: '7px 14px',
-            gap: '8px',
-            boxShadow: '0 1px 2px rgba(0, 0, 0, 0.03)'
-          }}>
-            <Search size={16} color="#059669" />
+          <div className="flex items-center bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 gap-2 shadow-sm focus-within:border-emerald-500 focus-within:ring-1 focus-within:ring-emerald-500 transition-all">
+            <Search size={16} className="text-emerald-600 shrink-0" />
             <input
               type="text"
               placeholder="Search district, crop, region..."
               value={searchTerm}
               onChange={(e) => setSearchTerm(e.target.value)}
-              style={{
-                background: 'transparent',
-                border: 'none',
-                outline: 'none',
-                color: '#0f172a',
-                fontSize: '0.88rem',
-                fontWeight: '500',
-                width: '210px'
-              }}
+              className="bg-transparent border-none outline-none text-slate-900 text-xs sm:text-sm font-semibold placeholder:text-slate-400 w-full sm:w-52"
             />
           </div>
 
           {/* Stress Filter */}
-          <div style={{
-            display: 'flex',
-            alignItems: 'center',
-            background: '#f8fafc',
-            border: '1px solid #cbd5e1',
-            borderRadius: '10px',
-            padding: '7px 12px',
-            gap: '6px',
-            boxShadow: '0 1px 2px rgba(0, 0, 0, 0.03)'
-          }}>
-            <Filter size={15} color="#059669" />
+          <div className="flex items-center bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 gap-2 shadow-sm">
+            <Filter size={15} className="text-emerald-600 shrink-0" />
             <select
               value={selectedStress}
               onChange={(e) => setSelectedStress(e.target.value)}
-              style={{
-                background: 'transparent',
-                border: 'none',
-                outline: 'none',
-                color: '#334155',
-                fontSize: '0.85rem',
-                fontWeight: '600',
-                cursor: 'pointer'
-              }}
+              className="bg-transparent border-none outline-none text-slate-700 text-xs sm:text-sm font-bold cursor-pointer w-full"
             >
-              <option value="all" style={{ background: '#ffffff', color: '#0f172a' }}>All Stress Levels</option>
-              <option value="over-exploited" style={{ background: '#ffffff', color: '#0f172a' }}>Over-exploited</option>
-              <option value="critical" style={{ background: '#ffffff', color: '#0f172a' }}>Critical</option>
-              <option value="semi-critical" style={{ background: '#ffffff', color: '#0f172a' }}>Semi-critical</option>
-              <option value="safe" style={{ background: '#ffffff', color: '#0f172a' }}>Safe</option>
+              <option value="all" className="bg-white text-slate-900">All Stress Levels</option>
+              <option value="over-exploited" className="bg-white text-slate-900">Over-exploited</option>
+              <option value="critical" className="bg-white text-slate-900">Critical</option>
+              <option value="semi-critical" className="bg-white text-slate-900">Semi-critical</option>
+              <option value="safe" className="bg-white text-slate-900">Safe</option>
             </select>
           </div>
         </div>
       </div>
 
-      {/* Table */}
-      <div style={{ overflowX: 'auto' }}>
-        <table style={{ width: '100%', borderCollapse: 'collapse', fontSize: '0.88rem', textAlign: 'left' }}>
+      {/* Table with responsive horizontal overflow */}
+      <div className="overflow-x-auto -mx-4 px-4 sm:mx-0 sm:px-0">
+        <table className="w-full text-left border-collapse text-xs sm:text-sm min-w-[640px]">
           <thead>
-            <tr style={{ borderBottom: '2px solid #e2e8f0', color: '#64748b', fontWeight: '700', textTransform: 'uppercase', fontSize: '0.75rem', letterSpacing: '0.04em' }}>
-              <th onClick={() => handleSort('name')} style={{ padding: '12px 14px', cursor: 'pointer' }}>
+            <tr className="border-b-2 border-slate-200 text-slate-500 font-extrabold text-[11px] uppercase tracking-wider">
+              <th onClick={() => handleSort('name')} className="py-3 px-3.5 cursor-pointer hover:text-emerald-700">
                 District {sortBy === 'name' ? (sortOrder === 'asc' ? '↑' : '↓') : ''}
               </th>
-              <th onClick={() => handleSort('state')} style={{ padding: '12px 14px', cursor: 'pointer' }}>
+              <th onClick={() => handleSort('state')} className="py-3 px-3.5 cursor-pointer hover:text-emerald-700">
                 State {sortBy === 'state' ? (sortOrder === 'asc' ? '↑' : '↓') : ''}
               </th>
-              <th onClick={() => handleSort('stress')} style={{ padding: '12px 14px', cursor: 'pointer' }}>
+              <th onClick={() => handleSort('stress')} className="py-3 px-3.5 cursor-pointer hover:text-emerald-700">
                 CGWB Status
               </th>
-              <th onClick={() => handleSort('gw_level_mbgl')} style={{ padding: '12px 14px', cursor: 'pointer', textAlign: 'right' }}>
+              <th onClick={() => handleSort('gw_level_mbgl')} className="py-3 px-3.5 text-right cursor-pointer hover:text-emerald-700">
                 Depth (mbgl) {sortBy === 'gw_level_mbgl' ? (sortOrder === 'asc' ? '↑' : '↓') : ''}
               </th>
-              <th onClick={() => handleSort('annual_decline_m')} style={{ padding: '12px 14px', cursor: 'pointer', textAlign: 'right' }}>
+              <th onClick={() => handleSort('annual_decline_m')} className="py-3 px-3.5 text-right cursor-pointer hover:text-emerald-700">
                 Rate of Fall {sortBy === 'annual_decline_m' ? (sortOrder === 'asc' ? '↑' : '↓') : ''}
               </th>
-              <th style={{ padding: '12px 14px' }}>Dominant Kharif</th>
-              <th style={{ padding: '12px 14px', textAlign: 'center' }}>Action</th>
+              <th className="py-3 px-3.5">Dominant Kharif</th>
+              <th className="py-3 px-3.5 text-center">Action</th>
             </tr>
           </thead>
-          <tbody>
+          <tbody className="divide-y divide-slate-100">
             {filteredDistricts.map((d, index) => (
               <tr
                 key={d.id}
                 onClick={() => navigate(`/district/${d.id}`)}
-                style={{
-                  borderBottom: '1px solid #f1f5f9',
-                  backgroundColor: index % 2 === 0 ? '#fcfdfd' : '#ffffff',
-                  cursor: 'pointer',
-                  transition: 'background 0.15s'
-                }}
-                onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#ecfdf5'}
-                onMouseLeave={(e) => e.currentTarget.style.backgroundColor = index % 2 === 0 ? '#fcfdfd' : '#ffffff'}
+                className={`cursor-pointer transition-colors hover:bg-emerald-50/70 ${index % 2 === 0 ? 'bg-white' : 'bg-slate-50/40'}`}
               >
-                <td style={{ padding: '14px', fontWeight: '700', color: '#064e3b' }}>
-                  {d.name}
+                <td className="py-3 px-3.5 font-bold text-emerald-950">
+                  <span>{d.name}</span>
                   {d.tier === 1 && (
-                    <span style={{
-                      marginLeft: '8px',
-                      fontSize: '0.68rem',
-                      background: '#ecfdf5',
-                      color: '#047857',
-                      border: '1px solid #a7f3d0',
-                      padding: '2px 6px',
-                      borderRadius: '6px',
-                      fontWeight: '700'
-                    }}>
+                    <span className="ml-2 text-[10px] bg-emerald-50 text-emerald-800 border border-emerald-200 px-1.5 py-0.5 rounded-md font-bold">
                       Tier 1 Map
                     </span>
                   )}
                 </td>
-                <td style={{ padding: '14px', color: '#475569' }}>{d.state} ({d.region})</td>
-                <td style={{ padding: '14px' }}>
+                <td className="py-3 px-3.5 text-slate-600">{d.state} ({d.region})</td>
+                <td className="py-3 px-3.5">
                   <span className={`badge badge-${d.stress.toLowerCase().replace(/\s+/g, '-')}`}>
                     {d.stress}
                   </span>
                 </td>
-                <td style={{ padding: '14px', textAlign: 'right', fontWeight: '700', color: '#047857' }}>
+                <td className="py-3 px-3.5 text-right font-bold text-emerald-800">
                   {d.gw_level_mbgl} m
                 </td>
-                <td style={{ padding: '14px', textAlign: 'right', fontWeight: '700', color: '#e11d48' }}>
+                <td className="py-3 px-3.5 text-right font-bold text-rose-600">
                   {d.annual_decline_m} m/yr
                 </td>
-                <td style={{ padding: '14px', color: '#334155', fontWeight: '500' }}>{d.dominant_kharif}</td>
-                <td style={{ padding: '14px', textAlign: 'center' }}>
+                <td className="py-3 px-3.5 text-slate-700 font-medium">{d.dominant_kharif}</td>
+                <td className="py-3 px-3.5 text-center">
                   <button
-                    style={{
-                      background: '#f0fdf4',
-                      border: '1px solid #a7f3d0',
-                      color: '#047857',
-                      borderRadius: '8px',
-                      padding: '5px 10px',
-                      cursor: 'pointer',
-                      display: 'inline-flex',
-                      alignItems: 'center',
-                      gap: '4px',
-                      fontSize: '0.8rem',
-                      fontWeight: '700',
-                      transition: 'all 0.15s'
-                    }}
-                    onMouseEnter={(e) => {
-                      e.currentTarget.style.background = '#059669';
-                      e.currentTarget.style.color = '#ffffff';
-                    }}
-                    onMouseLeave={(e) => {
-                      e.currentTarget.style.background = '#f0fdf4';
-                      e.currentTarget.style.color = '#047857';
-                    }}
+                    className="bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white border border-emerald-200 rounded-lg px-2.5 py-1 text-xs font-bold inline-flex items-center gap-1 transition-colors cursor-pointer"
                   >
-                    Inspect <ArrowUpRight size={14} />
+                    Inspect <ArrowUpRight size={13} />
                   </button>
                 </td>
               </tr>

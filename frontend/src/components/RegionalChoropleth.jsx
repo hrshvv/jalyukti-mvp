@@ -96,74 +96,45 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
   };
 
   return (
-    <div className="glass-panel" style={{ padding: '1.75rem', position: 'relative', overflow: 'hidden', background: '#ffffff' }}>
+    <div className="bg-white border border-emerald-500/20 rounded-2xl p-4 sm:p-6 mb-6 shadow-sm relative">
       {/* Header & Legend */}
-      <div style={{
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'space-between',
-        flexWrap: 'wrap',
-        gap: '1rem',
-        marginBottom: '1rem'
-      }}>
+      <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 mb-4">
         <div>
-          <h2 style={{ fontSize: '1.3rem', fontWeight: '800', color: '#064e3b', display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <MapPin size={22} color="#059669" /> Punjab & Haryana Subsurface Stress Map
+          <h2 className="text-base sm:text-lg font-bold text-emerald-950 flex items-center gap-2">
+            <MapPin size={20} className="text-emerald-600" />
+            <span>Punjab & Haryana Subsurface Stress Map</span>
           </h2>
-          <p style={{ fontSize: '0.85rem', color: '#64748b', margin: '3px 0 0 0' }}>
+          <p className="text-xs sm:text-sm text-slate-500 mt-0.5">
             Categorized by Central Ground Water Board (CGWB) aquifer exploitation levels.
           </p>
         </div>
 
         {/* Legend */}
-        <div style={{
-          display: 'flex',
-          alignItems: 'center',
-          gap: '12px',
-          background: '#f8fafc',
-          padding: '8px 16px',
-          borderRadius: '12px',
-          border: '1px solid #e2e8f0',
-          fontSize: '0.78rem',
-          flexWrap: 'wrap',
-          boxShadow: '0 1px 3px rgba(0, 0, 0, 0.03)'
-        }}>
+        <div className="flex items-center gap-2.5 sm:gap-3 bg-slate-50 p-2 sm:p-2.5 rounded-xl border border-slate-200 text-xs flex-wrap">
           {[
             { label: 'Over-exploited (32)', color: '#f43f5e' },
             { label: 'Critical (6)', color: '#f59e0b' },
             { label: 'Semi-critical (5)', color: '#0ea5e9' },
             { label: 'Safe (2)', color: '#10b981' }
           ].map(item => (
-            <div key={item.label} style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-              <span style={{ width: '10px', height: '10px', borderRadius: '50%', backgroundColor: item.color, display: 'inline-block' }} />
-              <span style={{ color: '#334155', fontWeight: '700' }}>{item.label}</span>
+            <div key={item.label} className="flex items-center gap-1.5">
+              <span className="w-2.5 h-2.5 rounded-full inline-block shrink-0" style={{ backgroundColor: item.color }} />
+              <span className="text-slate-700 font-bold text-[11px] sm:text-xs">{item.label}</span>
             </div>
           ))}
         </div>
       </div>
 
       {/* Helpful Hint Bar */}
-      <div style={{
-        display: 'flex',
-        alignItems: 'center',
-        gap: '8px',
-        background: '#ecfdf5',
-        border: '1px solid #a7f3d0',
-        borderRadius: '10px',
-        padding: '8px 14px',
-        marginBottom: '1rem',
-        fontSize: '0.82rem',
-        color: '#065f46',
-        fontWeight: '600'
-      }}>
-        <Lightbulb size={16} color="#059669" />
+      <div className="flex items-center gap-2 bg-emerald-50/70 border border-emerald-200 rounded-xl p-3 mb-4 text-xs text-emerald-900 font-medium">
+        <Lightbulb size={16} className="text-emerald-600 shrink-0" />
         <span>
-          <strong>How to use:</strong> Click on any district polygon on the map (or choose from the table below) to open its AI Crop Diversification & Recharge Site planner.
+          <strong>How to use:</strong> Click on any district polygon on the map (or choose from the directory) to open its AI Crop Diversification & Recharge Site planner.
         </span>
       </div>
 
       {/* Map Canvas */}
-      <div style={{ height: '500px', width: '100%', borderRadius: '16px', overflow: 'hidden', position: 'relative', border: '1px solid #e2e8f0' }}>
+      <div className="h-[380px] sm:h-[480px] md:h-[540px] w-full rounded-2xl overflow-hidden relative border border-slate-200 z-0">
         <MapContainer
           center={[30.15, 75.85]}
           zoom={7.2}
@@ -187,43 +158,30 @@ export default function RegionalChoropleth({ geojson, onDistrictSelect }) {
 
         {/* Hover Inspector Card Floating on Map */}
         {hoveredDistrict && (
-          <div style={{
-            position: 'absolute',
-            bottom: '18px',
-            right: '18px',
-            background: 'rgba(255, 255, 255, 0.96)',
-            backdropFilter: 'blur(12px)',
-            border: '1px solid rgba(16, 185, 129, 0.4)',
-            borderRadius: '14px',
-            padding: '1.2rem',
-            maxWidth: '320px',
-            boxShadow: '0 12px 30px rgba(6, 78, 59, 0.15)',
-            zIndex: 1000,
-            pointerEvents: 'none'
-          }}>
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '8px' }}>
-              <h4 style={{ fontSize: '1.1rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
+          <div className="absolute bottom-3 right-3 left-3 sm:left-auto sm:max-w-xs bg-white/95 backdrop-blur-md border border-emerald-500/40 rounded-xl p-3.5 shadow-xl z-[400] pointer-events-none">
+            <div className="flex justify-between items-center mb-1.5">
+              <h4 className="text-sm font-bold text-emerald-950">
                 {hoveredDistrict.name}
               </h4>
               <span className={`badge badge-${hoveredDistrict.stress.toLowerCase().replace(/\s+/g, '-')}`}>
                 {hoveredDistrict.stress}
               </span>
             </div>
-            <p style={{ fontSize: '0.8rem', color: '#64748b', margin: '0 0 10px 0' }}>
+            <p className="text-xs text-slate-500 mb-2">
               {hoveredDistrict.state} • {hoveredDistrict.region}
             </p>
-            <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '8px', fontSize: '0.82rem' }}>
-              <div style={{ background: '#f0fdf4', padding: '8px', borderRadius: '8px', border: '1px solid #dcfce7' }}>
-                <span style={{ color: '#64748b', fontSize: '0.72rem', display: 'block', fontWeight: '600' }}>GW Depth</span>
-                <strong style={{ color: '#047857', fontSize: '0.95rem' }}>{hoveredDistrict.gw_level_mbgl} m</strong>
+            <div className="grid grid-cols-2 gap-2 text-xs">
+              <div className="bg-emerald-50 p-2 rounded-lg border border-emerald-100">
+                <span className="text-[10px] text-slate-500 block font-medium">GW Depth</span>
+                <strong className="text-emerald-800 text-xs">{hoveredDistrict.gw_level_mbgl} m</strong>
               </div>
-              <div style={{ background: '#fff1f2', padding: '8px', borderRadius: '8px', border: '1px solid #ffe4e6' }}>
-                <span style={{ color: '#64748b', fontSize: '0.72rem', display: 'block', fontWeight: '600' }}>Rate of Fall</span>
-                <strong style={{ color: '#be123c', fontSize: '0.95rem' }}>{hoveredDistrict.annual_decline_m} m/yr</strong>
+              <div className="bg-rose-50 p-2 rounded-lg border border-rose-100">
+                <span className="text-[10px] text-slate-500 block font-medium">Rate of Fall</span>
+                <strong className="text-rose-600 text-xs">{hoveredDistrict.annual_decline_m} m/yr</strong>
               </div>
             </div>
-            <div style={{ marginTop: '10px', fontSize: '0.8rem', color: '#334155', display: 'flex', alignItems: 'center', gap: '4px' }}>
-              <span>Primary Kharif: <strong style={{ color: '#064e3b' }}>{hoveredDistrict.dominant_kharif}</strong></span>
+            <div className="mt-2 text-xs text-slate-700">
+              Primary Kharif: <strong className="text-emerald-900">{hoveredDistrict.dominant_kharif}</strong>
             </div>
           </div>
         )}

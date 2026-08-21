@@ -86,91 +86,51 @@ export default function DistrictDashboard() {
   };
 
   const tabs = [
-    { id: 'crops', label: 'Crop Diversification', icon: <Sprout size={18} /> },
-    { id: 'recharge', label: 'GIS Recharge Planner', icon: <Layers size={18} /> },
-    { id: 'forecast', label: '10-Year Forecast', icon: <TrendingUp size={18} /> }
+    { id: 'crops', label: 'Crop Diversification', icon: <Sprout size={17} /> },
+    { id: 'recharge', label: 'GIS Recharge Planner', icon: <Layers size={17} /> },
+    { id: 'forecast', label: '10-Year Forecast', icon: <TrendingUp size={17} /> }
   ];
 
   const currentDistrictName = dashboardData?.district_name || (id ? id.charAt(0).toUpperCase() + id.slice(1) : 'District');
 
   return (
-    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
+    <div className="min-h-screen flex flex-col bg-slate-50/50">
       <Header currentDistrict={dashboardData ? { name: dashboardData.district_name, state: dashboardData.state, stress: dashboardData.groundwater_stress } : null} />
 
-      <main style={{ maxWidth: '1440px', margin: '0 auto', padding: '2rem', flex: 1, width: '100%' }}>
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 w-full flex-1">
         {/* District Title Bar & Switcher */}
         {dashboardData && (
-          <div style={{
-            display: 'flex',
-            justifyContent: 'space-between',
-            alignItems: 'center',
-            flexWrap: 'wrap',
-            gap: '1rem',
-            marginBottom: '1.25rem',
-            background: '#ffffff',
-            border: '1px solid rgba(16, 185, 129, 0.2)',
-            borderRadius: '20px',
-            padding: '1.5rem 1.75rem',
-            boxShadow: '0 4px 16px rgba(6, 78, 59, 0.04)'
-          }}>
+          <div className="bg-white border border-emerald-500/20 rounded-2xl p-4 sm:p-6 mb-5 shadow-sm flex flex-col md:flex-row md:items-center justify-between gap-4">
             <div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap' }}>
-                <h1 style={{ fontSize: '1.85rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
+              <div className="flex items-center gap-2 sm:gap-2.5 flex-wrap">
+                <h1 className="text-xl sm:text-2xl md:text-3xl font-black text-emerald-950">
                   {dashboardData.district_name} District
                 </h1>
                 <span className={`badge badge-${dashboardData.groundwater_stress.toLowerCase().replace(/\s+/g, '-')}`}>
                   <ShieldAlert size={12} /> {dashboardData.groundwater_stress}
                 </span>
                 {dashboardData.tier === 1 && (
-                  <span style={{
-                    fontSize: '0.72rem',
-                    background: '#ecfdf5',
-                    color: '#047857',
-                    border: '1px solid #a7f3d0',
-                    padding: '3px 9px',
-                    borderRadius: '8px',
-                    fontWeight: '700',
-                    display: 'inline-flex',
-                    alignItems: 'center',
-                    gap: '4px'
-                  }}>
-                    <Sparkles size={12} /> TIER 1 HIGH-RES MAP
+                  <span className="text-[11px] bg-emerald-50 text-emerald-800 border border-emerald-200 px-2 py-0.5 rounded-md font-bold inline-flex items-center gap-1">
+                    <Sparkles size={11} className="text-emerald-600" /> TIER 1 HIGH-RES MAP
                   </span>
                 )}
               </div>
-              <p style={{ fontSize: '0.88rem', color: '#64748b', margin: '6px 0 0 0' }}>
+              <p className="text-xs sm:text-sm text-slate-500 mt-1">
                 {dashboardData.state} State • {dashboardData.region} Region • Coordinates: {dashboardData.coordinates.lat}°N, {dashboardData.coordinates.lon}°E
               </p>
             </div>
 
             {/* Quick Switcher Dropdown */}
-            <div style={{
-              display: 'flex',
-              alignItems: 'center',
-              background: '#f8fafc',
-              border: '1px solid #cbd5e1',
-              borderRadius: '12px',
-              padding: '8px 14px',
-              gap: '8px',
-              boxShadow: '0 1px 3px rgba(0, 0, 0, 0.04)'
-            }}>
-              <MapPin size={16} color="#059669" />
-              <span style={{ fontSize: '0.82rem', color: '#64748b', fontWeight: '600' }}>Switch District:</span>
+            <div className="flex items-center bg-slate-50 border border-slate-300 rounded-xl px-3 py-2 gap-2 shadow-sm w-full md:w-auto">
+              <MapPin size={16} className="text-emerald-600 shrink-0" />
+              <span className="text-xs text-slate-500 font-semibold shrink-0">Switch District:</span>
               <select
                 value={id}
                 onChange={(e) => handleDistrictChange(e.target.value)}
-                style={{
-                  background: 'transparent',
-                  border: 'none',
-                  outline: 'none',
-                  color: '#0f172a',
-                  fontWeight: '700',
-                  fontSize: '0.88rem',
-                  cursor: 'pointer'
-                }}
+                className="bg-transparent border-none outline-none text-slate-900 font-bold text-xs sm:text-sm cursor-pointer w-full md:w-auto"
               >
                 {allDistricts.map(d => (
-                  <option key={d.id} value={d.id} style={{ background: '#ffffff', color: '#0f172a' }}>
+                  <option key={d.id} value={d.id} className="bg-white text-slate-900">
                     {d.name} ({d.state}) - {d.stress}
                   </option>
                 ))}
@@ -186,7 +146,7 @@ export default function DistrictDashboard() {
             onComplete={() => setAiInferenceRunning(false)}
           />
         ) : loading ? (
-          <div style={{ textAlign: 'center', padding: '4rem', color: '#059669' }}>
+          <div className="text-center py-16 text-emerald-600">
             <LoadingSpinner message="Fetching Synthesized Model Output..." />
           </div>
         ) : error ? (
@@ -203,42 +163,21 @@ export default function DistrictDashboard() {
             <OverviewCards data={dashboardData} />
 
             {/* 3. Sub-Navigation Tabs */}
-            <div style={{
-              display: 'flex',
-              gap: '8px',
-              background: '#f1f5f9',
-              padding: '6px',
-              borderRadius: '14px',
-              marginBottom: '1.5rem',
-              border: '1px solid #e2e8f0',
-              flexWrap: 'wrap'
-            }}>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-1.5 sm:gap-2 bg-slate-200/70 p-1.5 rounded-2xl mb-6 border border-slate-300/70">
               {tabs.map(tab => {
                 const isActive = activeTab === tab.id;
                 return (
                   <button
                     key={tab.id}
                     onClick={() => setActiveTab(tab.id)}
-                    style={{
-                      flex: '1 1 200px',
-                      display: 'flex',
-                      alignItems: 'center',
-                      justifyContent: 'center',
-                      gap: '8px',
-                      padding: '10px 18px',
-                      borderRadius: '10px',
-                      border: 'none',
-                      fontSize: '0.9rem',
-                      fontWeight: isActive ? '800' : '600',
-                      color: isActive ? '#ffffff' : '#475569',
-                      background: isActive ? 'linear-gradient(135deg, #059669, #047857)' : 'transparent',
-                      cursor: 'pointer',
-                      transition: 'all 0.2s',
-                      boxShadow: isActive ? '0 4px 12px rgba(5, 150, 105, 0.25)' : 'none'
-                    }}
+                    className={`flex items-center justify-center gap-2 py-2.5 px-3 rounded-xl text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+                      isActive
+                        ? 'bg-gradient-to-r from-emerald-600 to-emerald-700 text-white shadow-md shadow-emerald-700/25 font-extrabold'
+                        : 'text-slate-700 hover:text-slate-950 hover:bg-white/60'
+                    }`}
                   >
                     {tab.icon}
-                    {tab.label}
+                    <span>{tab.label}</span>
                   </button>
                 );
               })}

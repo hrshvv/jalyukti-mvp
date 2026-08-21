@@ -28,128 +28,48 @@ export default function HeroSection({ selectedState, onStateChange, summaryData,
   };
 
   return (
-    <section style={{
-      position: 'relative',
-      borderRadius: '24px',
-      background: 'linear-gradient(135deg, #ffffff 0%, #f0fdf4 50%, #ecfdf5 100%)',
-      border: '1px solid rgba(16, 185, 129, 0.25)',
-      boxShadow: '0 20px 40px -15px rgba(6, 78, 59, 0.08), 0 0 0 1px rgba(255, 255, 255, 0.8) inset',
-      padding: '2.5rem 2rem',
-      marginBottom: '2rem',
-      overflow: 'hidden'
-    }}>
+    <section className="relative rounded-2xl sm:rounded-3xl bg-gradient-to-br from-white via-emerald-50/50 to-teal-50/40 border border-emerald-500/25 shadow-xl shadow-emerald-950/5 p-5 sm:p-8 md:p-10 mb-6 sm:mb-8 overflow-hidden">
       {/* Background Glows */}
-      <div style={{
-        position: 'absolute',
-        top: '-80px',
-        right: '-80px',
-        width: '320px',
-        height: '320px',
-        borderRadius: '50%',
-        background: 'radial-gradient(circle, rgba(16, 185, 129, 0.15) 0%, transparent 70%)',
-        pointerEvents: 'none'
-      }} />
-      <div style={{
-        position: 'absolute',
-        bottom: '-60px',
-        left: '20%',
-        width: '240px',
-        height: '240px',
-        borderRadius: '50%',
-        background: 'radial-gradient(circle, rgba(13, 148, 136, 0.12) 0%, transparent 70%)',
-        pointerEvents: 'none'
-      }} />
+      <div className="absolute -top-20 -right-20 w-80 h-80 rounded-full bg-emerald-400/10 blur-3xl pointer-events-none" />
+      <div className="absolute -bottom-16 left-1/5 w-64 h-64 rounded-full bg-teal-400/10 blur-3xl pointer-events-none" />
 
-      <div style={{
-        position: 'relative',
-        zIndex: 1,
-        display: 'grid',
-        gridTemplateColumns: '1fr',
-        gap: '2rem'
-      }}>
+      <div className="relative z-10 grid grid-cols-1 gap-6 sm:gap-8">
         {/* Top Tag & Header Row */}
-        <div style={{ maxWidth: '920px' }}>
+        <div className="max-w-4xl">
           {/* Top Pill Badges */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px', flexWrap: 'wrap', marginBottom: '1rem' }}>
-            <span style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '6px',
-              background: '#ecfdf5',
-              border: '1px solid #a7f3d0',
-              color: '#047857',
-              padding: '5px 12px',
-              borderRadius: '9999px',
-              fontSize: '0.78rem',
-              fontWeight: '700',
-              letterSpacing: '0.03em'
-            }}>
-              <Sprout size={15} color="#059669" />
+          <div className="flex items-center gap-2 sm:gap-2.5 flex-wrap mb-3 sm:mb-4">
+            <span className="inline-flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 text-emerald-800 px-3 py-1 rounded-full text-[11px] sm:text-xs font-black tracking-wide">
+              <Sprout size={14} className="text-emerald-600" />
               AI GROUNDWATER & CROP RESILIENCE PLATFORM
             </span>
 
-            <span style={{
-              display: 'inline-flex',
-              alignItems: 'center',
-              gap: '6px',
-              background: '#ffe4e6',
-              border: '1px solid #fecdd3',
-              color: '#be123c',
-              padding: '5px 12px',
-              borderRadius: '9999px',
-              fontSize: '0.78rem',
-              fontWeight: '700'
-            }}>
-              <ShieldAlert size={14} color="#e11d48" />
+            <span className="inline-flex items-center gap-1.5 bg-rose-50 border border-rose-200 text-rose-700 px-3 py-1 rounded-full text-[11px] sm:text-xs font-black">
+              <ShieldAlert size={14} className="text-rose-600" />
               32 CRITICAL DISTRICTS
             </span>
 
-            <span style={{ fontSize: '0.8rem', color: '#64748b', fontWeight: '500' }}>
+            <span className="text-xs text-slate-500 font-semibold">
               CGWB 2024 • NASA POWER • SoilGrids 250m
             </span>
           </div>
 
           {/* Main Title */}
-          <h1 style={{
-            fontSize: 'clamp(2rem, 3.5vw, 2.75rem)',
-            fontWeight: '900',
-            lineHeight: 1.15,
-            color: '#064e3b',
-            letterSpacing: '-0.03em',
-            marginBottom: '0.9rem'
-          }}>
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-black text-emerald-950 tracking-tight leading-tight mb-3 sm:mb-4">
             Restoring Subsurface Aquifers.{' '}
-            <span style={{
-              background: 'linear-gradient(135deg, #059669 0%, #0d9488 100%)',
-              WebkitBackgroundClip: 'text',
-              WebkitTextFillColor: 'transparent'
-            }}>
+            <span className="bg-gradient-to-r from-emerald-600 to-teal-600 bg-clip-text text-transparent">
               Breaking the Paddy-Wheat Monoculture.
             </span>
           </h1>
 
           {/* Conversational Explanation */}
-          <p style={{
-            fontSize: '1.05rem',
-            lineHeight: 1.6,
-            color: '#334155',
-            margin: '0 0 1.25rem 0',
-            maxWidth: '840px'
-          }}>
+          <p className="text-sm sm:text-base text-slate-700 leading-relaxed mb-5 max-w-3xl">
             <strong>What is JalYukti?</strong> Groundwater in Punjab and Haryana is dropping by up to 1 meter per year due to water-intensive flood-irrigated Paddy. <strong>JalYukti is an AI platform</strong> that helps policymakers and farmers switch to high-profit alternative crops (Maize, Cotton, Pulses) with state subsidies up to <strong>₹17,500/ha</strong> and locate optimal <strong>artificial recharge structures</strong>.
           </p>
 
           {/* State Switcher & Action Buttons */}
-          <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', flexWrap: 'wrap' }}>
+          <div className="flex items-center gap-3 flex-wrap">
             {onStateChange && (
-              <div style={{
-                display: 'inline-flex',
-                background: '#ffffff',
-                border: '1px solid rgba(16, 185, 129, 0.25)',
-                borderRadius: '12px',
-                padding: '4px',
-                boxShadow: '0 2px 8px rgba(0, 0, 0, 0.04)'
-              }}>
+              <div className="inline-flex bg-white border border-emerald-500/25 rounded-xl p-1 shadow-sm">
                 {[
                   { id: 'all', label: 'All Districts (45)' },
                   { id: 'Punjab', label: 'Punjab (23)' },
@@ -160,18 +80,11 @@ export default function HeroSection({ selectedState, onStateChange, summaryData,
                     <button
                       key={tab.id}
                       onClick={() => onStateChange(tab.id)}
-                      style={{
-                        background: isActive ? 'linear-gradient(135deg, #059669, #047857)' : 'transparent',
-                        color: isActive ? '#ffffff' : '#475569',
-                        border: 'none',
-                        padding: '7px 16px',
-                        borderRadius: '9px',
-                        fontSize: '0.85rem',
-                        fontWeight: '700',
-                        cursor: 'pointer',
-                        transition: 'all 0.2s',
-                        boxShadow: isActive ? '0 4px 12px rgba(5, 150, 105, 0.3)' : 'none'
-                      }}
+                      className={`px-3 sm:px-4 py-1.5 rounded-lg text-xs sm:text-sm font-bold transition-all cursor-pointer ${
+                        isActive
+                          ? 'bg-gradient-to-r from-emerald-600 to-emerald-700 text-white shadow-sm shadow-emerald-700/30'
+                          : 'text-slate-600 hover:text-slate-900'
+                      }`}
                     >
                       {tab.label}
                     </button>
@@ -182,165 +95,84 @@ export default function HeroSection({ selectedState, onStateChange, summaryData,
 
             <button
               onClick={scrollToMap}
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                background: '#059669',
-                border: '1px solid #047857',
-                color: '#ffffff',
-                padding: '9px 18px',
-                borderRadius: '12px',
-                fontSize: '0.88rem',
-                fontWeight: '700',
-                cursor: 'pointer',
-                boxShadow: '0 4px 14px rgba(5, 150, 105, 0.25)',
-                transition: 'all 0.2s'
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.background = '#047857';
-                e.currentTarget.style.transform = 'translateY(-1px)';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.background = '#059669';
-                e.currentTarget.style.transform = 'translateY(0)';
-              }}
+              className="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white px-4 sm:px-5 py-2 rounded-xl text-xs sm:text-sm font-bold shadow-sm shadow-emerald-600/30 transition-all active:scale-98 cursor-pointer"
             >
-              <MapPin size={16} color="#ffffff" />
-              Explore Interactive Map <ArrowRight size={15} />
+              <MapPin size={16} />
+              <span>Explore Interactive Map</span>
+              <ArrowRight size={15} />
             </button>
           </div>
         </div>
 
         {/* Dynamic Metric Cards Bar */}
-        <div style={{
-          display: 'grid',
-          gridTemplateColumns: 'repeat(auto-fit, minmax(220px, 1fr))',
-          gap: '1rem'
-        }}>
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
           {/* Stat 1: Over-Exploited */}
-          <div style={{
-            background: '#ffffff',
-            border: '1px solid rgba(225, 29, 72, 0.2)',
-            borderRadius: '16px',
-            padding: '1.25rem',
-            boxShadow: '0 4px 12px rgba(225, 29, 72, 0.04)',
-            display: 'flex',
-            alignItems: 'flex-start',
-            gap: '12px'
-          }}>
-            <div style={{
-              background: '#ffe4e6',
-              padding: '10px',
-              borderRadius: '12px',
-              color: '#e11d48'
-            }}>
+          <div className="bg-white border border-rose-200 rounded-2xl p-4 sm:p-5 shadow-sm flex items-start gap-3.5">
+            <div className="bg-rose-50 p-2.5 rounded-xl text-rose-600 shrink-0">
               <ShieldAlert size={22} />
             </div>
             <div>
-              <span style={{ fontSize: '0.75rem', fontWeight: '700', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+              <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">
                 Over-Exploited Zones
               </span>
-              <div style={{ fontSize: '1.65rem', fontWeight: '900', color: '#e11d48', marginTop: '2px', lineHeight: 1.1 }}>
-                {overExploited} <span style={{ fontSize: '0.9rem', color: '#64748b', fontWeight: '600' }}>/ {totalDistricts}</span>
+              <div className="text-xl sm:text-2xl font-black text-rose-600 mt-0.5 leading-tight">
+                {overExploited} <span className="text-xs sm:text-sm text-slate-500 font-semibold">/ {totalDistricts}</span>
               </div>
-              <p style={{ fontSize: '0.75rem', color: '#64748b', margin: '4px 0 0 0' }}>
+              <p className="text-xs text-slate-500 mt-1">
                 Extraction exceeds natural recharge
               </p>
             </div>
           </div>
 
           {/* Stat 2: Average Aquifer Depth */}
-          <div style={{
-            background: '#ffffff',
-            border: '1px solid rgba(16, 185, 129, 0.25)',
-            borderRadius: '16px',
-            padding: '1.25rem',
-            boxShadow: '0 4px 12px rgba(16, 185, 129, 0.05)',
-            display: 'flex',
-            alignItems: 'flex-start',
-            gap: '12px'
-          }}>
-            <div style={{
-              background: '#ecfdf5',
-              padding: '10px',
-              borderRadius: '12px',
-              color: '#059669'
-            }}>
+          <div className="bg-white border border-emerald-200 rounded-2xl p-4 sm:p-5 shadow-sm flex items-start gap-3.5">
+            <div className="bg-emerald-50 p-2.5 rounded-xl text-emerald-600 shrink-0">
               <Droplets size={22} />
             </div>
             <div>
-              <span style={{ fontSize: '0.75rem', fontWeight: '700', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+              <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">
                 Avg Water Depth
               </span>
-              <div style={{ fontSize: '1.65rem', fontWeight: '900', color: '#047857', marginTop: '2px', lineHeight: 1.1 }}>
-                {avgDepth} <span style={{ fontSize: '0.85rem', color: '#64748b', fontWeight: '600' }}>m bgl</span>
+              <div className="text-xl sm:text-2xl font-black text-emerald-700 mt-0.5 leading-tight">
+                {avgDepth} <span className="text-xs sm:text-sm text-slate-500 font-semibold">m bgl</span>
               </div>
-              <p style={{ fontSize: '0.75rem', color: '#64748b', margin: '4px 0 0 0' }}>
+              <p className="text-xs text-slate-500 mt-1">
                 Reaching critical bedrock depth
               </p>
             </div>
           </div>
 
           {/* Stat 3: Rate of Depletion */}
-          <div style={{
-            background: '#ffffff',
-            border: '1px solid rgba(217, 119, 6, 0.2)',
-            borderRadius: '16px',
-            padding: '1.25rem',
-            boxShadow: '0 4px 12px rgba(217, 119, 6, 0.04)',
-            display: 'flex',
-            alignItems: 'flex-start',
-            gap: '12px'
-          }}>
-            <div style={{
-              background: '#fef3c7',
-              padding: '10px',
-              borderRadius: '12px',
-              color: '#d97706'
-            }}>
+          <div className="bg-white border border-amber-200 rounded-2xl p-4 sm:p-5 shadow-sm flex items-start gap-3.5">
+            <div className="bg-amber-50 p-2.5 rounded-xl text-amber-600 shrink-0">
               <TrendingDown size={22} />
             </div>
             <div>
-              <span style={{ fontSize: '0.75rem', fontWeight: '700', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+              <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">
                 Avg Depletion Rate
               </span>
-              <div style={{ fontSize: '1.65rem', fontWeight: '900', color: '#b45309', marginTop: '2px', lineHeight: 1.1 }}>
-                -{avgDecline} <span style={{ fontSize: '0.85rem', color: '#64748b', fontWeight: '600' }}>m / yr</span>
+              <div className="text-xl sm:text-2xl font-black text-amber-700 mt-0.5 leading-tight">
+                -{avgDecline} <span className="text-xs sm:text-sm text-slate-500 font-semibold">m / yr</span>
               </div>
-              <p style={{ fontSize: '0.75rem', color: '#64748b', margin: '4px 0 0 0' }}>
+              <p className="text-xs text-slate-500 mt-1">
                 Annual water table drop
               </p>
             </div>
           </div>
 
           {/* Stat 4: Water Saving Potential */}
-          <div style={{
-            background: '#ffffff',
-            border: '1px solid rgba(13, 148, 136, 0.25)',
-            borderRadius: '16px',
-            padding: '1.25rem',
-            boxShadow: '0 4px 12px rgba(13, 148, 136, 0.05)',
-            display: 'flex',
-            alignItems: 'flex-start',
-            gap: '12px'
-          }}>
-            <div style={{
-              background: '#f0fdfa',
-              padding: '10px',
-              borderRadius: '12px',
-              color: '#0d9488'
-            }}>
+          <div className="bg-white border border-teal-200 rounded-2xl p-4 sm:p-5 shadow-sm flex items-start gap-3.5">
+            <div className="bg-teal-50 p-2.5 rounded-xl text-teal-600 shrink-0">
               <Award size={22} />
             </div>
             <div>
-              <span style={{ fontSize: '0.75rem', fontWeight: '700', color: '#94a3b8', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+              <span className="text-[11px] font-bold text-slate-400 uppercase tracking-wider block">
                 Diversification Gain
               </span>
-              <div style={{ fontSize: '1.65rem', fontWeight: '900', color: '#0f766e', marginTop: '2px', lineHeight: 1.1 }}>
+              <div className="text-xl sm:text-2xl font-black text-teal-700 mt-0.5 leading-tight">
                 Up to 65%
               </div>
-              <p style={{ fontSize: '0.75rem', color: '#64748b', margin: '4px 0 0 0' }}>
+              <p className="text-xs text-slate-500 mt-1">
                 Irrigation reduction + subsidies
               </p>
             </div>
@@ -348,27 +180,17 @@ export default function HeroSection({ selectedState, onStateChange, summaryData,
         </div>
 
         {/* Feature Highlights Ticker */}
-        <div style={{
-          borderTop: '1px solid rgba(16, 185, 129, 0.15)',
-          paddingTop: '1.25rem',
-          display: 'flex',
-          justifyContent: 'space-between',
-          alignItems: 'center',
-          flexWrap: 'wrap',
-          gap: '1rem',
-          fontSize: '0.82rem',
-          color: '#475569'
-        }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <CheckCircle2 size={16} color="#059669" />
+        <div className="border-t border-emerald-500/15 pt-4 flex flex-col sm:flex-row justify-between items-start sm:items-center gap-3 text-xs text-slate-600">
+          <div className="flex items-center gap-2">
+            <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
             <span><strong>Multi-Layer GIS:</strong> 500m soil permeability, slope & runoff overlay</span>
           </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <CheckCircle2 size={16} color="#059669" />
+          <div className="flex items-center gap-2">
+            <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
             <span><strong>Policy Subsidy Engine:</strong> <em>Mera Pani Meri Virasat</em> & PAU incentives</span>
           </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
-            <CheckCircle2 size={16} color="#059669" />
+          <div className="flex items-center gap-2">
+            <CheckCircle2 size={16} className="text-emerald-600 shrink-0" />
             <span><strong>10-Year OLS Forecaster:</strong> Baseline vs. JalYukti intervention scenarios</span>
           </div>
         </div>

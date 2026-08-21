@@ -53,101 +53,57 @@ export default function QuickStartDistricts() {
   ];
 
   return (
-    <div style={{
-      marginBottom: '2rem',
-      background: '#ffffff',
-      border: '1px solid rgba(16, 185, 129, 0.2)',
-      borderRadius: '20px',
-      padding: '1.5rem 1.75rem',
-      boxShadow: '0 4px 16px rgba(6, 78, 59, 0.03)'
-    }}>
-      <div style={{
-        display: 'flex',
-        justifyContent: 'space-between',
-        alignItems: 'center',
-        flexWrap: 'wrap',
-        gap: '1rem',
-        marginBottom: '1.2rem'
-      }}>
+    <div className="bg-white border border-emerald-500/20 rounded-2xl p-4 sm:p-6 shadow-sm mb-6 sm:mb-8">
+      <div className="flex justify-between items-start sm:items-center flex-wrap gap-2 mb-4">
         <div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <span style={{
-              background: '#ecfdf5',
-              color: '#047857',
-              border: '1px solid #a7f3d0',
-              padding: '3px 8px',
-              borderRadius: '6px',
-              fontSize: '0.72rem',
-              fontWeight: '800'
-            }}>
+          <div className="flex items-center gap-2">
+            <span className="bg-emerald-50 text-emerald-800 border border-emerald-200 px-2 py-0.5 rounded-md text-[10px] sm:text-xs font-black uppercase">
               QUICK TEST
             </span>
-            <h3 style={{ fontSize: '1.15rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
+            <h3 className="text-sm sm:text-base font-bold text-emerald-950">
               Try Sample District Profiles (1-Click)
             </h3>
           </div>
-          <p style={{ fontSize: '0.82rem', color: '#64748b', margin: '2px 0 0 0' }}>
+          <p className="text-xs text-slate-500 mt-0.5">
             Click any featured district below to see live crop optimization and artificial recharge maps:
           </p>
         </div>
       </div>
 
       {/* District Cards Grid */}
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(230px, 1fr))',
-        gap: '1rem'
-      }}>
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
         {featured.map(item => (
           <div
             key={item.id}
             onClick={() => navigate(`/district/${item.id}`)}
-            style={{
-              background: '#f8fafc',
-              border: '1px solid #e2e8f0',
-              borderRadius: '14px',
-              padding: '1rem 1.15rem',
-              cursor: 'pointer',
-              transition: 'all 0.2s',
-              position: 'relative'
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.borderColor = '#059669';
-              e.currentTarget.style.background = '#f0fdf4';
-              e.currentTarget.style.transform = 'translateY(-2px)';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.borderColor = '#e2e8f0';
-              e.currentTarget.style.background = '#f8fafc';
-              e.currentTarget.style.transform = 'translateY(0)';
-            }}
+            className="bg-slate-50 hover:bg-emerald-50/60 border border-slate-200 hover:border-emerald-500/50 rounded-xl p-3.5 sm:p-4 cursor-pointer transition-all shadow-sm hover:shadow hover:-translate-y-0.5 group"
           >
-            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '6px' }}>
-              <h4 style={{ fontSize: '1.05rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
+            <div className="flex justify-between items-center mb-1.5">
+              <h4 className="text-sm sm:text-base font-bold text-emerald-950 group-hover:text-emerald-700 transition-colors">
                 {item.name}
               </h4>
-              <span style={{ fontSize: '0.7rem', color: '#64748b', fontWeight: '600' }}>
+              <span className="text-[11px] text-slate-500 font-semibold">
                 {item.state}
               </span>
             </div>
 
-            <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '8px' }}>
-              <span className={`badge ${item.badgeClass}`} style={{ fontSize: '0.7rem', padding: '2px 7px' }}>
+            <div className="flex items-center gap-2 mb-2 flex-wrap">
+              <span className={`badge ${item.badgeClass} text-[10px] px-1.5 py-0.5`}>
                 {item.stress}
               </span>
-              <span style={{ fontSize: '0.72rem', color: '#059669', fontWeight: '700' }}>
+              <span className="text-[11px] text-emerald-700 font-bold">
                 {item.tag}
               </span>
             </div>
 
-            <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.75rem', color: '#64748b', borderTop: '1px solid #e2e8f0', paddingTop: '6px' }}>
-              <span>Depth: <strong style={{ color: '#047857' }}>{item.depth}</strong></span>
-              <span>Fall: <strong style={{ color: '#e11d48' }}>{item.rate}</strong></span>
+            <div className="flex justify-between text-xs text-slate-500 border-t border-slate-200/80 pt-2 mb-2">
+              <span>Depth: <strong className="text-emerald-700">{item.depth}</strong></span>
+              <span>Fall: <strong className="text-rose-600">{item.rate}</strong></span>
             </div>
 
-            <div style={{ marginTop: '6px', fontSize: '0.74rem', color: '#334155', display: 'flex', alignItems: 'center', justifyContent: 'space-between' }}>
-              <span style={{ overflow: 'hidden', textOverflow: 'ellipsis', whiteSpace: 'nowrap' }}>{item.crop}</span>
-              <ArrowRight size={13} color="#059669" />
+            <div className="text-xs text-slate-700 flex items-center justify-between">
+              <span className="truncate pr-1 font-medium">{item.crop}</span>
+              <ArrowRight size={13} className="text-emerald-600 shrink-0 group-hover:translate-x-0.5 transition-transform" />
             </div>
           </div>
         ))}

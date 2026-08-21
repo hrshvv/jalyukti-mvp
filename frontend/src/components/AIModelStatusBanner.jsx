@@ -3,104 +3,52 @@ import { Cpu, RefreshCw } from 'lucide-react';
 
 export default function AIModelStatusBanner({ districtName, onRerun }) {
   return (
-    <div style={{
-      background: 'linear-gradient(135deg, #ffffff 0%, #f0fdf4 100%)',
-      border: '1px solid rgba(16, 185, 129, 0.25)',
-      borderRadius: '16px',
-      padding: '1rem 1.4rem',
-      marginBottom: '1.5rem',
-      display: 'flex',
-      justifyContent: 'space-between',
-      alignItems: 'center',
-      flexWrap: 'wrap',
-      gap: '1rem',
-      boxShadow: '0 2px 10px rgba(6, 78, 59, 0.03)'
-    }}>
+    <div className="bg-gradient-to-r from-white to-emerald-50/70 border border-emerald-500/25 rounded-2xl p-3.5 sm:p-4 mb-5 flex flex-col md:flex-row justify-between items-start md:items-center gap-3 sm:gap-4 shadow-sm">
       {/* Left: AI Status & Summary */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-        <div style={{
-          background: '#ecfdf5',
-          border: '1px solid #a7f3d0',
-          padding: '8px',
-          borderRadius: '10px',
-          color: '#059669',
-          display: 'flex',
-          alignItems: 'center',
-          justifyContent: 'center'
-        }}>
+      <div className="flex items-center gap-3">
+        <div className="bg-emerald-50 border border-emerald-200 p-2 rounded-xl text-emerald-600 shrink-0">
           <Cpu size={20} />
         </div>
         <div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px', flexWrap: 'wrap' }}>
-            <span style={{ fontSize: '0.92rem', fontWeight: '800', color: '#064e3b' }}>
+          <div className="flex items-center gap-2 flex-wrap">
+            <span className="text-xs sm:text-sm font-bold text-emerald-950">
               AI Hydrogeological & Crop Intelligence
             </span>
-            <span style={{
-              background: '#dcfce7',
-              color: '#047857',
-              border: '1px solid #bbf7d0',
-              padding: '2px 7px',
-              borderRadius: '6px',
-              fontSize: '0.68rem',
-              fontWeight: '800',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '4px'
-            }}>
-              <span style={{ width: '6px', height: '6px', borderRadius: '50%', backgroundColor: '#059669' }} />
+            <span className="bg-emerald-100/70 text-emerald-800 border border-emerald-200 px-2 py-0.5 rounded-md text-[10px] font-black inline-flex items-center gap-1.5">
+              <span className="w-1.5 h-1.5 rounded-full bg-emerald-600 shrink-0" />
               ANALYSIS COMPLETE
             </span>
           </div>
-          <p style={{ fontSize: '0.78rem', color: '#64748b', margin: '2px 0 0 0' }}>
+          <p className="text-[11px] sm:text-xs text-slate-500 mt-0.5">
             Tailored crop diversification, water savings, and 500m recharge feasibility for {districtName}
           </p>
         </div>
       </div>
 
       {/* Center / Right: Metrics & Re-analyze Action */}
-      <div style={{ display: 'flex', alignItems: 'center', gap: '1rem', flexWrap: 'wrap' }}>
-        <div style={{ display: 'flex', gap: '12px', fontSize: '0.78rem' }}>
-          <div style={{ background: '#ffffff', padding: '5px 10px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-            <span style={{ color: '#64748b' }}>Confidence: </span>
-            <strong style={{ color: '#059669' }}>95.2%</strong>
+      <div className="flex items-center gap-2.5 sm:gap-3 flex-wrap w-full md:w-auto justify-between md:justify-end">
+        <div className="flex gap-1.5 sm:gap-2 text-[11px] sm:text-xs flex-wrap">
+          <div className="bg-white px-2.5 py-1 rounded-lg border border-slate-200">
+            <span className="text-slate-500">Confidence: </span>
+            <strong className="text-emerald-700 font-bold">95.2%</strong>
           </div>
-          <div style={{ background: '#ffffff', padding: '5px 10px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-            <span style={{ color: '#64748b' }}>Satellite Resolution: </span>
-            <strong style={{ color: '#0284c7' }}>30m / 250m</strong>
+          <div className="bg-white px-2.5 py-1 rounded-lg border border-slate-200">
+            <span className="text-slate-500">Sat Res: </span>
+            <strong className="text-sky-700 font-bold">30m / 250m</strong>
           </div>
-          <div style={{ background: '#ffffff', padding: '5px 10px', borderRadius: '8px', border: '1px solid #e2e8f0' }}>
-            <span style={{ color: '#64748b' }}>Historical Span: </span>
-            <strong style={{ color: '#064e3b' }}>14 Years</strong>
+          <div className="bg-white px-2.5 py-1 rounded-lg border border-slate-200 hidden sm:block">
+            <span className="text-slate-500">Span: </span>
+            <strong className="text-slate-900 font-bold">14 Yrs</strong>
           </div>
         </div>
 
         {onRerun && (
           <button
             onClick={onRerun}
-            style={{
-              display: 'flex',
-              alignItems: 'center',
-              gap: '6px',
-              background: '#ffffff',
-              border: '1px solid #a7f3d0',
-              color: '#065f46',
-              padding: '6px 12px',
-              borderRadius: '8px',
-              fontSize: '0.78rem',
-              fontWeight: '700',
-              cursor: 'pointer',
-              transition: 'all 0.15s'
-            }}
-            onMouseEnter={(e) => {
-              e.currentTarget.style.background = '#059669';
-              e.currentTarget.style.color = '#ffffff';
-            }}
-            onMouseLeave={(e) => {
-              e.currentTarget.style.background = '#ffffff';
-              e.currentTarget.style.color = '#065f46';
-            }}
+            className="inline-flex items-center gap-1.5 bg-white hover:bg-emerald-600 text-emerald-800 hover:text-white border border-emerald-300 px-3 py-1.5 rounded-lg text-xs font-bold transition-colors cursor-pointer shrink-0"
           >
-            <RefreshCw size={13} /> Re-analyze with AI
+            <RefreshCw size={12} />
+            <span>Re-analyze</span>
           </button>
         )}
       </div>

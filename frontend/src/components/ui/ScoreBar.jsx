@@ -4,25 +4,16 @@ export default function ScoreBar({ label, value, max = 100, color = "#059669" })
   const percentage = Math.min(100, Math.max(0, (value / max) * 100));
 
   return (
-    <div style={{ marginBottom: '8px' }}>
-      <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', marginBottom: '4px', color: '#475569', fontWeight: '500' }}>
+    <div className="mb-2">
+      <div className="flex justify-between text-xs mb-1 text-slate-600 font-medium">
         <span>{label}</span>
-        <strong style={{ color: color, fontWeight: '700' }}>{value}/{max}</strong>
+        <strong style={{ color }} className="font-bold">{value}/{max}</strong>
       </div>
-      <div style={{
-        height: '7px',
-        width: '100%',
-        backgroundColor: '#e2e8f0',
-        borderRadius: '4px',
-        overflow: 'hidden'
-      }}>
-        <div style={{
-          height: '100%',
-          width: `${percentage}%`,
-          backgroundColor: color,
-          borderRadius: '4px',
-          transition: 'width 0.5s ease-in-out'
-        }} />
+      <div className="h-1.5 w-full bg-slate-200 rounded-full overflow-hidden">
+        <div
+          className="h-full rounded-full transition-all duration-500 ease-out"
+          style={{ width: `${percentage}%`, backgroundColor: color }}
+        />
       </div>
     </div>
   );

@@ -47,7 +47,7 @@ export default function HomePage() {
       title: 'Regional Stress Map',
       badge: 'GIS CHOROPLETH',
       description: 'Interactive map of all 45 districts in Punjab & Haryana categorized by CGWB groundwater exploitation levels.',
-      icon: <Map size={24} color="#059669" />,
+      icon: <Map size={22} className="text-emerald-600" />,
       link: '/map',
       linkText: 'Open Map Explorer'
     },
@@ -55,7 +55,7 @@ export default function HomePage() {
       title: 'Crop Diversification AI',
       badge: 'AGRONOMIC AI',
       description: 'Break the Paddy-Wheat monoculture with high-yield, water-saving alternatives and policy subsidies up to ₹17,500/ha.',
-      icon: <Sprout size={24} color="#059669" />,
+      icon: <Sprout size={22} className="text-emerald-600" />,
       link: '/districts',
       linkText: 'Choose District'
     },
@@ -63,7 +63,7 @@ export default function HomePage() {
       title: 'GIS Recharge Site Finder',
       badge: '500M PRECISION GIS',
       description: 'Multi-layer spatial analysis of soil permeability, slope, and rainfall to pinpoint optimal artificial recharge shafts.',
-      icon: <Layers size={24} color="#059669" />,
+      icon: <Layers size={22} className="text-emerald-600" />,
       link: '/district/sangrur',
       linkText: 'View 500m GIS Map'
     },
@@ -71,124 +71,60 @@ export default function HomePage() {
       title: '10-Year Aquifer Forecaster',
       badge: 'AI 10-YR PROJECTION',
       description: 'Scientific projection comparing baseline depletion vs. JalYukti intervention scenarios (2024–2034).',
-      icon: <TrendingUp size={24} color="#059669" />,
+      icon: <TrendingUp size={22} className="text-emerald-600" />,
       link: '/districts',
       linkText: 'Inspect Projections'
     }
   ];
 
   return (
-    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
+    <div className="min-h-screen flex flex-col bg-slate-50/50">
       <Header />
 
-      <main style={{ maxWidth: '1440px', margin: '0 auto', padding: '2rem', flex: 1, width: '100%' }}>
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 w-full flex-1">
         {/* Prominent Onboarding Hero Section */}
-        <section style={{
-          borderRadius: '24px',
-          background: 'linear-gradient(135deg, #ffffff 0%, #f0fdf4 60%, #ecfdf5 100%)',
-          border: '1px solid rgba(16, 185, 129, 0.25)',
-          padding: '3rem 2.5rem',
-          marginBottom: '2rem',
-          boxShadow: '0 20px 40px -15px rgba(6, 78, 59, 0.06)',
-          position: 'relative',
-          overflow: 'hidden'
-        }}>
-          {/* Subtle Ambient Blob */}
-          <div style={{
-            position: 'absolute',
-            top: '-60px',
-            right: '-60px',
-            width: '280px',
-            height: '280px',
-            borderRadius: '50%',
-            background: 'radial-gradient(circle, rgba(16, 185, 129, 0.12) 0%, transparent 70%)',
-            pointerEvents: 'none'
-          }} />
+        <section className="relative rounded-3xl bg-gradient-to-br from-white via-emerald-50/50 to-teal-50/30 border border-emerald-500/20 p-6 sm:p-10 md:p-12 mb-8 sm:mb-10 shadow-lg shadow-emerald-950/5 overflow-hidden">
+          {/* Subtle Ambient Glow */}
+          <div className="absolute -top-20 -right-20 w-72 h-72 rounded-full bg-emerald-400/10 blur-3xl pointer-events-none" />
+          <div className="absolute -bottom-20 left-1/3 w-64 h-64 rounded-full bg-teal-400/10 blur-3xl pointer-events-none" />
 
-          <div style={{ maxWidth: '840px' }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '1rem', flexWrap: 'wrap' }}>
-              <span style={{
-                background: '#ecfdf5',
-                color: '#047857',
-                border: '1px solid #a7f3d0',
-                padding: '4px 12px',
-                borderRadius: '9999px',
-                fontSize: '0.75rem',
-                fontWeight: '800'
-              }}>
+          <div className="relative z-10 max-w-4xl">
+            {/* Badges row */}
+            <div className="flex items-center gap-2.5 mb-4 flex-wrap">
+              <span className="bg-emerald-50 text-emerald-800 border border-emerald-200 px-3.5 py-1 rounded-full text-xs font-black tracking-wide flex items-center gap-1.5 shadow-sm">
                 🌱 AI SUB-SURFACE HYDROGEOLOGY & CROP RESILIENCE
               </span>
-              <span style={{ fontSize: '0.78rem', color: '#64748b', fontWeight: '600' }}>
+              <span className="text-xs text-slate-500 font-semibold">
                 Punjab & Haryana • 45 Districts
               </span>
             </div>
 
-            <h1 style={{
-              fontSize: 'clamp(2.2rem, 4vw, 3.2rem)',
-              fontWeight: '900',
-              lineHeight: 1.12,
-              color: '#064e3b',
-              letterSpacing: '-0.03em',
-              marginBottom: '1rem'
-            }}>
+            {/* Main Headline */}
+            <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-black text-emerald-950 tracking-tight leading-[1.12] mb-4">
               Find Groundwater Solutions{' '}
-              <span style={{
-                background: 'linear-gradient(135deg, #059669 0%, #0d9488 100%)',
-                WebkitBackgroundClip: 'text',
-                WebkitTextFillColor: 'transparent'
-              }}>
+              <span className="bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 bg-clip-text text-transparent">
                 Before Aquifers Run Dry.
               </span>
             </h1>
 
-            <p style={{
-              fontSize: '1.05rem',
-              color: '#334155',
-              lineHeight: 1.55,
-              margin: '0 0 1.75rem 0',
-              maxWidth: '740px'
-            }}>
-              JalYukti is an open decision-support platform designed to break the rice-wheat monoculture trap, safeguard farm incomes with state subsidies up to <strong>₹17,500/ha</strong>, and locate artificial recharge structures across 45 districts.
+            <p className="text-sm sm:text-base md:text-lg text-slate-600 leading-relaxed mb-8 max-w-3xl font-medium">
+              JalYukti is an open decision-support platform designed to break the rice-wheat monoculture trap, safeguard farm incomes with state subsidies up to <strong className="text-emerald-800">₹17,500/ha</strong>, and locate artificial recharge structures across 45 districts.
             </p>
 
             {/* FIRST TIME VISITOR "START HERE" DISTRICT SEARCH BOX */}
-            <div style={{
-              background: '#ffffff',
-              border: '2px solid #10b981',
-              borderRadius: '16px',
-              padding: '1.25rem',
-              boxShadow: '0 8px 25px rgba(6, 78, 59, 0.08)',
-              marginBottom: '1.25rem',
-              position: 'relative'
-            }}>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '8px' }}>
-                <span style={{
-                  background: '#dcfce7',
-                  color: '#047857',
-                  fontSize: '0.72rem',
-                  fontWeight: '800',
-                  padding: '2px 8px',
-                  borderRadius: '6px'
-                }}>
+            <div className="bg-white border-2 border-emerald-500/30 rounded-2xl p-5 sm:p-6 shadow-xl shadow-emerald-950/5 mb-6 relative">
+              <div className="flex items-center gap-2 mb-3">
+                <span className="bg-emerald-100 text-emerald-800 text-[11px] font-black px-2.5 py-0.5 rounded-md uppercase tracking-wider">
                   START HERE
                 </span>
-                <span style={{ fontSize: '0.88rem', fontWeight: '700', color: '#064e3b' }}>
+                <span className="text-xs sm:text-sm font-bold text-emerald-950">
                   Select or Search Your District to Get Started:
                 </span>
               </div>
 
-              <div style={{ display: 'flex', gap: '10px', flexWrap: 'wrap', position: 'relative' }}>
-                <div style={{
-                  flex: '1 1 260px',
-                  display: 'flex',
-                  alignItems: 'center',
-                  background: '#f8fafc',
-                  border: '1px solid #cbd5e1',
-                  borderRadius: '10px',
-                  padding: '8px 12px',
-                  gap: '8px'
-                }}>
-                  <Search size={18} color="#059669" />
+              <div className="flex flex-col sm:flex-row gap-3 relative">
+                <div className="flex-1 flex items-center bg-slate-50 hover:bg-white border border-slate-300 focus-within:border-emerald-500 focus-within:bg-white focus-within:ring-2 focus-within:ring-emerald-500/20 rounded-xl px-4 py-3 gap-3 transition-all">
+                  <Search size={18} className="text-emerald-600 shrink-0" />
                   <input
                     type="text"
                     placeholder="Type district name (e.g. Sangrur, Kurukshetra, Bathinda...)"
@@ -198,15 +134,7 @@ export default function HomePage() {
                       setIsDropdownOpen(true);
                     }}
                     onFocus={() => setIsDropdownOpen(true)}
-                    style={{
-                      border: 'none',
-                      outline: 'none',
-                      background: 'transparent',
-                      width: '100%',
-                      fontSize: '0.92rem',
-                      color: '#0f172a',
-                      fontWeight: '600'
-                    }}
+                    className="border-none outline-none bg-transparent w-full text-xs sm:text-sm text-slate-900 font-semibold placeholder:text-slate-400"
                   />
                 </div>
 
@@ -218,47 +146,16 @@ export default function HomePage() {
                       navigate('/districts');
                     }
                   }}
-                  style={{
-                    background: '#059669',
-                    color: '#ffffff',
-                    border: 'none',
-                    padding: '10px 20px',
-                    borderRadius: '10px',
-                    fontSize: '0.92rem',
-                    fontWeight: '700',
-                    cursor: 'pointer',
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '6px',
-                    boxShadow: '0 2px 8px rgba(5, 150, 105, 0.25)',
-                    transition: 'all 0.2s'
-                  }}
-                  onMouseEnter={(e) => e.currentTarget.style.background = '#047857'}
-                  onMouseLeave={(e) => e.currentTarget.style.background = '#059669'}
+                  className="bg-emerald-600 hover:bg-emerald-700 active:bg-emerald-800 text-white px-6 py-3 rounded-xl text-xs sm:text-sm font-bold flex items-center justify-center gap-2 shadow-md shadow-emerald-600/25 transition-all cursor-pointer shrink-0"
                 >
-                  View District Analytics <ArrowRight size={16} />
+                  <span>View District Analytics</span>
+                  <ArrowRight size={16} />
                 </button>
               </div>
 
               {/* Autocomplete Dropdown */}
               {isDropdownOpen && (
-                <div
-                  style={{
-                    position: 'absolute',
-                    top: '100%',
-                    left: 0,
-                    right: 0,
-                    marginTop: '6px',
-                    background: '#ffffff',
-                    border: '1px solid #cbd5e1',
-                    borderRadius: '12px',
-                    boxShadow: '0 10px 25px rgba(0,0,0,0.1)',
-                    zIndex: 100,
-                    maxHeight: '220px',
-                    overflowY: 'auto',
-                    padding: '6px'
-                  }}
-                >
+                <div className="absolute top-full left-0 right-0 mt-2 bg-white border border-slate-200 rounded-xl shadow-2xl z-30 max-h-60 overflow-y-auto p-1.5 space-y-0.5">
                   {filteredDistricts.length > 0 ? (
                     filteredDistricts.map(d => (
                       <div
@@ -267,30 +164,19 @@ export default function HomePage() {
                           handleSelectDistrict(d.id);
                           setIsDropdownOpen(false);
                         }}
-                        style={{
-                          padding: '8px 12px',
-                          borderRadius: '8px',
-                          cursor: 'pointer',
-                          display: 'flex',
-                          justifyContent: 'space-between',
-                          alignItems: 'center',
-                          fontSize: '0.86rem',
-                          color: '#0f172a',
-                          transition: 'background 0.15s'
-                        }}
-                        onMouseEnter={(e) => e.currentTarget.style.backgroundColor = '#ecfdf5'}
-                        onMouseLeave={(e) => e.currentTarget.style.backgroundColor = 'transparent'}
+                        className="px-3.5 py-2.5 rounded-lg cursor-pointer flex justify-between items-center text-xs sm:text-sm hover:bg-emerald-50 transition-colors"
                       >
                         <div>
-                          <strong>{d.name}</strong> <span style={{ color: '#64748b' }}>({d.state})</span>
+                          <strong className="text-slate-900">{d.name}</strong>{' '}
+                          <span className="text-slate-500">({d.state})</span>
                         </div>
-                        <span className={`badge badge-${d.stress.toLowerCase().replace(/\s+/g, '-')}`} style={{ fontSize: '0.68rem', padding: '2px 6px' }}>
+                        <span className={`badge badge-${d.stress.toLowerCase().replace(/\s+/g, '-')}`}>
                           {d.stress}
                         </span>
                       </div>
                     ))
                   ) : (
-                    <div style={{ padding: '8px 12px', color: '#94a3b8', fontSize: '0.85rem' }}>
+                    <div className="px-4 py-3 text-slate-400 text-xs sm:text-sm">
                       No matching district found. Try browsing the directory.
                     </div>
                   )}
@@ -298,8 +184,8 @@ export default function HomePage() {
               )}
 
               {/* Quick Preset Chips */}
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px', marginTop: '10px', flexWrap: 'wrap' }}>
-                <span style={{ fontSize: '0.75rem', color: '#64748b', fontWeight: '600' }}>🔥 Popular Districts:</span>
+              <div className="flex items-center gap-2 mt-4 flex-wrap">
+                <span className="text-[11px] sm:text-xs text-slate-500 font-bold">🔥 Popular Districts:</span>
                 {[
                   { id: 'sangrur', label: 'Sangrur (Punjab)' },
                   { id: 'kurukshetra', label: 'Kurukshetra (Haryana)' },
@@ -310,25 +196,7 @@ export default function HomePage() {
                   <button
                     key={item.id}
                     onClick={() => handleSelectDistrict(item.id)}
-                    style={{
-                      background: '#f0fdf4',
-                      border: '1px solid #a7f3d0',
-                      color: '#065f46',
-                      borderRadius: '6px',
-                      padding: '3px 9px',
-                      fontSize: '0.75rem',
-                      fontWeight: '700',
-                      cursor: 'pointer',
-                      transition: 'all 0.15s'
-                    }}
-                    onMouseEnter={(e) => {
-                      e.currentTarget.style.background = '#059669';
-                      e.currentTarget.style.color = '#ffffff';
-                    }}
-                    onMouseLeave={(e) => {
-                      e.currentTarget.style.background = '#f0fdf4';
-                      e.currentTarget.style.color = '#065f46';
-                    }}
+                    className="bg-emerald-50 hover:bg-emerald-600 text-emerald-800 hover:text-white border border-emerald-200 hover:border-emerald-600 px-3 py-1 rounded-lg text-[11px] sm:text-xs font-bold transition-all cursor-pointer shadow-2xs"
                   >
                     {item.label}
                   </button>
@@ -337,236 +205,141 @@ export default function HomePage() {
             </div>
 
             {/* Alternative Action Links */}
-            <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap', alignItems: 'center' }}>
+            <div className="flex flex-wrap gap-3 items-center">
               <button
                 onClick={() => navigate('/map')}
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '6px',
-                  background: '#ffffff',
-                  border: '1px solid #cbd5e1',
-                  color: '#334155',
-                  padding: '8px 16px',
-                  borderRadius: '10px',
-                  fontSize: '0.85rem',
-                  fontWeight: '700',
-                  cursor: 'pointer'
-                }}
+                className="inline-flex items-center gap-2 bg-white hover:bg-slate-50 border border-slate-300 text-slate-700 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold shadow-sm transition-all cursor-pointer"
               >
-                <Map size={16} color="#059669" /> Explore Regional Map
+                <Map size={16} className="text-emerald-600" />
+                <span>Explore Regional Map</span>
               </button>
 
               <button
                 onClick={() => navigate('/districts')}
-                style={{
-                  display: 'inline-flex',
-                  alignItems: 'center',
-                  gap: '6px',
-                  background: '#ffffff',
-                  border: '1px solid #cbd5e1',
-                  color: '#334155',
-                  padding: '8px 16px',
-                  borderRadius: '10px',
-                  fontSize: '0.85rem',
-                  fontWeight: '700',
-                  cursor: 'pointer'
-                }}
+                className="inline-flex items-center gap-2 bg-white hover:bg-slate-50 border border-slate-300 text-slate-700 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold shadow-sm transition-all cursor-pointer"
               >
-                Browse All 45 Districts Directory
+                <span>Browse All 45 Districts Directory</span>
+                <ArrowRight size={14} className="text-slate-400" />
               </button>
             </div>
           </div>
         </section>
 
         {/* "Choose Your Goal" 2-Card Visual Path Finder */}
-        <section style={{ marginBottom: '2.5rem' }}>
-          <div style={{ textAlign: 'center', maxWidth: '650px', margin: '0 auto 1.5rem auto' }}>
-            <span style={{ fontSize: '0.75rem', fontWeight: '800', color: '#059669', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+        <section className="mb-6 sm:mb-8">
+          <div className="text-center max-w-xl mx-auto mb-4 sm:mb-6">
+            <span className="text-xs font-black text-emerald-600 uppercase tracking-wider">
               GUIDED ONBOARDING
             </span>
-            <h2 style={{ fontSize: '1.6rem', fontWeight: '800', color: '#064e3b', margin: '2px 0 0 0' }}>
+            <h2 className="text-xl sm:text-2xl font-black text-emerald-950 mt-1">
               What would you like to explore today?
             </h2>
           </div>
 
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(320px, 1fr))', gap: '1.5rem' }}>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
             {/* Path 1: Farmer / Agronomist */}
             <div
               onClick={() => navigate('/districts')}
-              style={{
-                background: '#ffffff',
-                border: '1px solid rgba(16, 185, 129, 0.25)',
-                borderRadius: '18px',
-                padding: '1.75rem',
-                cursor: 'pointer',
-                transition: 'all 0.2s',
-                boxShadow: '0 4px 14px rgba(6, 78, 59, 0.04)',
-                display: 'flex',
-                flexDirection: 'column',
-                justifyContent: 'space-between'
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = '#059669';
-                e.currentTarget.style.transform = 'translateY(-3px)';
-                e.currentTarget.style.boxShadow = '0 12px 25px rgba(5, 150, 105, 0.1)';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.borderColor = 'rgba(16, 185, 129, 0.25)';
-                e.currentTarget.style.transform = 'translateY(0)';
-                e.currentTarget.style.boxShadow = '0 4px 14px rgba(6, 78, 59, 0.04)';
-              }}
+              className="bg-white border border-emerald-500/20 hover:border-emerald-500 rounded-2xl p-5 sm:p-6 cursor-pointer transition-all shadow-sm hover:shadow-md hover:-translate-y-0.5 flex flex-col justify-between group"
             >
               <div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '1rem' }}>
-                  <div style={{ background: '#ecfdf5', padding: '10px', borderRadius: '12px', color: '#059669' }}>
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="bg-emerald-50 p-2.5 rounded-xl text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
                     <Sprout size={24} />
                   </div>
                   <div>
-                    <span style={{ fontSize: '0.72rem', color: '#059669', fontWeight: '800' }}>FOR FARMERS & AGRONOMISTS</span>
-                    <h3 style={{ fontSize: '1.2rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
+                    <span className="text-[11px] font-bold text-emerald-600 block uppercase tracking-wide">
+                      FOR FARMERS & AGRONOMISTS
+                    </span>
+                    <h3 className="text-base sm:text-lg font-bold text-emerald-950">
                       Crop Diversification & Subsidies
                     </h3>
                   </div>
                 </div>
-                <p style={{ fontSize: '0.88rem', color: '#475569', lineHeight: 1.55, margin: 0 }}>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                   Compare your current Paddy crop against water-saving alternatives (Maize, Cotton, Pulses). Check net profit and government subsidies up to <strong>₹17,500/ha</strong>.
                 </p>
               </div>
 
-              <div style={{ marginTop: '1.5rem', display: 'flex', alignItems: 'center', gap: '6px', color: '#059669', fontWeight: '800', fontSize: '0.88rem' }}>
+              <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs sm:text-sm font-bold text-emerald-600">
                 <span>Select District for Crop Advice</span>
-                <ArrowRight size={16} />
+                <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
               </div>
             </div>
 
             {/* Path 2: Policymaker / Researcher */}
             <div
               onClick={() => navigate('/map')}
-              style={{
-                background: '#ffffff',
-                border: '1px solid rgba(16, 185, 129, 0.25)',
-                borderRadius: '18px',
-                padding: '1.75rem',
-                cursor: 'pointer',
-                transition: 'all 0.2s',
-                boxShadow: '0 4px 14px rgba(6, 78, 59, 0.04)',
-                display: 'flex',
-                flexDirection: 'column',
-                justifyContent: 'space-between'
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.borderColor = '#059669';
-                e.currentTarget.style.transform = 'translateY(-3px)';
-                e.currentTarget.style.boxShadow = '0 12px 25px rgba(5, 150, 105, 0.1)';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.borderColor = 'rgba(16, 185, 129, 0.25)';
-                e.currentTarget.style.transform = 'translateY(0)';
-                e.currentTarget.style.boxShadow = '0 4px 14px rgba(6, 78, 59, 0.04)';
-              }}
+              className="bg-white border border-emerald-500/20 hover:border-emerald-500 rounded-2xl p-5 sm:p-6 cursor-pointer transition-all shadow-sm hover:shadow-md hover:-translate-y-0.5 flex flex-col justify-between group"
             >
               <div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '10px', marginBottom: '1rem' }}>
-                  <div style={{ background: '#ecfdf5', padding: '10px', borderRadius: '12px', color: '#059669' }}>
+                <div className="flex items-center gap-3 mb-3">
+                  <div className="bg-emerald-50 p-2.5 rounded-xl text-emerald-600 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
                     <Map size={24} />
                   </div>
                   <div>
-                    <span style={{ fontSize: '0.72rem', color: '#059669', fontWeight: '800' }}>FOR POLICYMAKERS & PLANNERS</span>
-                    <h3 style={{ fontSize: '1.2rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
+                    <span className="text-[11px] font-bold text-emerald-600 block uppercase tracking-wide">
+                      FOR POLICYMAKERS & PLANNERS
+                    </span>
+                    <h3 className="text-base sm:text-lg font-bold text-emerald-950">
                       Groundwater Crisis & GIS Recharge
                     </h3>
                   </div>
                 </div>
-                <p style={{ fontSize: '0.88rem', color: '#475569', lineHeight: 1.55, margin: 0 }}>
+                <p className="text-xs sm:text-sm text-slate-600 leading-relaxed">
                   Inspect regional depletion trends across 45 districts and 500m precision GIS terrain overlays for building check dams and recharge shafts.
                 </p>
               </div>
 
-              <div style={{ marginTop: '1.5rem', display: 'flex', alignItems: 'center', gap: '6px', color: '#059669', fontWeight: '800', fontSize: '0.88rem' }}>
+              <div className="mt-4 pt-3 border-t border-slate-100 flex items-center justify-between text-xs sm:text-sm font-bold text-emerald-600">
                 <span>Open GIS Spatial Map</span>
-                <ArrowRight size={16} />
+                <ArrowRight size={16} className="group-hover:translate-x-1 transition-transform" />
               </div>
             </div>
           </div>
         </section>
 
         {/* 4 Clean Visual Feature Cards */}
-        <section style={{ marginBottom: '2.5rem' }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', marginBottom: '1.25rem', flexWrap: 'wrap', gap: '8px' }}>
+        <section className="mb-6 sm:mb-8">
+          <div className="flex flex-col sm:flex-row sm:items-end justify-between mb-4 gap-2">
             <div>
-              <span style={{ fontSize: '0.75rem', fontWeight: '800', color: '#059669', textTransform: 'uppercase', letterSpacing: '0.04em' }}>
+              <span className="text-xs font-black text-emerald-600 uppercase tracking-wider">
                 CORE CAPABILITIES
               </span>
-              <h2 style={{ fontSize: '1.6rem', fontWeight: '800', color: '#064e3b', margin: '2px 0 0 0' }}>
+              <h2 className="text-xl sm:text-2xl font-black text-emerald-950 mt-1">
                 What JalYukti Delivers
               </h2>
             </div>
-            <Link to="/map" style={{ fontSize: '0.85rem', color: '#059669', fontWeight: '700', textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '4px' }}>
+            <Link to="/map" className="text-xs sm:text-sm font-bold text-emerald-600 hover:text-emerald-700 flex items-center gap-1">
               Explore Map Platform <ArrowRight size={14} />
             </Link>
           </div>
 
-          <div style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))',
-            gap: '1.25rem'
-          }}>
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 sm:gap-5">
             {features.map((item, idx) => (
               <div
                 key={idx}
                 onClick={() => navigate(item.link)}
-                style={{
-                  background: '#ffffff',
-                  border: '1px solid rgba(16, 185, 129, 0.2)',
-                  borderRadius: '16px',
-                  padding: '1.5rem',
-                  display: 'flex',
-                  flexDirection: 'column',
-                  justifyContent: 'space-between',
-                  cursor: 'pointer',
-                  transition: 'all 0.2s',
-                  boxShadow: '0 4px 12px rgba(6, 78, 59, 0.03)'
-                }}
-                onMouseEnter={(e) => {
-                  e.currentTarget.style.borderColor = '#059669';
-                  e.currentTarget.style.transform = 'translateY(-3px)';
-                  e.currentTarget.style.boxShadow = '0 12px 25px rgba(5, 150, 105, 0.08)';
-                }}
-                onMouseLeave={(e) => {
-                  e.currentTarget.style.borderColor = 'rgba(16, 185, 129, 0.2)';
-                  e.currentTarget.style.transform = 'translateY(0)';
-                  e.currentTarget.style.boxShadow = '0 4px 12px rgba(6, 78, 59, 0.03)';
-                }}
+                className="bg-white border border-emerald-500/20 hover:border-emerald-500 rounded-2xl p-5 cursor-pointer transition-all shadow-sm hover:shadow-md hover:-translate-y-0.5 flex flex-col justify-between group"
               >
                 <div>
-                  <div style={{
-                    width: '44px',
-                    height: '44px',
-                    borderRadius: '12px',
-                    background: '#ecfdf5',
-                    border: '1px solid #a7f3d0',
-                    display: 'flex',
-                    alignItems: 'center',
-                    justifyContent: 'center',
-                    marginBottom: '1rem'
-                  }}>
+                  <div className="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-200 flex items-center justify-center mb-3 group-hover:bg-emerald-600 group-hover:text-white transition-colors">
                     {item.icon}
                   </div>
-                  <span style={{ fontSize: '0.68rem', fontWeight: '800', color: '#059669', letterSpacing: '0.04em' }}>
+                  <span className="text-[10px] font-extrabold text-emerald-600 tracking-wider">
                     {item.badge}
                   </span>
-                  <h3 style={{ fontSize: '1.15rem', fontWeight: '800', color: '#064e3b', margin: '4px 0 8px 0' }}>
+                  <h3 className="text-sm sm:text-base font-bold text-emerald-950 mt-1 mb-1.5">
                     {item.title}
                   </h3>
-                  <p style={{ fontSize: '0.86rem', color: '#64748b', lineHeight: 1.5, margin: 0 }}>
+                  <p className="text-xs text-slate-600 leading-relaxed">
                     {item.description}
                   </p>
                 </div>
 
-                <div style={{ marginTop: '1.25rem', display: 'flex', alignItems: 'center', gap: '6px', color: '#047857', fontWeight: '700', fontSize: '0.82rem' }}>
+                <div className="mt-4 pt-2.5 border-t border-slate-100 flex items-center justify-between text-xs font-bold text-emerald-700">
                   <span>{item.linkText}</span>
-                  <ArrowRight size={14} />
+                  <ArrowRight size={13} className="group-hover:translate-x-1 transition-transform" />
                 </div>
               </div>
             ))}
@@ -574,52 +347,41 @@ export default function HomePage() {
         </section>
 
         {/* Live Hydrogeological Metrics Strip */}
-        <section style={{
-          background: '#ffffff',
-          border: '1px solid rgba(16, 185, 129, 0.2)',
-          borderRadius: '20px',
-          padding: '1.75rem',
-          marginBottom: '2.5rem',
-          boxShadow: '0 4px 16px rgba(6, 78, 59, 0.03)'
-        }}>
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.25rem', flexWrap: 'wrap', gap: '8px' }}>
-            <h3 style={{ fontSize: '1.15rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
+        <section className="bg-white border border-emerald-500/20 rounded-2xl p-4 sm:p-6 mb-6 sm:mb-8 shadow-sm">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between mb-4 gap-2">
+            <h3 className="text-sm sm:text-base font-bold text-emerald-950">
               Punjab & Haryana Hydrogeological Snapshot (CGWB 2024)
             </h3>
-            <span style={{ fontSize: '0.75rem', color: '#64748b', fontWeight: '600' }}>
+            <span className="text-xs text-slate-500 font-semibold">
               45 Administrative Districts Monitored
             </span>
           </div>
 
-          <div style={{
-            display: 'grid',
-            gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
-            gap: '1rem'
-          }}>
-            <div style={{ background: '#fff1f2', border: '1px solid #fecdd3', borderRadius: '12px', padding: '1rem' }}>
-              <span style={{ fontSize: '0.72rem', color: '#be123c', fontWeight: '800', textTransform: 'uppercase' }}>Over-Exploited</span>
-              <div style={{ fontSize: '1.6rem', fontWeight: '900', color: '#e11d48', marginTop: '2px' }}>
-                {data?.summary?.over_exploited_count ?? 32} <span style={{ fontSize: '0.85rem', color: '#64748b' }}>/ 45</span>
+          <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+            <div className="bg-rose-50 border border-rose-200 rounded-xl p-3.5">
+              <span className="text-[11px] text-rose-700 font-bold uppercase tracking-wider block">Over-Exploited</span>
+              <div className="text-xl sm:text-2xl font-black text-rose-600 mt-1">
+                {data?.summary?.over_exploited_count ?? 32} <span className="text-xs text-slate-500 font-semibold">/ 45</span>
               </div>
             </div>
 
-            <div style={{ background: '#f0fdf4', border: '1px solid #bbf7d0', borderRadius: '12px', padding: '1rem' }}>
-              <span style={{ fontSize: '0.72rem', color: '#047857', fontWeight: '800', textTransform: 'uppercase' }}>Avg Water Depth</span>
-              <div style={{ fontSize: '1.6rem', fontWeight: '900', color: '#047857', marginTop: '2px' }}>
-                {data?.summary?.avg_gw_depth_mbgl ?? 22.4} <span style={{ fontSize: '0.85rem', color: '#64748b' }}>m bgl</span>
+            <div className="bg-emerald-50 border border-emerald-200 rounded-xl p-3.5">
+              <span className="text-[11px] text-emerald-700 font-bold uppercase tracking-wider block">Avg Water Depth</span>
+              <div className="text-xl sm:text-2xl font-black text-emerald-700 mt-1">
+                {data?.summary?.avg_gw_depth_mbgl ?? 22.4} <span className="text-xs text-slate-500 font-semibold">m bgl</span>
               </div>
             </div>
 
-            <div style={{ background: '#fef3c7', border: '1px solid #fde68a', borderRadius: '12px', padding: '1rem' }}>
-              <span style={{ fontSize: '0.72rem', color: '#b45309', fontWeight: '800', textTransform: 'uppercase' }}>Avg Rate of Fall</span>
-              <div style={{ fontSize: '1.6rem', fontWeight: '900', color: '#b45309', marginTop: '2px' }}>
-                -{data?.summary?.avg_annual_decline_m ?? 0.62} <span style={{ fontSize: '0.85rem', color: '#64748b' }}>m / yr</span>
+            <div className="bg-amber-50 border border-amber-200 rounded-xl p-3.5">
+              <span className="text-[11px] text-amber-700 font-bold uppercase tracking-wider block">Avg Rate of Fall</span>
+              <div className="text-xl sm:text-2xl font-black text-amber-700 mt-1">
+                -{data?.summary?.avg_annual_decline_m ?? 0.62} <span className="text-xs text-slate-500 font-semibold">m / yr</span>
               </div>
             </div>
 
-            <div style={{ background: '#f0fdfa', border: '1px solid #99f6e4', borderRadius: '12px', padding: '1rem' }}>
-              <span style={{ fontSize: '0.72rem', color: '#0f766e', fontWeight: '800', textTransform: 'uppercase' }}>Max Water Saving</span>
-              <div style={{ fontSize: '1.6rem', fontWeight: '900', color: '#0f766e', marginTop: '2px' }}>
+            <div className="bg-teal-50 border border-teal-200 rounded-xl p-3.5">
+              <span className="text-[11px] text-teal-700 font-bold uppercase tracking-wider block">Max Water Saving</span>
+              <div className="text-xl sm:text-2xl font-black text-teal-700 mt-1">
                 Up to 65%
               </div>
             </div>

@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { fetchRegionalOverview } from '../utils/api';
 import Header from '../components/Header';
+import Footer from '../components/Footer';
 import HeroSection from '../components/HeroSection';
 import HowItWorks from '../components/HowItWorks';
 import QuickStartDistricts from '../components/QuickStartDistricts';
@@ -37,10 +38,10 @@ export default function RegionalOverview() {
   };
 
   return (
-    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
+    <div className="min-h-screen flex flex-col bg-slate-50/50">
       <Header selectedState={selectedState} onStateChange={setSelectedState} />
 
-      <main style={{ maxWidth: '1440px', margin: '0 auto', padding: '2rem', flex: 1, width: '100%' }}>
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 w-full flex-1">
         {/* 1. Hero Section */}
         <HeroSection
           selectedState={selectedState}
@@ -56,7 +57,7 @@ export default function RegionalOverview() {
         <QuickStartDistricts />
 
         {loading ? (
-          <div style={{ textAlign: 'center', padding: '4rem', color: '#059669' }}>
+          <div className="text-center py-16 text-emerald-600">
             <LoadingSpinner message="Loading Regional Hydrogeological Datasets & Spatial Boundaries..." />
           </div>
         ) : error ? (
@@ -64,12 +65,12 @@ export default function RegionalOverview() {
         ) : (
           <>
             {/* 4. Interactive Choropleth Map */}
-            <div id="regional-map-section" style={{ marginBottom: '2rem' }}>
+            <div id="regional-map-section" className="mb-6 sm:mb-8">
               <RegionalChoropleth geojson={data.geojson} />
             </div>
 
             {/* 5. Searchable District Table */}
-            <div style={{ marginBottom: '2rem' }}>
+            <div className="mb-6 sm:mb-8">
               <DistrictTable districts={data.districts} />
             </div>
 
@@ -78,6 +79,8 @@ export default function RegionalOverview() {
           </>
         )}
       </main>
+
+      <Footer />
     </div>
   );
 }

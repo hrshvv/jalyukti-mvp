@@ -1,10 +1,11 @@
-import React from 'react';
+import React, { useState } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
-import { Droplets, ShieldAlert, ArrowLeft, Map, Table, BookOpen, Home } from 'lucide-react';
+import { Droplets, ShieldAlert, ArrowLeft, Map, Table, BookOpen, Home, Menu, X } from 'lucide-react';
 
 export default function Header({ selectedState, onStateChange, currentDistrict }) {
   const location = useLocation();
   const navigate = useNavigate();
+  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const isDistrictPage = location.pathname.startsWith('/district/');
 
   const navLinks = [
@@ -15,164 +16,146 @@ export default function Header({ selectedState, onStateChange, currentDistrict }
   ];
 
   return (
-    <header style={{
-      borderBottom: '1px solid rgba(16, 185, 129, 0.15)',
-      backgroundColor: 'rgba(255, 255, 255, 0.92)',
-      backdropFilter: 'blur(16px)',
-      position: 'sticky',
-      top: 0,
-      zIndex: 1000,
-      padding: '0.75rem 2rem',
-      boxShadow: '0 4px 20px rgba(6, 78, 59, 0.04)'
-    }}>
-      <div style={{
-        maxWidth: '1440px',
-        margin: '0 auto',
-        display: 'flex',
-        alignItems: 'center',
-        justifyContent: 'space-between',
-        flexWrap: 'wrap',
-        gap: '1rem'
-      }}>
-        {/* Left: Branding */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '1.5rem' }}>
+    <header className="sticky top-0 z-[2000] bg-white/95 backdrop-blur-md border-b border-emerald-500/15 shadow-sm">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-4">
+        {/* Left: Branding & District Back Button */}
+        <div className="flex items-center gap-3 sm:gap-4">
           {isDistrictPage && (
             <button
               onClick={() => navigate('/districts')}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                gap: '6px',
-                background: '#f0fdf4',
-                border: '1px solid #a7f3d0',
-                color: '#065f46',
-                padding: '6px 12px',
-                borderRadius: '8px',
-                cursor: 'pointer',
-                fontSize: '0.82rem',
-                fontWeight: '600',
-                transition: 'all 0.2s'
-              }}
-              onMouseEnter={(e) => {
-                e.currentTarget.style.background = '#dcfce7';
-                e.currentTarget.style.borderColor = '#059669';
-              }}
-              onMouseLeave={(e) => {
-                e.currentTarget.style.background = '#f0fdf4';
-                e.currentTarget.style.borderColor = '#a7f3d0';
-              }}
+              className="flex items-center gap-1.5 bg-emerald-50 hover:bg-emerald-100 text-emerald-800 border border-emerald-200 px-3 py-1.5 rounded-xl text-xs sm:text-sm font-bold transition-all shadow-sm active:scale-95 cursor-pointer"
             >
-              <ArrowLeft size={15} /> Directory
+              <ArrowLeft size={14} />
+              <span className="hidden xs:inline">Directory</span>
             </button>
           )}
 
-          <Link to="/" style={{ textDecoration: 'none', display: 'flex', alignItems: 'center', gap: '10px' }}>
-            <div style={{
-              width: '36px',
-              height: '36px',
-              borderRadius: '10px',
-              background: 'linear-gradient(135deg, #059669 0%, #10b981 100%)',
-              display: 'flex',
-              alignItems: 'center',
-              justifyContent: 'center',
-              boxShadow: '0 4px 12px rgba(16, 185, 129, 0.35)'
-            }}>
-              <Droplets size={20} color="#ffffff" />
+          <Link to="/" className="flex items-center gap-2.5 text-decoration-none group">
+            <div className="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-600 to-emerald-500 flex items-center justify-center shadow-md shadow-emerald-600/25 group-hover:scale-105 transition-transform">
+              <Droplets size={19} className="text-white" />
             </div>
-            <div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                <span style={{ fontSize: '1.35rem', fontWeight: '800', letterSpacing: '-0.03em', color: '#064e3b' }}>
-                  Jal<span style={{ color: '#059669' }}>Yukti</span>
-                </span>
-                <span style={{
-                  fontSize: '0.62rem',
-                  background: '#ecfdf5',
-                  color: '#047857',
-                  border: '1px solid #a7f3d0',
-                  padding: '2px 6px',
-                  borderRadius: '4px',
-                  fontWeight: '700',
-                  letterSpacing: '0.04em'
-                }}>
-                  PUNJAB & HARYANA
-                </span>
-              </div>
+            <div className="flex items-center gap-2">
+              <span className="text-xl sm:text-2xl font-black tracking-tight text-emerald-950">
+                Jal<span className="text-emerald-600">Yukti</span>
+              </span>
+              <span className="hidden sm:inline-block text-[10px] font-extrabold tracking-wider px-2 py-0.5 rounded-md bg-emerald-50 text-emerald-800 border border-emerald-200">
+                PUNJAB & HARYANA
+              </span>
             </div>
           </Link>
         </div>
 
-        {/* Center: Navigation Links */}
-        <nav style={{
-          display: 'flex',
-          alignItems: 'center',
-          gap: '6px',
-          background: '#f8fafc',
-          padding: '4px',
-          borderRadius: '12px',
-          border: '1px solid #e2e8f0'
-        }}>
+        {/* Center: Desktop Navigation Links */}
+        <nav className="hidden md:flex items-center gap-1 bg-slate-100/90 p-1 rounded-xl border border-slate-200/80">
           {navLinks.map(link => {
             const isActive = location.pathname === link.path;
             return (
               <Link
                 key={link.path}
                 to={link.path}
-                style={{
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '6px',
-                  padding: '6px 14px',
-                  borderRadius: '8px',
-                  fontSize: '0.82rem',
-                  fontWeight: isActive ? '700' : '600',
-                  color: isActive ? '#ffffff' : '#475569',
-                  background: isActive ? 'linear-gradient(135deg, #059669, #047857)' : 'transparent',
-                  textDecoration: 'none',
-                  transition: 'all 0.2s',
-                  boxShadow: isActive ? '0 2px 8px rgba(5, 150, 105, 0.25)' : 'none'
-                }}
+                className={`flex items-center gap-2 px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all ${
+                  isActive
+                    ? 'bg-gradient-to-r from-emerald-600 to-emerald-700 text-white shadow-sm shadow-emerald-700/20'
+                    : 'text-slate-600 hover:text-slate-900 hover:bg-white/80'
+                }`}
               >
                 {link.icon}
-                {link.label}
+                <span>{link.label}</span>
               </Link>
             );
           })}
         </nav>
 
-        {/* Right: State Filter or Current District Status */}
-        <div style={{ display: 'flex', alignItems: 'center', gap: '1rem' }}>
+        {/* Right: Desktop Action / District Status & Mobile Hamburger Toggle */}
+        <div className="flex items-center gap-2 sm:gap-3">
           {isDistrictPage && currentDistrict ? (
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
+            <div className="hidden sm:flex items-center gap-2 bg-slate-50 border border-slate-200 px-3 py-1.5 rounded-xl">
               <span className={`badge badge-${currentDistrict.stress.toLowerCase().replace(/\s+/g, '-')}`}>
                 <ShieldAlert size={12} /> {currentDistrict.stress}
               </span>
-              <span style={{ fontSize: '0.85rem', color: '#334155', fontWeight: '700' }}>
-                {currentDistrict.name}, {currentDistrict.state}
+              <span className="text-xs font-bold text-slate-700 truncate max-w-[130px] md:max-w-none">
+                {currentDistrict.name}
               </span>
             </div>
           ) : (
             <button
               onClick={() => navigate('/map')}
-              style={{
-                background: '#059669',
-                color: '#ffffff',
-                border: 'none',
-                padding: '7px 16px',
-                borderRadius: '10px',
-                fontSize: '0.82rem',
-                fontWeight: '700',
-                cursor: 'pointer',
-                boxShadow: '0 2px 8px rgba(5, 150, 105, 0.25)',
-                transition: 'all 0.2s'
-              }}
-              onMouseEnter={(e) => e.currentTarget.style.background = '#047857'}
-              onMouseLeave={(e) => e.currentTarget.style.background = '#059669'}
+              className="hidden sm:inline-flex items-center gap-1.5 bg-emerald-600 hover:bg-emerald-700 text-white px-4 py-2 rounded-xl text-xs font-bold shadow-sm shadow-emerald-600/25 transition-all active:scale-95 cursor-pointer"
             >
-              Explore Map
+              <Map size={14} />
+              <span>Explore Map</span>
             </button>
           )}
+
+          {/* Mobile Hamburger Button */}
+          <button
+            onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
+            className="md:hidden p-2 rounded-xl bg-slate-100 hover:bg-emerald-50 text-slate-700 hover:text-emerald-700 border border-slate-200 transition-colors cursor-pointer"
+            aria-label="Toggle navigation menu"
+          >
+            {mobileMenuOpen ? <X size={20} /> : <Menu size={20} />}
+          </button>
         </div>
       </div>
+
+      {/* Mobile Drawer Menu */}
+      {mobileMenuOpen && (
+        <div className="md:hidden border-t border-emerald-500/15 bg-white px-4 pt-3 pb-4 space-y-2 shadow-lg animate-in slide-in-from-top-2 duration-200">
+          {/* Mobile District Status if on district page */}
+          {isDistrictPage && currentDistrict && (
+            <div className="flex items-center justify-between p-2.5 rounded-xl bg-slate-50 border border-slate-200 mb-2">
+              <span className="text-xs font-bold text-slate-800">
+                {currentDistrict.name}, {currentDistrict.state}
+              </span>
+              <span className={`badge badge-${currentDistrict.stress.toLowerCase().replace(/\s+/g, '-')}`}>
+                <ShieldAlert size={12} /> {currentDistrict.stress}
+              </span>
+            </div>
+          )}
+
+          <div className="grid grid-cols-2 gap-2">
+            {navLinks.map(link => {
+              const isActive = location.pathname === link.path;
+              return (
+                <Link
+                  key={link.path}
+                  to={link.path}
+                  onClick={() => setMobileMenuOpen(false)}
+                  className={`flex items-center gap-2 p-2.5 rounded-xl text-xs font-semibold transition-all ${
+                    isActive
+                      ? 'bg-emerald-600 text-white font-bold shadow-sm'
+                      : 'bg-slate-50 text-slate-700 hover:bg-emerald-50 hover:text-emerald-800'
+                  }`}
+                >
+                  {link.icon}
+                  <span>{link.label}</span>
+                </Link>
+              );
+            })}
+          </div>
+
+          <div className="pt-2 border-t border-slate-100 flex gap-2">
+            <button
+              onClick={() => {
+                navigate('/map');
+                setMobileMenuOpen(false);
+              }}
+              className="flex-1 flex items-center justify-center gap-2 bg-emerald-600 text-white py-2 rounded-xl text-xs font-bold shadow-sm"
+            >
+              <Map size={14} /> Open GIS Map
+            </button>
+            <button
+              onClick={() => {
+                navigate('/districts');
+                setMobileMenuOpen(false);
+              }}
+              className="flex-1 flex items-center justify-center gap-2 bg-slate-100 text-slate-700 py-2 rounded-xl text-xs font-bold border border-slate-200"
+            >
+              <Table size={14} /> All 45 Districts
+            </button>
+          </div>
+        </div>
+      )}
     </header>
   );
 }

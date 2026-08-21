@@ -15,22 +15,15 @@ import { TrendingUp, Activity, Lightbulb } from 'lucide-react';
 function CustomTooltip({ active, payload, label }) {
   if (active && payload && payload.length) {
     return (
-      <div style={{
-        background: 'rgba(255, 255, 255, 0.98)',
-        border: '1px solid rgba(16, 185, 129, 0.3)',
-        borderRadius: '12px',
-        padding: '12px 16px',
-        boxShadow: '0 8px 24px rgba(6, 78, 59, 0.12)',
-        fontSize: '0.82rem'
-      }}>
-        <div style={{ fontWeight: '800', color: '#064e3b', marginBottom: '8px' }}>Year {label}</div>
+      <div className="bg-white/95 backdrop-blur-sm border border-emerald-500/30 rounded-xl p-3 shadow-lg text-xs space-y-1">
+        <div className="font-bold text-emerald-950 mb-1.5">Year {label}</div>
         {payload.map((p, i) => {
           if (p.value === null || p.value === undefined) return null;
           return (
-            <div key={i} style={{ display: 'flex', alignItems: 'center', gap: '8px', marginBottom: '4px' }}>
-              <span style={{ width: '10px', height: '10px', borderRadius: '50%', backgroundColor: p.color }} />
-              <span style={{ color: '#475569', fontWeight: '500' }}>{p.name}:</span>
-              <strong style={{ color: '#0f172a' }}>{p.value} mbgl</strong>
+            <div key={i} className="flex items-center gap-2 text-xs">
+              <span className="w-2.5 h-2.5 rounded-full" style={{ backgroundColor: p.color }} />
+              <span className="text-slate-600 font-medium">{p.name}:</span>
+              <strong className="text-slate-900">{p.value} mbgl</strong>
             </div>
           );
         })}
@@ -46,26 +39,19 @@ export default function ForecastChart({ data }) {
   if (!data) return null;
 
   return (
-    <div className="glass-panel" style={{ padding: '1.75rem', marginBottom: '1.75rem', background: '#ffffff' }}>
+    <div className="bg-white border border-emerald-500/20 rounded-2xl p-4 sm:p-6 mb-6 shadow-sm">
       {/* Header & Controls */}
-      <div style={{
-        display: 'flex',
-        justifyContent: 'space-between',
-        alignItems: 'flex-start',
-        flexWrap: 'wrap',
-        gap: '1rem',
-        marginBottom: '1rem'
-      }}>
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
         <div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-            <div style={{ background: '#ecfdf5', padding: '8px', borderRadius: '10px', color: '#059669' }}>
-              <TrendingUp size={22} />
+          <div className="flex items-center gap-2.5">
+            <div className="bg-emerald-50 p-2 rounded-xl text-emerald-600">
+              <TrendingUp size={20} />
             </div>
-            <h3 style={{ fontSize: '1.3rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
+            <h3 className="text-base sm:text-lg font-bold text-emerald-950">
               10-Year Subsurface Aquifer Trajectory & Forecast
             </h3>
           </div>
-          <p style={{ fontSize: '0.88rem', color: '#64748b', margin: '4px 0 0 0' }}>
+          <p className="text-xs sm:text-sm text-slate-500 mt-1">
             AI statistical projection comparing baseline depletion vs. JalYukti intervention scenarios (2024–2034).
           </p>
         </div>
@@ -73,105 +59,77 @@ export default function ForecastChart({ data }) {
         {/* Confidence Band Toggle */}
         <button
           onClick={() => setShowConfidence(!showConfidence)}
-          style={{
-            background: showConfidence ? '#ecfdf5' : '#ffffff',
-            border: `1px solid ${showConfidence ? '#a7f3d0' : '#cbd5e1'}`,
-            color: showConfidence ? '#047857' : '#64748b',
-            padding: '7px 14px',
-            borderRadius: '10px',
-            fontSize: '0.8rem',
-            fontWeight: '700',
-            cursor: 'pointer',
-            transition: 'all 0.2s'
-          }}
+          className={`px-3 py-1.5 rounded-xl text-xs font-bold border transition-all cursor-pointer w-full sm:w-auto ${
+            showConfidence
+              ? 'bg-emerald-50 text-emerald-800 border-emerald-200'
+              : 'bg-white text-slate-600 border-slate-300 hover:bg-slate-50'
+          }`}
         >
           {showConfidence ? '✓ 95% Confidence Band Visible' : 'Show 95% Confidence Band'}
         </button>
       </div>
 
       {/* Plain English Guide Bar */}
-      <div style={{
-        display: 'flex',
-        alignItems: 'center',
-        gap: '8px',
-        background: '#f0fdf4',
-        border: '1px solid #a7f3d0',
-        borderRadius: '10px',
-        padding: '8px 14px',
-        marginBottom: '1.25rem',
-        fontSize: '0.82rem',
-        color: '#065f46',
-        fontWeight: '600'
-      }}>
-        <Lightbulb size={16} color="#059669" />
+      <div className="flex items-center gap-2 bg-emerald-50/70 border border-emerald-200 rounded-xl p-3 mb-4 text-xs text-emerald-900 font-medium">
+        <Lightbulb size={16} className="text-emerald-600 shrink-0" />
         <span>
           <strong>How to read this chart:</strong> The <strong>Red Dashed Line</strong> shows rapid water table collapse if no action is taken. The <strong>Green Solid Line</strong> shows how water levels stabilize when farmers diversify crops and build recharge structures.
         </span>
       </div>
 
       {/* Impact Metric Banner */}
-      <div style={{
-        display: 'grid',
-        gridTemplateColumns: 'repeat(auto-fit, minmax(200px, 1fr))',
-        gap: '1rem',
-        background: '#f8fafc',
-        border: '1px solid #e2e8f0',
-        borderRadius: '14px',
-        padding: '1.25rem',
-        marginBottom: '1.75rem'
-      }}>
-        <div>
-          <span style={{ fontSize: '0.72rem', color: '#64748b', textTransform: 'uppercase', fontWeight: '700' }}>2024 Water Depth</span>
-          <div style={{ fontSize: '1.4rem', fontWeight: '900', color: '#0284c7', marginTop: '2px' }}>
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-2 sm:gap-3 bg-slate-50 border border-slate-200 rounded-2xl p-3 sm:p-4 mb-5">
+        <div className="bg-white p-2.5 sm:p-3 rounded-xl border border-slate-200/80">
+          <span className="text-[10px] sm:text-xs text-slate-400 font-bold uppercase tracking-wider block">2024 Depth</span>
+          <div className="text-lg sm:text-2xl font-black text-sky-700 mt-0.5">
             {data.impact_summary.current_depth_mbgl} m
           </div>
         </div>
-        <div>
-          <span style={{ fontSize: '0.72rem', color: '#64748b', textTransform: 'uppercase', fontWeight: '700' }}>2034 No Action (Trend)</span>
-          <div style={{ fontSize: '1.4rem', fontWeight: '900', color: '#e11d48', marginTop: '2px' }}>
+        <div className="bg-white p-2.5 sm:p-3 rounded-xl border border-slate-200/80">
+          <span className="text-[10px] sm:text-xs text-slate-400 font-bold uppercase tracking-wider block">2034 Trend</span>
+          <div className="text-lg sm:text-2xl font-black text-rose-600 mt-0.5">
             {data.impact_summary.projected_baseline_depth_mbgl} m
           </div>
         </div>
-        <div>
-          <span style={{ fontSize: '0.72rem', color: '#64748b', textTransform: 'uppercase', fontWeight: '700' }}>2034 With JalYukti</span>
-          <div style={{ fontSize: '1.4rem', fontWeight: '900', color: '#059669', marginTop: '2px' }}>
+        <div className="bg-white p-2.5 sm:p-3 rounded-xl border border-slate-200/80">
+          <span className="text-[10px] sm:text-xs text-slate-400 font-bold uppercase tracking-wider block">2034 JalYukti</span>
+          <div className="text-lg sm:text-2xl font-black text-emerald-700 mt-0.5">
             {data.impact_summary.projected_intervention_depth_mbgl} m
           </div>
         </div>
-        <div style={{ background: '#dcfce7', border: '1px solid #bbf7d0', padding: '10px 14px', borderRadius: '10px' }}>
-          <span style={{ fontSize: '0.72rem', color: '#047857', fontWeight: '800', textTransform: 'uppercase' }}>
-            Water Table Protected
+        <div className="bg-emerald-50 p-2.5 sm:p-3 rounded-xl border border-emerald-200">
+          <span className="text-[10px] sm:text-xs text-emerald-800 font-bold uppercase tracking-wider block">
+            Water Saved
           </span>
-          <div style={{ fontSize: '1.4rem', fontWeight: '900', color: '#064e3b', marginTop: '2px' }}>
-            +{data.impact_summary.water_table_depth_saved_meters} meters
+          <div className="text-lg sm:text-2xl font-black text-emerald-950 mt-0.5">
+            +{data.impact_summary.water_table_depth_saved_meters} m
           </div>
         </div>
       </div>
 
       {/* Recharts Canvas */}
-      <div style={{ height: '380px', width: '100%' }}>
+      <div className="h-[280px] sm:h-[340px] md:h-[400px] w-full">
         <ResponsiveContainer width="100%" height="100%">
           <ComposedChart
             data={data.chart_data}
-            margin={{ top: 10, right: 30, left: 10, bottom: 10 }}
+            margin={{ top: 10, right: 15, left: -10, bottom: 5 }}
           >
             <CartesianGrid strokeDasharray="3 3" stroke="#e2e8f0" />
             <XAxis
               dataKey="year"
               stroke="#64748b"
-              fontSize={12}
+              fontSize={11}
               tickLine={false}
             />
             <YAxis
               stroke="#64748b"
-              fontSize={12}
-              reversed={true} // Invert so deeper water appears lower on graph
-              label={{ value: 'Depth below ground level (meters)', angle: -90, position: 'insideLeft', fill: '#64748b', fontSize: 12 }}
+              fontSize={11}
+              reversed={true}
               domain={['auto', 'auto']}
             />
             <Tooltip content={<CustomTooltip />} />
             <Legend
-              wrapperStyle={{ fontSize: '0.85rem', paddingTop: '14px', color: '#334155' }}
+              wrapperStyle={{ fontSize: '0.75rem', paddingTop: '10px', color: '#334155' }}
             />
 
             {showConfidence && (
@@ -190,8 +148,8 @@ export default function ForecastChart({ data }) {
               dataKey="historical"
               stroke="#0284c7"
               strokeWidth={3}
-              dot={{ r: 3.5, fill: '#0284c7' }}
-              name="Historical CGWB Records (2010–2024)"
+              dot={{ r: 3, fill: '#0284c7' }}
+              name="Historical Records"
             />
 
             {/* Baseline Scenario */}
@@ -201,8 +159,8 @@ export default function ForecastChart({ data }) {
               stroke="#e11d48"
               strokeWidth={2.5}
               strokeDasharray="5 5"
-              dot={{ r: 4, fill: '#e11d48' }}
-              name="No Action / Business-As-Usual"
+              dot={{ r: 3.5, fill: '#e11d48' }}
+              name="No Action / BAU"
             />
 
             {/* Intervention Scenario */}
@@ -211,29 +169,18 @@ export default function ForecastChart({ data }) {
               dataKey="intervention"
               stroke="#059669"
               strokeWidth={3.5}
-              dot={{ r: 4.5, fill: '#059669' }}
-              name="JalYukti Policy Interventions"
+              dot={{ r: 4, fill: '#059669' }}
+              name="JalYukti Interventions"
             />
           </ComposedChart>
         </ResponsiveContainer>
       </div>
 
       {/* Model Transparency Note */}
-      <div style={{
-        marginTop: '1.25rem',
-        padding: '10px 14px',
-        background: '#f0fdf4',
-        border: '1px solid #dcfce7',
-        borderRadius: '10px',
-        fontSize: '0.8rem',
-        color: '#065f46',
-        display: 'flex',
-        alignItems: 'center',
-        gap: '8px'
-      }}>
-        <Activity size={16} color="#059669" />
+      <div className="mt-4 p-3 bg-emerald-50/60 border border-emerald-200 rounded-xl text-xs text-emerald-900 flex items-center gap-2">
+        <Activity size={15} className="text-emerald-600 shrink-0" />
         <span>
-          Projection Confidence: <strong>95%</strong> | Annual Rate of Fall: <strong>{data.impact_summary.annual_decline_rate_m} m/yr</strong> | Combined Restoration Potential: <strong>+{data.assumptions.combined_annual_restoration_m_yr} m/yr</strong>.
+          Confidence: <strong>95%</strong> | Annual Fall: <strong>{data.impact_summary.annual_decline_rate_m} m/yr</strong> | Restoration Potential: <strong>+{data.assumptions.combined_annual_restoration_m_yr} m/yr</strong>.
         </span>
       </div>
     </div>

@@ -11,32 +11,32 @@ export default function AIInferenceLoader({ districtName, onComplete }) {
     {
       title: 'Connecting to Earth Observation & Satellite Rasters',
       detail: `Fetching 30m Digital Elevation Models and 250m soil texture rasters for ${districtName || 'district'}...`,
-      icon: <Satellite size={18} color="#059669" />
+      icon: <Satellite size={17} className="text-emerald-600" />
     },
     {
       title: 'Scanning Historical Groundwater Telemetry',
       detail: 'Analyzing 14 years of piezometric monitoring records (2010–2024) and seasonal monsoon water table fluctuations...',
-      icon: <Waves size={18} color="#0284c7" />
+      icon: <Waves size={17} className="text-sky-600" />
     },
     {
       title: 'Evaluating Crop Diversification Scenarios',
       detail: 'Calculating crop evapotranspiration, irrigation demand, MSP profitability, and state subsidy incentives...',
-      icon: <Sprout size={18} color="#10b981" />
+      icon: <Sprout size={17} className="text-emerald-600" />
     },
     {
       title: 'Mapping 500m Subsurface Recharge Feasibility',
       detail: 'Analyzing soil permeability, slope gradient, and local rainfall indices for optimal structure placement...',
-      icon: <Layers size={18} color="#d97706" />
+      icon: <Layers size={17} className="text-amber-600" />
     },
     {
       title: 'Projecting 10-Year Aquifer Trajectory',
       detail: 'Simulating business-as-usual depletion vs. recommended water-saving interventions...',
-      icon: <BarChart2 size={18} color="#6366f1" />
+      icon: <BarChart2 size={17} className="text-indigo-600" />
     },
     {
       title: 'AI Analysis Complete',
       detail: 'Actionable crop recommendations, recharge map, and impact forecast ready.',
-      icon: <CheckCircle2 size={18} color="#059669" />
+      icon: <CheckCircle2 size={17} className="text-emerald-600" />
     }
   ];
 
@@ -69,153 +69,95 @@ export default function AIInferenceLoader({ districtName, onComplete }) {
   }, [districtName, onComplete]);
 
   return (
-    <div style={{
-      background: '#ffffff',
-      border: '2px solid rgba(16, 185, 129, 0.3)',
-      borderRadius: '24px',
-      padding: '2.5rem 2rem',
-      maxWidth: '720px',
-      margin: '2.5rem auto',
-      boxShadow: '0 20px 45px -10px rgba(6, 78, 59, 0.12)',
-      textAlign: 'left'
-    }}>
+    <div className="bg-white border-2 border-emerald-500/30 rounded-3xl p-4 sm:p-8 max-w-2xl mx-auto my-6 sm:my-10 shadow-xl shadow-emerald-950/5 text-left">
       {/* Header */}
-      <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '1.5rem', flexWrap: 'wrap', gap: '10px' }}>
-        <div style={{ display: 'flex', alignItems: 'center', gap: '12px' }}>
-          <div style={{
-            background: 'linear-gradient(135deg, #059669, #10b981)',
-            padding: '10px',
-            borderRadius: '12px',
-            color: '#ffffff',
-            boxShadow: '0 4px 12px rgba(16, 185, 129, 0.35)'
-          }}>
-            <Cpu size={24} />
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-5">
+        <div className="flex items-center gap-3">
+          <div className="bg-gradient-to-br from-emerald-600 to-emerald-500 p-2.5 rounded-xl text-white shadow-md shadow-emerald-600/30 shrink-0">
+            <Cpu size={22} />
           </div>
           <div>
-            <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-              <span style={{ fontSize: '1.2rem', fontWeight: '800', color: '#064e3b' }}>
-                AI Hydrogeological & Agronomic Intelligence
+            <div className="flex items-center gap-2 flex-wrap">
+              <span className="text-base sm:text-lg font-bold text-emerald-950">
+                AI Hydrogeological Intelligence
               </span>
-              <span style={{
-                background: '#ecfdf5',
-                color: '#047857',
-                border: '1px solid #a7f3d0',
-                padding: '2px 8px',
-                borderRadius: '6px',
-                fontSize: '0.7rem',
-                fontWeight: '800'
-              }}>
-                ACTIVE ANALYSIS
+              <span className="bg-emerald-50 text-emerald-800 border border-emerald-200 px-2 py-0.5 rounded-md text-[10px] font-black">
+                ACTIVE
               </span>
             </div>
-            <p style={{ fontSize: '0.82rem', color: '#64748b', margin: '3px 0 0 0' }}>
+            <p className="text-xs text-slate-500 mt-0.5">
               Synthesizing Satellite Imagery, Aquifer Records & Crop Economics
             </p>
           </div>
         </div>
 
-        <div style={{
-          display: 'flex',
-          alignItems: 'center',
-          gap: '6px',
-          background: '#f0fdf4',
-          border: '1px solid #a7f3d0',
-          padding: '5px 12px',
-          borderRadius: '9999px',
-          fontSize: '0.78rem',
-          color: '#047857',
-          fontWeight: '700'
-        }}>
-          <Loader2 size={14} style={{ animation: 'spin 1s linear infinite' }} />
-          Analyzing {districtName || 'District'}...
+        <div className="flex items-center gap-1.5 bg-emerald-50 border border-emerald-200 px-3 py-1 rounded-full text-xs text-emerald-800 font-bold w-fit">
+          <Loader2 size={13} className="animate-spin text-emerald-600" />
+          <span>Analyzing {districtName || 'District'}...</span>
         </div>
       </div>
 
       {/* Progress Bar & Telemetry Counters */}
-      <div style={{ marginBottom: '1.5rem' }}>
-        <div style={{ display: 'flex', justifyContent: 'space-between', fontSize: '0.78rem', color: '#64748b', marginBottom: '6px' }}>
-          <span>Telemetry Processed: <strong>{recordsCount} well records</strong> • <strong>{cellsCount} GIS cells</strong></span>
-          <span style={{ fontWeight: '800', color: '#059669' }}>{progress}%</span>
+      <div className="mb-5">
+        <div className="flex justify-between text-xs text-slate-500 mb-1.5">
+          <span>Telemetry: <strong className="text-slate-700">{recordsCount} wells</strong> • <strong className="text-slate-700">{cellsCount} GIS cells</strong></span>
+          <strong className="text-emerald-600 font-black">{progress}%</strong>
         </div>
-        <div style={{
-          height: '8px',
-          width: '100%',
-          background: '#e2e8f0',
-          borderRadius: '9999px',
-          overflow: 'hidden'
-        }}>
-          <div style={{
-            height: '100%',
-            width: `${progress}%`,
-            background: 'linear-gradient(90deg, #059669, #10b981)',
-            borderRadius: '9999px',
-            transition: 'width 0.4s ease-in-out'
-          }} />
+        <div className="h-2 w-full bg-slate-200 rounded-full overflow-hidden">
+          <div
+            className="h-full bg-gradient-to-r from-emerald-600 to-emerald-400 rounded-full transition-all duration-300 ease-out"
+            style={{ width: `${progress}%` }}
+          />
         </div>
       </div>
 
       {/* Step Execution List */}
-      <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+      <div className="space-y-2">
         {steps.map((s, idx) => {
           const isDone = currentStep > idx;
           const isRunning = currentStep === idx;
           return (
             <div
               key={idx}
-              style={{
-                display: 'flex',
-                alignItems: 'center',
-                justifyContent: 'space-between',
-                padding: '10px 14px',
-                borderRadius: '12px',
-                background: isRunning ? '#f0fdf4' : isDone ? '#ffffff' : '#f8fafc',
-                border: isRunning ? '1px solid #10b981' : '1px solid #e2e8f0',
-                transition: 'all 0.25s',
-                opacity: isRunning || isDone ? 1 : 0.4
-              }}
+              className={`flex items-center justify-between p-2.5 sm:p-3 rounded-xl transition-all ${
+                isRunning
+                  ? 'bg-emerald-50/80 border border-emerald-500/40'
+                  : isDone
+                  ? 'bg-white border border-slate-200'
+                  : 'bg-slate-50/60 border border-slate-200/60 opacity-40'
+              }`}
             >
-              <div style={{ display: 'flex', alignItems: 'center', gap: '10px' }}>
-                <div style={{
-                  width: '32px',
-                  height: '32px',
-                  borderRadius: '8px',
-                  background: isRunning ? '#dcfce7' : isDone ? '#f0fdf4' : '#f1f5f9',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center'
-                }}>
+              <div className="flex items-center gap-2.5 min-w-0 pr-2">
+                <div className={`w-8 h-8 rounded-lg flex items-center justify-center shrink-0 ${
+                  isRunning ? 'bg-emerald-100/80' : isDone ? 'bg-emerald-50' : 'bg-slate-100'
+                }`}>
                   {s.icon}
                 </div>
-                <div>
-                  <div style={{ fontSize: '0.86rem', fontWeight: '800', color: isRunning ? '#064e3b' : isDone ? '#334155' : '#94a3b8' }}>
+                <div className="min-w-0">
+                  <div className={`text-xs sm:text-sm font-bold truncate ${
+                    isRunning ? 'text-emerald-950' : isDone ? 'text-slate-800' : 'text-slate-400'
+                  }`}>
                     {s.title}
                   </div>
-                  <div style={{ fontSize: '0.75rem', color: '#64748b' }}>
+                  <div className="text-[11px] text-slate-500 truncate hidden sm:block">
                     {s.detail}
                   </div>
                 </div>
               </div>
 
-              <div>
+              <div className="shrink-0">
                 {isDone ? (
-                  <CheckCircle2 size={18} color="#059669" />
+                  <CheckCircle2 size={17} className="text-emerald-600" />
                 ) : isRunning ? (
-                  <Loader2 size={16} color="#059669" style={{ animation: 'spin 1s linear infinite' }} />
+                  <Loader2 size={15} className="animate-spin text-emerald-600" />
                 ) : (
-                  <span style={{ fontSize: '0.72rem', color: '#cbd5e1', fontWeight: '700' }}>QUEUED</span>
+                  <span className="text-[10px] text-slate-300 font-bold">QUEUED</span>
                 )}
               </div>
             </div>
           );
         })}
       </div>
-
-      <style>{`
-        @keyframes spin {
-          from { transform: rotate(0deg); }
-          to { transform: rotate(360deg); }
-        }
-      `}</style>
     </div>
   );
 }

@@ -25,35 +25,27 @@ export default function DirectoryPage() {
   }, []);
 
   return (
-    <div style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column' }}>
+    <div className="min-h-screen flex flex-col bg-slate-50/50">
       <Header />
 
-      <main style={{ maxWidth: '1440px', margin: '0 auto', padding: '2rem', flex: 1, width: '100%' }}>
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 w-full flex-1">
         {/* Page Top Header */}
-        <div style={{ marginBottom: '1.5rem' }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-            <span style={{
-              background: '#ecfdf5',
-              color: '#047857',
-              border: '1px solid #a7f3d0',
-              padding: '3px 8px',
-              borderRadius: '6px',
-              fontSize: '0.72rem',
-              fontWeight: '800'
-            }}>
+        <div className="mb-6">
+          <div className="flex items-center gap-2">
+            <span className="bg-emerald-50 text-emerald-800 border border-emerald-200 px-2 py-0.5 rounded-md text-[10px] sm:text-xs font-black uppercase">
               DATA DIRECTORY
             </span>
-            <h1 style={{ fontSize: '1.75rem', fontWeight: '800', color: '#064e3b', margin: 0 }}>
+            <h1 className="text-xl sm:text-2xl font-black text-emerald-950">
               All 45 Districts Directory
             </h1>
           </div>
-          <p style={{ fontSize: '0.88rem', color: '#64748b', margin: '3px 0 0 0' }}>
+          <p className="text-xs sm:text-sm text-slate-500 mt-1">
             Search, sort, and filter groundwater depth, annual rate of decline, dominant kharif crops, and AI recommendations.
           </p>
         </div>
 
         {loading ? (
-          <div style={{ textAlign: 'center', padding: '4rem', color: '#059669' }}>
+          <div className="text-center py-16 text-emerald-600">
             <LoadingSpinner message="Loading 45 District Hydrogeological Records..." />
           </div>
         ) : error ? (
